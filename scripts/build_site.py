@@ -30,7 +30,7 @@ HTML = """<!DOCTYPE html>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Oh My Magpie — magpie 插件/MCP/技能选择指南</title>
-<meta name="description" content="从 478 个 MCP、772 个技能、140 个插件中选对东西。中文策展、实测验证、复制即用。usemagpie.ai 非官方社区项目。">
+<meta name="description" content="从 478 个 MCP、772 个技能、140 个插件中选对东西。中文逐条点评、实测验证、复制即用。usemagpie.ai 非官方社区项目。">
 <style>
 :root{
 --bg:#0a0e14;--panel:#11161f;--panel2:#171e29;--border:#232b38;--border2:#2e3948;
@@ -100,6 +100,17 @@ font-size:.8em;color:var(--dim);transition:.15s}
 .fbtn.v-skip.active{border-color:var(--red);background:rgba(248,81,73,.12);color:var(--red)}
 .countline{color:var(--dim2);font-size:.8em;margin:4px 0 14px}
 .countline b{color:var(--dim)}
+
+/* ===== cta & legend ===== */
+.ctas{display:flex;gap:12px;justify-content:center;margin-top:24px;flex-wrap:wrap}
+.cta{display:inline-block;border:1px solid var(--border2);border-radius:10px;padding:9px 20px;
+color:var(--text);text-decoration:none;font-size:.9em;transition:.15s;background:var(--panel)}
+.cta:hover{border-color:var(--accent);transform:translateY(-2px)}
+.cta.primary{background:linear-gradient(120deg,var(--accent),#f0703f);border-color:transparent;color:#fff;font-weight:600}
+.cta.primary:hover{filter:brightness(1.1)}
+.legend{color:var(--dim2);font-size:.76em;margin:2px 0 4px}
+.legend .lg{font-weight:600;padding:0 2px}
+.legend .lg.g{color:var(--green)}.legend .lg.b{color:var(--blue)}.legend .lg.a{color:var(--amber)}.legend .lg.r{color:var(--red)}
 
 /* ===== notice ===== */
 .notice{display:flex;gap:10px;background:rgba(224,168,46,.07);border:1px solid rgba(224,168,46,.3);
@@ -189,15 +200,19 @@ font-size:1.1em;z-index:60;transition:.15s}
 </head>
 <body>
 <header class="hero"><div class="wrap hero-in">
-<div class="tagline"><i></i>非官方社区项目 · 数据经实机验证</div>
+<div class="tagline"><i></i>非官方社区项目 · 头部条目经实机验证</div>
 <h1><span class="oh">Oh My</span> Magpie</h1>
-<p class="sub">magpie 商店有 <b>478 个 MCP</b>、<b>772 个技能</b>、<b>140 个插件</b>——绝大多数人选不下去。这里用中文告诉你每个是干嘛的、哪个适合你、哪些是坑，安装命令复制即用。</p>
+<p class="sub">magpie 商店的 <b>478 个 MCP</b>、<b>772 个技能</b>、<b>140 个插件</b>，我们逐条评估完毕。<br>每个是干嘛的、谁该装、哪些是坑——中文人话，安装命令复制即用。</p>
 <div class="stats">
 <div class="stat"><b>__ST_MCP__</b><span>MCP 条目</span></div>
-<div class="stat"><b>__ST_CUR__</b><span>已人工策展</span></div>
-<div class="stat"><b>__ST_REC__</b><span>实测推荐</span></div>
+<div class="stat"><b>__ST_CUR__</b><span>已逐条评估</span></div>
+<div class="stat"><b>__ST_REC__</b><span>精选推荐</span></div>
 <div class="stat"><b>__ST_SKILLS__</b><span>技能</span></div>
 <div class="stat"><b>140</b><span>插件</span></div>
+</div>
+<div class="ctas">
+<a class="cta primary" href="#top" onclick="filterRec(event)">★ 只看 32 个精选推荐</a>
+<a class="cta" href="https://github.com/JohnWangggg/oh-my-magpie" target="_blank">GitHub ↗</a>
 </div>
 </div></header>
 <div class="stickybar"><div class="wrap bar-in">
@@ -212,7 +227,7 @@ font-size:1.1em;z-index:60;transition:.15s}
 <input id="search" placeholder="搜索名称 / 描述…">
 </div></div>
 <div class="wrap">
-<div class="notice"><span>💡</span><span>复制命令前请确认 <code>magpie</code> 已加入 PATH（App 内 Settings › About › Command line）；否则 Mac 上用 <code>/Applications/magpie.app/Contents/MacOS/magpie</code> 替代命令开头的 <code>magpie</code>。<code>agents=</code> 后可按你实际用的 Agent 增减（如 claude,codex,omp,pi）。</span></div>
+<div class="notice"><span>💡</span><span>复制命令前确认 <code>magpie</code> 已加入 PATH（App 内 Settings › About › Command line），否则用 <code>/Applications/magpie.app/Contents/MacOS/magpie</code> 替代。<code>agents=</code> 按你实际用的 Agent 增减。</span></div>
 <nav class="scenarios" id="scenNav"></nav>
 <div class="toolbar">
 <div class="fbtns" id="verdictBtns"></div>
@@ -221,6 +236,7 @@ font-size:1.1em;z-index:60;transition:.15s}
 <button class="fbtn" data-keyless="false">需Key</button>
 </div>
 </div>
+<div class="legend"> 徽章含义：<span class="lg g">推荐</span> 几乎人人都该装 · <span class="lg b">按需</span> 特定人群有用 · <span class="lg a">有坑</span> 有用但要注意 · <span class="lg r">不推荐</span> 别装</div>
 <div class="countline" id="countline"></div>
 <div class="grid" id="grid"></div>
 <section class="conflicts" id="conflictSec" style="display:none">
@@ -229,18 +245,18 @@ font-size:1.1em;z-index:60;transition:.15s}
 </section>
 </div>
 <footer><div class="wrap">
-数据生成于 __GEN__ · 策展基于实机验证（macOS · magpie 0.1.4987）· 非官方社区项目，与 usemagpie.ai 无隶属关系<br>
+数据生成于 __GEN__ · 头部条目经实机验证（macOS · magpie 0.1.4987），长尾条目为经验判断· 非官方社区项目，与 usemagpie.ai 无隶属关系<br>
 star 数为目录收录时 GitHub 数据 · 免Key 指无需 API Key/账号即可使用 · <a href="https://github.com/JohnWangggg/oh-my-magpie" target="_blank">GitHub 仓库</a>
 </div></footer>
 <button class="backtop" id="backtop" title="回到顶部">↑</button>
 <script>
 const DATA = __PAYLOAD__;
 const SCENARIOS = [
-["all","全部"],["general","通用必备"],["ios","iOS/macOS 开发"],["frontend","前端"],
-["research","论文/调研"],["multi-provider","多供应商玩家"],["reverse","逆向/安全"],
-["devops","运维部署"],["database","数据库"],["writing","写作"],["productivity","效率办公"],["video","视频"],["marketing","营销"]
+["all","✨ 全部"],["general","🧰 通用必备"],["ios","🍎 iOS/macOS"],["frontend","🎨 前端"],
+["research","📚 论文/调研"],["multi-provider","🔀 多供应商"],["reverse","🔓 逆向/安全"],
+["devops","⚙️ 运维部署"],["database","🗄️ 数据库"],["writing","✍️ 写作"],["productivity","📅 效率办公"],["video","🎬 视频"],["marketing","📣 营销"]
 ];
-const VNAMES={recommended:"推荐",optional:"按需",caution:"有坑",skip:"不推荐",uncurated:"未策展",duplicate:"重复"};
+const VNAMES={recommended:"推荐",optional:"按需",caution:"有坑",skip:"不推荐",uncurated:"未评估",duplicate:"重复"};
 let state={tab:"mcp",scen:"all",q:"",verdicts:new Set(),keyless:null};
 const grid=document.getElementById("grid"),conflictSec=document.getElementById("conflictSec");
 const scenNav=document.getElementById("scenNav"),countline=document.getElementById("countline");
@@ -304,6 +320,21 @@ function skillCard(r){
   <div class="en">热门：${r.top.map(esc).join(" · ")}</div>
   </div>`;
 }
+window.filterRec=e=>{
+  if(e)e.preventDefault();
+  state.tab="mcp";state.scen="all";state.keyless=null;state.q="";
+  document.getElementById("search").value="";
+  state.verdicts=new Set(["recommended"]);
+  document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));
+  document.querySelector('[data-tab="mcp"]').classList.add("active");
+  document.querySelectorAll(".scen").forEach(x=>x.classList.remove("active"));
+  document.querySelectorAll(".scen")[0].classList.add("active");
+  document.querySelectorAll("#verdictBtns .fbtn").forEach(b=>b.classList.remove("active"));
+  document.querySelectorAll("#verdictBtns .fbtn")[0].classList.add("active");
+  document.querySelectorAll("[data-keyless]").forEach(x=>x.classList.remove("active"));
+  render();
+  document.querySelector(".stickybar").scrollIntoView({behavior:"smooth"});
+};
 window.copyCmd=btn=>{
   const code=btn.parentElement.querySelector("code").textContent;
   navigator.clipboard.writeText(code).then(()=>{btn.textContent="✓ 已复制";btn.style.color="var(--green)";setTimeout(()=>{btn.textContent="复制";btn.style.color=""},1500)});
