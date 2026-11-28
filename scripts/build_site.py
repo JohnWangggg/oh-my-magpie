@@ -22,7 +22,7 @@ for r in data["skillRepos"]:
         "top": [s["name"] for s in r["skills"][:8]]})
 guide = json.load(open(os.path.join(BASE, "data", "guide.json")))
 payload = json.dumps({"mcps": mcps, "skillRepos": repos, "conflictGroups": data["conflictGroups"],
-    "guide": guide["sections"], "stats": data["stats"], "generated": data["generated"]}, ensure_ascii=False, separators=(",",":"))
+    "guide": guide["sections"], "plugins": data["plugins"], "stats": data["stats"], "generated": data["generated"]}, ensure_ascii=False, separators=(",",":"))
 
 HTML = """<!DOCTYPE html>
 <html lang="zh-CN">
@@ -110,6 +110,7 @@ h2.sec small{color:var(--dim);font-weight:400;font-size:.6em;margin-left:10px}
 <div class="tabs">
 <div class="tab active" data-tab="mcp">MCP 服务器</div>
 <div class="tab" data-tab="skills">技能仓库</div>
+<div class="tab" data-tab="plugins">插件</div>
 <div class="tab" data-tab="guide">设置与路由</div>
 <div class="tab" data-tab="conflicts">冲突避坑</div>
 </div>
@@ -206,6 +207,36 @@ window.copyCmd=btn=>{
   const code=btn.parentElement.querySelector("code").textContent;
   navigator.clipboard.writeText(code).then(()=>{btn.textContent="✓ 已复制";setTimeout(()=>btn.textContent="复制",1500)});
 };
+const PKIND={middleware:["中间件","在每个请求上运行——改模型名、注入提示词、裁历史、拒请求。权力最大,只装看得懂的"],tools:["工具","给所有 Agent 增加 MCP 工具,经 /mcp/magpie/tools 入口调用"],page:["页面","在 magpie 窗口里加一个页面tab"],agent:["Agent 桥接","把 magpie 不认识的 Agent 接入网关,用了对应 Agent 才需要装"],provider:["供应商桥接","登录第三方服务变成供应商。用了这个服务才装,不用就是死重"]};
+const PVERDICT={recommended:["推荐","#3fb950"],optional:["按需","#8b949e"],caution:["有坑","#d29922"],skip:["不推荐","#f85149"]};
+function pluginsHTML(){
+  const order=["middleware","tools","page","agent","provider"];
+  const groups={};
+  DATA.plugins.forEach(p=>{(groups[p.kind]=groups[p.kind]||[]).push(p)});
+  let q=state.q.toLowerCase();
+  return order.map(k=>{
+    let items=(groups[k]||[]).sort((a,b)=>(a.verdict==="recommended"?0:1)-(b.verdict==="recommended"?0:1)||a.name.localeCompare(b.name));
+    if(q)items=items.filter(p=>(p.name+p.zh+p.package+(p.note||"")).toLowerCase().includes(q));
+    if(!items.length)return"";
+    const [kn,kd]=PKIND[k]||[k,""];
+    return `<div class="cgroup" style="margin-bottom:20px">
+    <h2 class="sec" style="margin-top:0">${kn} <span style="color:var(--dim);font-size:.6em;font-weight:400">${items.length} 个</span></h2>
+    <p style="color:var(--dim);font-size:.85em;margin-bottom:10px">${kd}</p>
+    ${items.map(p=>{
+      const [vn,vc]=PVERDICT[p.verdict]||PVERDICT.optional;
+      return `<div style="border-top:1px solid var(--border);padding:10px 0">
+      <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap">
+        <span style="font-weight:600">${esc(p.name)}</span>
+        <span style="color:${vc};font-size:.75em;border:1px solid ${vc};border-radius:4px;padding:0 5px">${vn}</span>
+        <span style="color:var(--dim);font-size:.78em">${esc(p.package)}</span>
+      </div>
+      <div style="font-size:.88em;margin:4px 0">${esc(p.zh)}</div>
+      ${p.note?`<div style="font-size:.85em;color:#d29922;margin-bottom:4px">◆ ${esc(p.note)}</div>`:""}
+      <div class="install"><code>${esc(p.install)}</code><button class="copy" onclick="copyCmd(this)">复制</button></div>
+      </div>`}).join("")}
+    </div>`;
+  }).join("");
+}
 function guideHTML(){
   return DATA.guide.map(sec=>`
   <div class="cgroup" style="margin-bottom:20px">
@@ -221,11 +252,16 @@ function guideHTML(){
   </div>`).join("");
 }
 function render(){
-  conflictSec.style.display=(state.tab==="conflicts"||state.tab==="guide")?"":"none";
-  grid.style.display=(state.tab==="conflicts"||state.tab==="guide")?"none":"grid";
+  conflictSec.style.display=(state.tab==="conflicts"||state.tab==="guide"||state.tab==="plugins")?"":"none";
+  grid.style.display=(state.tab==="conflicts"||state.tab==="guide"||state.tab==="plugins")?"none":"grid";
   if(state.tab==="guide"){
     document.querySelector("#conflictSec h2.sec").style.display="none";
     document.getElementById("conflictList").innerHTML=guideHTML();
+    return;
+  }
+  if(state.tab==="plugins"){
+    document.querySelector("#conflictSec h2.sec").style.display="none";
+    document.getElementById("conflictList").innerHTML=pluginsHTML();
     return;
   }
   document.querySelector("#conflictSec h2.sec").style.display="";

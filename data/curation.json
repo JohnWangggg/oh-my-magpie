@@ -2225,5 +2225,240 @@
    ],
    "zh": "教 Agent 用多 Agent 交叉评审代码，提升评审覆盖率"
   }
+ },
+ "plugins": {
+  "overrides": {
+   "middleware-empty-reply": {
+    "verdict": "recommended",
+    "note": "治'只有思考没有正文'的空回合——Claude Code/Codex 用户都遇到过，装上自动重试而不是哑火"
+   },
+   "middleware-reserve": {
+    "verdict": "recommended",
+    "note": "额度用到上限自动换下一个账号，或订阅优先于 API key——多订阅玩家的省钱核心"
+   },
+   "middleware-history-trim": {
+    "verdict": "recommended",
+    "note": "折叠重复 system 提示、截断超长工具输出，和 RTK 互补的省 token 层"
+   },
+   "middleware-fovea": {
+    "verdict": "optional",
+    "note": "更激进的上下文裁薄，保留最近窗口。长会话Agent效果明显但会丢旧细节"
+   },
+   "gateway-notify": {
+    "verdict": "recommended",
+    "note": "长任务跑完推送到手机：ntfy/Bark/Server酱/飞书/钉钉/企微全支持。比系统通知靠谱"
+   },
+   "middleware-param-override": {
+    "verdict": "optional",
+    "note": "New API 用户迁移无缝衔接；按模型改写请求字段，高级玩家工具"
+   },
+   "middleware-model-map": {
+    "verdict": "optional",
+    "note": "把'fast'这类别名映射到真实模型，Agent 配置不用跟着换"
+   },
+   "middleware-system-prompt": {
+    "verdict": "optional",
+    "note": "给所有请求注入统一系统提示，比逐个 Agent 配指令更霸道"
+   },
+   "middleware-word-guard": {
+    "verdict": "optional",
+    "note": "敏感词过滤，团队共享网关时有用"
+   },
+   "middleware-company-guard": {
+    "verdict": "optional",
+    "note": "公司名脱敏+还原，企业合规场景"
+   },
+   "middleware-think-tags": {
+    "verdict": "optional",
+    "note": "治某些模型把<think>块漏进正文的问题"
+   },
+   "middleware-codex-history": {
+    "verdict": "optional",
+    "note": "切上游后 Codex 历史密文不兼容的救命稻草"
+   },
+   "middleware-required-array": {
+    "verdict": "optional",
+    "note": "某些中转站要求schema必须带required键，被拒时再来装"
+   },
+   "middleware-antigravity-cloak": {
+    "verdict": "caution",
+    "note": "绕过 Antigravity 对 Claude Code 提示词的检测——官方文档明说 Google 可能封号，用小号"
+   },
+   "gateway-powercontext": {
+    "verdict": "optional",
+    "note": "需要自己部署 PowerContext 服务，没部署别装"
+   },
+   "gateway-nowledge-mem": {
+    "verdict": "optional",
+    "note": "Nowledge Mem 用户必装，每轮自动召回记忆；不用 Nowledge 则无用"
+   },
+   "gateway-aelios": {
+    "verdict": "optional",
+    "note": "需要自己部署在 Cloudflare 上的 Aelios，门槛高"
+   },
+   "gateway-respire-memory": {
+    "verdict": "optional",
+    "note": "实验性自进化记忆，需要本地 Runtime，尝鲜向"
+   },
+   "magpie-plugin": {
+    "verdict": "optional",
+    "note": "OpenViking 用户专用"
+   },
+   "magpie-deja": {
+    "verdict": "optional",
+    "note": "跨 47 个编程 Agent 的记忆召回，多 Agent 重度用户可试"
+   },
+   "magpie-review-rules": {
+    "verdict": "optional",
+    "note": "Claude Desktop 自动模式的审核模型固定，小众场景"
+   },
+   "middleware-output-strategy": {
+    "verdict": "optional",
+    "note": "七种输出样式可组合，注意全部默认关闭需要手动开"
+   },
+   "middleware-privacy-gate": {
+    "verdict": "optional",
+    "note": "DeepSeek Harness 隐私工作流专用出口门"
+   },
+   "hooks-mail-watch": {
+    "verdict": "optional",
+    "note": "供应商挂了发邮件提醒，挂机党可配"
+   },
+   "gateway-agentcompass": {
+    "verdict": "optional",
+    "note": "按任务画像四类能力需求选模型的智能路由插件，和组内规则路由有重叠，二选一"
+   },
+   "magpie-websearch": {
+    "verdict": "recommended",
+    "note": "免Key搜索链的核心插件，一次注册19家搜索源。本站'设置与路由'的搜索链就靠它"
+   },
+   "tools-calc": {
+    "verdict": "recommended",
+    "note": "精确计算/单位换算/日期计算，不联网不要key，装上不亏"
+   },
+   "tools-search1api": {
+    "verdict": "optional",
+    "note": "需要 Search1API key"
+   },
+   "magpie-search-mix": {
+    "verdict": "optional",
+    "note": "双搜索引擎交叉验证，追求准确率可试"
+   },
+   "magpie-comfyui-link": {
+    "verdict": "optional",
+    "note": "本地 ComfyUI 用户专用桥接"
+   },
+   "tools-specstream": {
+    "verdict": "optional",
+    "note": "需要 SpecStream key"
+   },
+   "tools-layerfs": {
+    "verdict": "optional",
+    "note": "实验性工作区文件系统，尝鲜向"
+   },
+   "tools-goanyapi": {
+    "verdict": "optional",
+    "note": "SEO/竞品调研向，需要 key"
+   },
+   "page-usage": {
+    "verdict": "recommended",
+    "note": "官方用量页之外的速览补充，一眼看完今天/7天/30天"
+   },
+   "page-model-quota": {
+    "verdict": "recommended",
+    "note": "每个模型在所有账号里还剩多少 token——多订阅玩家的额度仪表盘"
+   },
+   "page-usage-board": {
+    "verdict": "recommended",
+    "note": "额度到期卡片墙+缓存命中曲线，挂机党必备"
+   },
+   "page-window-warmup": {
+    "verdict": "recommended",
+    "note": "定时发'hi'提前开启订阅的5小时额度窗口，等于给额度保活。用签到型订阅的都懂"
+   },
+   "page-free-tokens": {
+    "verdict": "optional",
+    "note": "AIHOT 羊毛雷达的图形版，白嫖党喜加一"
+   },
+   "page-chat": {
+    "verdict": "optional",
+    "note": "magpie 窗口内直接聊天测试模型，调试用"
+   },
+   "magpie-context": {
+    "verdict": "optional",
+    "note": "跨 Agent 上下文增长可视化，研究 token 去哪了"
+   },
+   "magpie-translate": {
+    "verdict": "optional",
+    "note": "窗口内翻译页，用自己的模型翻译"
+   },
+   "page-fingerprint": {
+    "verdict": "optional",
+    "note": "检测中转站是否偷换模型，用中转的人才需要"
+   },
+   "page-agent-office": {
+    "verdict": "optional",
+    "note": "多 Agent 状态一览"
+   },
+   "page-agent-console": {
+    "verdict": "optional",
+    "note": "把终端 Agent 搬进窗口，会在本机起后台服务"
+   },
+   "page-day-card": {
+    "verdict": "optional",
+    "note": "每日用量小票，好玩向"
+   },
+   "page-usage-tree": {
+    "verdict": "optional",
+    "note": "按供应商→账号→模型三级看用量"
+   },
+   "page-harnessweight": {
+    "verdict": "optional",
+    "note": "按 Agent 对比 token 消耗与工具体积，优化参考"
+   },
+   "page-amp-usage": {
+    "verdict": "optional",
+    "note": "Amp 用户专用"
+   },
+   "page-feishu-sidebar": {
+    "verdict": "optional",
+    "note": "飞书桌面端嵌入 Magpie Web"
+   },
+   "magpie-dafeiyu": {
+    "verdict": "skip",
+    "note": "蓝色大肥鱼桌宠的说明页，需要先下载桌宠本体，纯粉丝向"
+   },
+   "agent-aider": {
+    "verdict": "optional",
+    "note": "用 Aider 才装"
+   },
+   "agent-type4me": {
+    "verdict": "optional",
+    "note": "macOS 语音输入用户"
+   }
+  },
+  "kindDefaults": {
+   "middleware": {
+    "verdict": "optional",
+    "note": "中间件在每个请求上运行，只装看得懂的"
+   },
+   "tools": {
+    "verdict": "optional",
+    "note": ""
+   },
+   "page": {
+    "verdict": "optional",
+    "note": ""
+   },
+   "agent": {
+    "verdict": "optional",
+    "note": "用了对应 Agent 才需要装，不用就是死重"
+   },
+   "provider": {
+    "verdict": "optional",
+    "note": "供应商桥接：用了这个服务才需要装"
+   }
+  },
+  "_note": "插件策展：overrides 按 package 短名（去掉@scope/前缀）匹配；无 override 时按 kindDefaults 定级。zh 简介直接用官方目录自带的。"
  }
 }

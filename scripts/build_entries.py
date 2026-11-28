@@ -72,6 +72,31 @@ for k, group in bykey.items():
         ndups += 1
 print("duplicates marked:", ndups)
 
+
+# plugins: raw + curation overrides / kind defaults
+raw_plugins = json.load(open(os.path.join(BASE, "raw", "plugins.json")))["plugins"]
+pcur = cur.get("plugins", {})
+pov = pcur.get("overrides", {})
+pdef = pcur.get("kindDefaults", {})
+plugin_entries = []
+for p in raw_plugins:
+    short = p["package"].split("/")[-1]
+    kind = p.get("kind", "provider")
+    ov = pov.get(short, {})
+    dflt = pdef.get(kind, {})
+    plugin_entries.append({
+        "package": p["package"], "short": short, "name": p["name"], "kind": kind,
+        "zh": p["summary"].get("zh", "") or p["summary"].get("en", ""),
+        "community": bool(p.get("community", True)),
+        "providers": p.get("providers", []),
+        "verdict": ov.get("verdict", dflt.get("verdict", "optional")),
+        "note": ov.get("note", dflt.get("note", "")),
+        "install": f"magpie plugin add {p['package']}",
+    })
+print("plugins:", len(plugin_entries))
+from collections import Counter as _C
+print("plugin verdicts:", dict(_C(x["verdict"] for x in plugin_entries)))
+
 out = {
     "generated": "2026-11-28",
     "stats": {
@@ -84,6 +109,7 @@ out = {
     "conflictGroups": cur["conflictGroups"],
     "mcps": entries,
     "skillRepos": skill_entries,
+    "plugins": plugin_entries,
 }
 json.dump(out, open(os.path.join(BASE, "entries.json"), "w"), ensure_ascii=False, indent=1)
 print(json.dumps(out["stats"], ensure_ascii=False))
