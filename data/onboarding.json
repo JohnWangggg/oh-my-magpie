@@ -1,0 +1,150 @@
+{
+ "_meta": {
+  "description": "新手入门教程。来源：LinuxDo 真实用户痛点（多账号配置失败、玩不懂、怕搞坏账号）+ 官方文档交叉校正。",
+  "updated": "2026-11-28"
+ },
+ "sections": [
+  {
+   "id": "mental-model",
+   "title": "先懂这个：magpie 到底是什么",
+   "intro": "90% 的'配置了不生效'都源于没想明白这个模型。花两分钟看完，后面全顺。",
+   "link": "https://usemagpie.ai/docs/zh/start",
+   "items": [
+    {
+     "title": "一句话：magpie 是你所有 Agent 和模型供应商之间的中转站",
+     "zh": "它在你电脑跑一个网关（127.0.0.1:3425）。数据流向：Agent → magpie 网关 → 供应商。你在 magpie 登录订阅/填 key，然后告诉每个 Agent'你的模型在 magpie 这里'——magpie 会把网关地址写进 Agent 自己的配置文件。所以任何 Agent 能用任何供应商的模型：Codex 用 Claude 订阅、Claude Code 用 ChatGPT 订阅，随便配。",
+     "command": "",
+     "warning": ""
+    },
+    {
+     "title": "最关键的误区：供应商里加了账号 ≠ Agent 已经用上",
+     "zh": "这是 LinuxDo 上最多人栽的地方。加了供应商/账号，只是'食材进了冰箱'。要让 Agent 用上，必须再做一步：到 Agents 页，点那个 Agent 一行的模型，选一个具体模型或路由组。很多人配完供应商就去开 Agent，发现还是旧账号旧模型——因为根本没做第二步。",
+     "command": "magpie agents          # 看每个 Agent 现在指向什么\nmagpie claude claude/claude-opus-4-6    # 例：给 Claude Code 选模型",
+     "warning": ""
+    },
+    {
+     "title": "改动什么时候生效：开新会话",
+     "zh": "Agent 只在启动时读一次自己的配置文件。magpie 改了配置，正在运行的会话完全无感——必须重开一个会话才用上新模型。'配置了毫无作用'的第二大原因。",
+     "command": "",
+     "warning": ""
+    },
+    {
+     "title": "安全回退：随时能恢复原状，放心折腾",
+     "zh": "怕搞坏现有配置不敢动？magpie 写入 Agent 配置前会记住原样。在 Agents 页把那个 Agent 断开/关闭，它的一切恢复原配置，就像 magpie 没来过。所以大胆试，错了点一下就回去。",
+     "command": "",
+     "warning": ""
+    }
+   ]
+  },
+  {
+   "id": "quickstart",
+   "title": "三分钟最小上手路径",
+   "intro": "别贪多，先跑通这一条路，再谈进阶。",
+   "link": "https://usemagpie.ai/docs/zh/start",
+   "items": [
+    {
+     "title": "第一步：在 magpie 里登录你的订阅",
+     "zh": "供应商页 → ＋添加供应商 → 点 Claude/ChatGPT/Copilot 卡片 → 浏览器里登录厂商页面。注意：是在 magpie 里登录，不是去 Agent 里登录。已经登录过的 Agent 也会自动出现为供应商（显示'已登录…'）。",
+     "command": "magpie accounts add claude     # 命令行方式也行",
+     "warning": ""
+    },
+    {
+     "title": "第二步：给 Agent 选模型",
+     "zh": "Agents 页 → 点 Agent 那一行的模型名 → 在弹出的列表里选。列表里分组显示：Agent 自己的、你的路由组、各供应商的。选完 magpie 自动写配置。",
+     "command": "",
+     "warning": ""
+    },
+    {
+     "title": "第三步：重开 Agent 会话，验证",
+     "zh": "关掉旧会话开新的，问一句'你是什么模型'或直接看 magpie 的路由页——每个请求发给了哪个供应商哪个账号、成功失败，全有记录。路由页是你的第一排查工具。",
+     "command": "magpie usage today     # 今天的用量按供应商/模型分布",
+     "warning": ""
+    }
+   ]
+  },
+  {
+   "id": "multi-account",
+   "title": "多账号正确姿势：主号不退出，副号自动兜底",
+   "intro": "LinuxDo 上研究两周没搞定、还把号搞掉的就是这个场景。其实正确做法很简单，错在没建路由组。",
+   "link": "https://usemagpie.ai/docs/zh/subscriptions",
+   "items": [
+    {
+     "title": "场景：ChatGPT 主号 A 在 Codex 保持着，额度用完自动切副号 B",
+     "zh": "错误做法：在供应商里来回切换'首选账号'——这会顶掉登录态，主号被迫重新登录甚至接码验证。正确做法出奇地简单：A 和 B 都登进 magpie（供应商页点两次 ChatGPT 卡片即可加第二个号），然后什么都不用做——同一供应商下的多个账号，magpie 本来就自动容灾：A 被 429 暂停时请求自动发给 B，A 恢复后自动用回。整个过程 Codex 上的登录状态一动不动，因为登录态养在 magpie 里，Agent 只认 magpie 网关。想跨供应商兜底（比如 ChatGPT 用完了转 DeepSeek）才需要路由组。",
+     "command": "magpie accounts                  # 看各账号额度与暂停状态\nmagpie codex codex/gpt-5.5       # Codex 指过去，多账号自动兜底",
+     "warning": "供应商页的'首选'是手动单选，切它会动登录态——多账号放着让 magpie 自动调度就行"
+    },
+    {
+     "title": "为什么这样主号不掉线",
+     "zh": "理解关键点：Agent 配置文件里写的是 magpie 网关地址+统一 key，不是任何真实账号。真实账号的登录态全部保存在 magpie 一侧，同供应商多账号的容灾是 magpie 内置行为（官方文档：'magpie 会暂停被拒的密钥或账号，把请求交给下一个账号'）。Agent 根本'不知道'自己在用哪个号，自然也谈不上被顶掉。",
+     "command": "",
+     "warning": ""
+    },
+    {
+     "title": "额度怎么看、怎么预警",
+     "zh": "供应商行会显示每个账号的额度窗口和重置时间，'暂停使用·原因·恢复时间'一目了然。配合 usageAlert 开关，用量到 85% 提前推送，不会突然哑火。",
+     "command": "magpie accounts            # 各账号额度用量\nmagpie settings set usageAlert 85",
+     "warning": ""
+    }
+   ]
+  },
+  {
+   "id": "ban-risk",
+   "title": "封号风险：官方文档和社区实证的大实话",
+   "intro": "这个问题社区谣言满天飞，整理出有依据的部分。",
+   "link": "https://usemagpie.ai/docs/zh/subscriptions",
+   "items": [
+    {
+     "title": "Antigravity：明确会封，官方已下线直连登录",
+     "zh": "Google 检测到你的 Antigravity 订阅被 Antigravity 之外使用时可能封号，官方文档明确警告'用丢了也不心疼的账号'。直连登录已下线，现在官方路径是装 agy CLI 插件——请求走你自己安装的 agy，Google 看到的是 agy 的正常流量。",
+     "command": "magpie plugin add @magpie-community/opencode-agy-cli-auth",
+     "warning": "别用主力 Google 账号玩这个"
+    },
+    {
+     "title": "ChatGPT/Claude 订阅跨 Agent 用：大量人在用，但不是零风险",
+     "zh": "这是 magpie 的核心卖点，社区（LinuxDo）重度用户普遍在用。但诚实说：社区有'反代收到风控邮件'的个案报告，没有官方背书。降低风险的共识做法：别过度并发、别多人共享一号、别用于明显违反 ToS 的场景。自己的号自己评估。",
+     "command": "",
+     "warning": ""
+    },
+    {
+     "title": "Claude 订阅的硬性依赖：保留本机 Claude Code",
+     "zh": "Claude 订阅的请求是通过你电脑上安装的 Claude Code 发出的——卸载了 Claude Code，这条路就断了。",
+     "command": "",
+     "warning": ""
+    }
+   ]
+  },
+  {
+   "id": "troubleshooting",
+   "title": "报错速查：401/403/429/502",
+   "intro": "先看路由页！每个请求的完整轨迹都在那里，点上'复制报告'就是求助时该发的东西。",
+   "link": "https://usemagpie.ai/docs/zh/troubleshooting",
+   "items": [
+    {
+     "title": "401/403：登录或 key 被拒",
+     "zh": "供应商拒绝了凭证。magpie 会自动暂停这个账号并试下一个，所以只有全部失败你才看到报错。解法：重新登录（添加供应商里再点一次卡片）或换新 key。如果报错是'model disabled'之类，那是你在 magpie 里自己关了模型，重新打开即可。",
+     "command": "magpie accounts add claude     # 重新登录",
+     "warning": ""
+    },
+    {
+     "title": "429：额度用完或在限流——不一定是坏事",
+     "zh": "magpie 会暂停被拒账号（额度用完的停到重置时间，余额不足的阶梯式停 30 分钟到 1 周），自动换下一个。看到 429 先别慌：如果还有其他账号/组成员，请求根本没失败。真正要管的是'全部暂停'——说明备胎不够，该加账号或配 fallback 了。",
+     "command": "magpie provider rest-cap 4h      # 限制最长暂停时长\nmagpie accounts                  # 看谁被停了、什么时候恢复",
+     "warning": ""
+    },
+    {
+     "title": "502：供应商没正常回应",
+     "zh": "两种常见原因：①网络问题（代理没开、域名不通）；②Base URL 填错——回的是网页而不是 API 的 JSON，多半是 URL 少个 /v1 结尾。中转站用户尤其注意。",
+     "command": "",
+     "warning": ""
+    },
+    {
+     "title": "表现'奇怪'但无报错：先看是不是暂停机制",
+     "zh": "某个模型突然变慢/变笨/换了行为？可能原账号被暂停，请求落到了组里下一个成员或 fallback 上。这不是 bug 是容灾在工作——去供应商行看'暂停使用'状态就明白了。",
+     "command": "",
+     "warning": ""
+    }
+   ]
+  }
+ ]
+}

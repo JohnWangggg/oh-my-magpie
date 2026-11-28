@@ -21,8 +21,9 @@ for r in data["skillRepos"]:
         "scenarios": r.get("scenarios",[]), "official": r["official"],
         "top": [s["name"] for s in r["skills"][:8]]})
 guide = json.load(open(os.path.join(BASE, "data", "guide.json")))
+onboarding = json.load(open(os.path.join(BASE, "data", "onboarding.json")))
 payload = json.dumps({"mcps": mcps, "skillRepos": repos, "conflictGroups": data["conflictGroups"],
-    "guide": guide["sections"], "plugins": data["plugins"], "stats": data["stats"], "generated": data["generated"]}, ensure_ascii=False, separators=(",",":"))
+    "guide": guide["sections"], "onboarding": onboarding["sections"], "plugins": data["plugins"], "stats": data["stats"], "generated": data["generated"]}, ensure_ascii=False, separators=(",",":"))
 
 HTML = """<!DOCTYPE html>
 <html lang="zh-CN">
@@ -211,14 +212,16 @@ font-size:1.1em;z-index:60;transition:.15s}
 <div class="stat"><b>140</b><span>插件</span></div>
 </div>
 <div class="ctas">
-<a class="cta primary" href="#top" onclick="filterRec(event)">★ 只看 32 个精选推荐</a>
+<a class="cta primary" href="#top" onclick="goTab(event,'onboarding')">🚀 三分钟看懂 magpie</a>
+<a class="cta" href="#top" onclick="filterRec(event)">★ 只看 32 个精选推荐</a>
 <a class="cta" href="https://github.com/JohnWangggg/oh-my-magpie" target="_blank">GitHub ↗</a>
 </div>
 </div></header>
 <div class="stickybar"><div class="wrap bar-in">
 <span class="brand"><span class="oh">Oh My</span> Magpie</span>
 <div class="tabs">
-<div class="tab active" data-tab="mcp">MCP 服务器</div>
+<div class="tab active" data-tab="onboarding">新手必读</div>
+<div class="tab" data-tab="mcp">MCP 服务器</div>
 <div class="tab" data-tab="skills">技能仓库</div>
 <div class="tab" data-tab="plugins">插件</div>
 <div class="tab" data-tab="guide">设置与路由</div>
@@ -257,7 +260,7 @@ const SCENARIOS = [
 ["devops","⚙️ 运维部署"],["database","🗄️ 数据库"],["writing","✍️ 写作"],["productivity","📅 效率办公"],["video","🎬 视频"],["marketing","📣 营销"]
 ];
 const VNAMES={recommended:"推荐",optional:"按需",caution:"有坑",skip:"不推荐",uncurated:"未评估",duplicate:"重复"};
-let state={tab:"mcp",scen:"all",q:"",verdicts:new Set(),keyless:null};
+let state={tab:"onboarding",scen:"all",q:"",verdicts:new Set(),keyless:null};
 const grid=document.getElementById("grid"),conflictSec=document.getElementById("conflictSec");
 const scenNav=document.getElementById("scenNav"),countline=document.getElementById("countline");
 SCENARIOS.forEach(([k,n])=>{
@@ -320,6 +323,13 @@ function skillCard(r){
   <div class="en">热门：${r.top.map(esc).join(" · ")}</div>
   </div>`;
 }
+window.goTab=(e,t)=>{
+  if(e)e.preventDefault();
+  document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));
+  document.querySelector(`[data-tab="${t}"]`).classList.add("active");
+  state.tab=t;render();
+  document.querySelector(".stickybar").scrollIntoView({behavior:"smooth"});
+};
 window.filterRec=e=>{
   if(e)e.preventDefault();
   state.tab="mcp";state.scen="all";state.keyless=null;state.q="";
@@ -369,8 +379,9 @@ function pluginsHTML(){
     </div>`;
   }).join("");
 }
-function guideHTML(){
-  return DATA.guide.map(sec=>`
+function guideHTML(sections){
+  sections=sections||DATA.guide;
+  return sections.map(sec=>`
   <div class="cgroup fadein" style="margin-bottom:18px">
     <h2 class="sec">${esc(sec.title)}</h2>
     <p class="secintro">${esc(sec.intro)}${sec.link?` <a href="${sec.link}" target="_blank">官方文档 ↗</a>`:""}</p>
@@ -384,11 +395,18 @@ function guideHTML(){
   </div>`).join("");
 }
 function render(){
-  conflictSec.style.display=(state.tab==="conflicts"||state.tab==="guide"||state.tab==="plugins")?"":"none";
-  grid.style.display=(state.tab==="conflicts"||state.tab==="guide"||state.tab==="plugins")?"none":"grid";
+  const wideTabs=["conflicts","guide","plugins","onboarding"];
+  conflictSec.style.display=wideTabs.includes(state.tab)?"":"none";
+  grid.style.display=wideTabs.includes(state.tab)?"none":"grid";
   if(state.tab==="guide"){
     document.querySelector("#conflictSec h2.sec").style.display="none";
-    document.getElementById("conflictList").innerHTML=guideHTML();
+    document.getElementById("conflictList").innerHTML=guideHTML(DATA.guide);
+    countline.textContent="";
+    return;
+  }
+  if(state.tab==="onboarding"){
+    document.querySelector("#conflictSec h2.sec").style.display="none";
+    document.getElementById("conflictList").innerHTML=guideHTML(DATA.onboarding);
     countline.textContent="";
     return;
   }
