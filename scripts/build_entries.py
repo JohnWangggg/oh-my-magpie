@@ -87,6 +87,7 @@ for p in raw_plugins:
     plugin_entries.append({
         "package": p["package"], "short": short, "name": p["name"], "kind": kind,
         "zh": p["summary"].get("zh", "") or p["summary"].get("en", ""),
+        "en": p["summary"].get("en", ""),
         "community": bool(p.get("community", True)),
         "providers": p.get("providers", []),
         "verdict": ov.get("verdict", dflt.get("verdict", "optional")),

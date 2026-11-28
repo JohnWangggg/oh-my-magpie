@@ -3,7 +3,7 @@
 > **[magpie](https://usemagpie.ai) 商店的 478 个 MCP、772 个技能、140 个插件，逐条评估完毕。**
 > 每个是干嘛的、谁该装、哪些是坑——中文人话，安装命令复制即用。
 >
-> **网站：[johnwangggg.github.io/oh-my-magpie](https://johnwangggg.github.io/oh-my-magpie/)**
+> **网站：[johnwangggg.github.io/oh-my-magpie](https://johnwangggg.github.io/oh-my-magpie/)**（中英双语 / bilingual zh·EN，右上角切换）
 >
 > 非官方社区项目，与 usemagpie.ai 无隶属关系。
 
