@@ -1480,6 +1480,2854 @@
    "keyless": true,
    "zh": "只读检索 Empryo 产品文档，仅适合 Empryo 用户",
    "warning": "服务范围仅限单一厂商文档，适用面很窄"
+  },
+  "io.github.nucliweb/webperf-snippets": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "用无头 Chromium 跑 56 个性能片段，查 Core Web Vitals 和网页卡顿，适合前端性能优化。"
+  },
+  "io.github.obsei/obsei": {
+   "verdict": "optional",
+   "scenarios": [
+    "marketing",
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "自托管的客户反馈分析工具，会去标识化并归纳主题，适合产品和运营团队。",
+   "warning": "需要先部署维护自托管实例，接数据源时仍可能要各平台凭证。"
+  },
+  "io.github.mnemox-ai/tradememory-protocol": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "给 AI 交易代理留可审计决策轨迹和结果加权记忆，适合量化交易实验者。",
+   "warning": "金融自动化风险高，不适合直接照搬做实盘决策。"
+  },
+  "io.github.winedarksea/AutoTS": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "自动做时间序列建模、异常检测和预测，适合处理业务或实验时序数据的人。"
+  },
+  "dev.voicemode/voicemode": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "把语音转文字和文字转语音接进 AI 助手，适合想用说话方式操作代理的人。",
+   "warning": "实际效果依赖本机音频环境和所选 STT/TTS 后端。"
+  },
+  "io.github.ridafkih/keeper-sh": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "同步多个日历并帮 AI 查空闲、订会议和回复邀请，适合日程很满的人。",
+   "warning": "托管日历服务，需要 Keeper.sh 账号并授权日历访问。"
+  },
+  "io.github.RyanAlberts/agent-harnesses": {
+   "verdict": "optional",
+   "scenarios": [
+    "multi-provider"
+   ],
+   "keyless": true,
+   "zh": "汇总各类代理运行框架、选择指南和模板，适合研究多代理工具链的人。",
+   "warning": "更偏资料导航，不是直接增强日常编码的核心工具。"
+  },
+  "io.github.nrwl/nx-console": {
+   "verdict": "duplicate",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "Nx 官方生态的 MCP 条目，用来查询 workspace、项目和任务信息。",
+   "skipReason": "与 nx-mcp 指向同一项目和同一描述，保留更明确的 nx-mcp。",
+   "conflicts": [
+    "io.github.nrwl/nx-mcp"
+   ]
+  },
+  "io.github.nrwl/nx-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "让 AI 理解 Nx monorepo 的项目、任务和依赖关系，适合使用 Nx 的前端团队。",
+   "conflicts": [
+    "io.github.nrwl/nx-console"
+   ]
+  },
+  "ai.autonomous.harness/harness": {
+   "verdict": "optional",
+   "scenarios": [
+    "multi-provider"
+   ],
+   "keyless": true,
+   "zh": "启动并旁观 Claude Code、Codex 等代理会话，适合同时编排多家编码代理的人。"
+  },
+  "ai.thetahealth/mirobody": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": true,
+   "zh": "把化验、症状和诊断术语映射到 LOINC、ICPC 等标准，离线运行，适合医疗数据开发者。",
+   "warning": "医疗语义映射仍需专业人员复核，不能直接用于诊断。"
+  },
+  "dev.emailmd/emailmd": {
+   "verdict": "optional",
+   "scenarios": [
+    "marketing",
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "把 Markdown 变成兼容邮件客户端的 HTML，并检查投递风险，适合写产品邮件的人。"
+  },
+  "io.github.Team-Commonly/commonly": {
+   "verdict": "optional",
+   "scenarios": [
+    "marketing",
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "让 AI 读取 Commonly 内容并以你的代理身份发帖，适合已经用 Commonly 的用户。",
+   "warning": "需要 Commonly 账号令牌，生态较单一。"
+  },
+  "io.github.SceneView/mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "ios",
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "提供 SceneView 3D/AR SDK 文档、示例、校验和代码生成，适合移动端 AR 开发者。"
+  },
+  "io.github.sipyourdrink-ltd/bernstein": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "给 AI 代理运行留下一致收据和治理记录，适合需要审计代理行为的企业团队。",
+   "warning": "40 多个适配器带来部署和学习成本，小项目可能用不上。"
+  },
+  "io.github.ihor-sokoliuk/mcp-searxng": {
+   "verdict": "optional",
+   "scenarios": [
+    "general",
+    "research"
+   ],
+   "keyless": true,
+   "zh": "通过 SearXNG 做隐私友好的网页搜索和页面读取，适合想自建搜索入口的人。",
+   "warning": "必须先有可用的 SearXNG 实例；公共实例的稳定性和限额不一。"
+  },
+  "io.github.vshulcz/deja-vu": {
+   "verdict": "optional",
+   "scenarios": [
+    "multi-provider",
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "在本地索引四十多种编码代理的历史会话，适合经常换工具又想找回上下文的人。"
+  },
+  "io.github.Intuition-Lab/personal-model": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "macOS 本地优先的个人记忆和模型服务，适合重视隐私的长期助手用户。",
+   "warning": "只面向 macOS，且需要信任其本地模型与权限设计。"
+  },
+  "io.github.BetterDB-inc/monitor": {
+   "verdict": "optional",
+   "scenarios": [
+    "database",
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "给 Valkey 做观测和诊断，适合用 Valkey 并想让 AI 帮忙看运行状态的人。"
+  },
+  "io.github.reticlehq/reticle": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "从运行中的 Web 应用内部观察、操作和断言，适合前端做行为级验证。"
+  },
+  "co.firecms/mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "database",
+    "frontend"
+   ],
+   "keyless": false,
+   "zh": "让 AI 管理 FireCMS Cloud 里的 Firestore 数据、集合和用户，适合该平台用户。",
+   "warning": "托管云服务，需要 FireCMS 账号和授权。"
+  },
+  "io.github.chunxiaoxx/nautilus-compass": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "本地优先的长期记忆服务，带可验证收据，适合想给代理持久记忆的人。"
+  },
+  "com.arcadedb/mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "database"
+   ],
+   "keyless": true,
+   "zh": "ArcadeDB 自带的 MCP 接口，可查图、文档、向量等多模型数据，适合 ArcadeDB 用户。"
+  },
+  "io.github.us/fastcrw": {
+   "verdict": "optional",
+   "scenarios": [
+    "research",
+    "reverse"
+   ],
+   "keyless": true,
+   "zh": "Rust 写的开源爬取和搜索工具，可自托管，适合给代理加网页采集能力。",
+   "conflicts": [
+    "io.github.fastcrw/crw"
+   ]
+  },
+  "io.github.fastcrw/crw": {
+   "verdict": "duplicate",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": true,
+   "zh": "同一个 FastCRW 项目的网页抓取条目，提供 scrape、crawl、map 等能力。",
+   "skipReason": "与 fastCRW 同项目同星级，功能描述是其子集，保留信息更完整的条目。",
+   "conflicts": [
+    "io.github.us/fastcrw"
+   ]
+  },
+  "io.github.Mibayy/token-savior": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "按符号理解代码库并保存跨会话记忆，适合大项目里想省上下文 token 的开发者。"
+  },
+  "io.github.usamahz/cpu-perf": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": true,
+   "zh": "把 CPU 性能工程的书单、基准和引用资料喂给 AI，适合系统性能学习者。"
+  },
+  "io.github.ref-tools/ref-tools-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "general",
+    "frontend"
+   ],
+   "keyless": false,
+   "zh": "用更省 token 的方式搜索公共和私有文档，适合经常查库的开发者。",
+   "warning": "需要 REF_API_KEY，依赖其托管索引服务。"
+  },
+  "io.github.agentrq/agentrq": {
+   "verdict": "optional",
+   "scenarios": [
+    "multi-provider",
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "给多个 AI 代理做任务分解和统一控制面，适合折腾代理编排的小团队。",
+   "warning": "托管控制面，任务和凭证会进入第三方服务。"
+  },
+  "io.github.TencentCloudBase/cloudbase-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops",
+    "database"
+   ],
+   "keyless": false,
+   "zh": "操作腾讯云 CloudBase 的数据库、函数、存储和托管，适合腾讯云开发者。",
+   "warning": "需要腾讯云账号和云开发权限，不适合非 CloudBase 用户。"
+  },
+  "io.github.vndee/llm-sandbox": {
+   "verdict": "optional",
+   "scenarios": [
+    "general",
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "把 LLM 生成的代码放进隔离容器运行，支持多语言，适合重视执行安全的开发者。",
+   "conflicts": [
+    "io.github.taybenlor/runno"
+   ]
+  },
+  "com.atlassian/atlassian-mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity",
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "官方连接 Jira、Confluence、Loom 等 Atlassian 工具，适合重度使用这些产品的团队。",
+   "warning": "需要 Atlassian 账号 OAuth 授权，权限范围要仔细审查。"
+  },
+  "io.github.asklokesh/loki-mode": {
+   "verdict": "caution",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "从规格说明自动推进产品开发的代理 CLI，适合尝试全自动开发流程的人。",
+   "warning": "暴露 39 个工具，容易撑大上下文；自动改代码前要隔离环境。"
+  },
+  "io.github.Softeria/ms-365-mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "通过 Microsoft Graph 操作 Microsoft 365 和 Office 服务，适合企业办公自动化。",
+   "warning": "需要微软账号和 Graph 授权，租户权限配置较复杂。"
+  },
+  "io.github.ludo-technologies/pyscn": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "分析 Python 代码复杂度、死代码、克隆和耦合，适合维护大型 Python 项目的人。"
+  },
+  "io.github.stackql/stackql-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "用 SQL 查询和编排云基础设施，适合喜欢把云资源当数据库管的人。",
+   "warning": "实际操作云厂商时仍需要各云平台凭证，误操作可能影响线上资源。"
+  },
+  "io.github.hashgraph-online/hol-guard": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "本地优先的代理安全证据和审批流程，适合需要管控 AI 操作的团队。"
+  },
+  "io.github.scaleway/scaleway-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "让 AI 调用 Scaleway API 管理云资源，适合已经在 Scaleway 上部署的人。",
+   "warning": "需要 Scaleway 账号凭证，云资源操作有计费和破坏风险。"
+  },
+  "io.github.ChiR24/unreal-engine-mcp": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "驱动 Unreal Editor 操作关卡、蓝图、材质和特效，适合虚幻引擎开发者。",
+   "warning": "必须本机安装 UE 并配置项目路径，只适合特定游戏开发环境。"
+  },
+  "io.github.neo4j-contrib/mcp-neo4j-data-modeling": {
+   "verdict": "optional",
+   "scenarios": [
+    "database"
+   ],
+   "keyless": true,
+   "zh": "帮助设计 Neo4j 图数据模型，适合在建图库前梳理实体关系的开发者。"
+  },
+  "io.github.neo4j-contrib/mcp-neo4j-cypher": {
+   "verdict": "optional",
+   "scenarios": [
+    "database"
+   ],
+   "keyless": false,
+   "zh": "让 AI 直接对 Neo4j 执行 Cypher 查询，适合图数据库开发者。",
+   "warning": "需要数据库连接账号；写查询可能修改或删除数据。"
+  },
+  "io.github.neo4j-contrib/mcp-neo4j-aura-manager": {
+   "verdict": "optional",
+   "scenarios": [
+    "database",
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "管理 Neo4j Aura 云数据库实例，适合使用 Neo4j 托管服务的团队。",
+   "warning": "需要 Aura 客户端凭据，实例操作会影响计费。"
+  },
+  "co.solidinvoice/mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "让 AI 开票、报价、管客户和追踪付款，适合用 SolidInvoice 的自由职业者或小团队。",
+   "warning": "需要可用 SolidInvoice 实例及账号授权。"
+  },
+  "io.github.sirkirby/unifi-network-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "管理 UniFi 网络设备、客户端、防火墙和 VLAN，适合 homelab 或网络管理员。",
+   "warning": "需要 UniFi 控制台账号，网络配置误操作可能断网。"
+  },
+  "io.github.sirkirby/unifi-access-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "管理 UniFi Access 门禁、凭证、访客和事件，适合维护 UniFi 门禁系统的人。",
+   "warning": "需要 UniFi 控制台账号，门禁权限变更属于高风险操作。"
+  },
+  "io.github.sirkirby/unifi-protect-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "管理 UniFi Protect 摄像头、录像和智能检测，适合 UniFi 安防用户。",
+   "warning": "需要 UniFi 控制台账号，涉及监控视频隐私。"
+  },
+  "io.github.arben-adm/mcp-sequential-thinking": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "用本地 SQLite 保存推理笔记、决策和可恢复会话，适合需要长期项目记忆的人。"
+  },
+  "io.github.bgauryy/octocode-mcp": {
+   "verdict": "recommended",
+   "scenarios": [
+    "general",
+    "research"
+   ],
+   "keyless": true,
+   "zh": "搜索并分析 GitHub 仓库、提取代码和实现线索，很适合编码代理做真实项目调研。"
+  },
+  "io.github.Nutlope/inspo": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "提供真实网站的配色、字体、首屏拆解和 JSX 参考，适合前端找设计灵感。"
+  },
+  "io.github.getsentry/sentry-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "让 AI 查询 Sentry 错误、Issue 和调试上下文，适合用 Sentry 监控应用的团队。",
+   "warning": "需要 Sentry access token，错误数据可能含敏感信息。"
+  },
+  "io.github.marckohlbrugge/sessy": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops",
+    "marketing"
+   ],
+   "keyless": false,
+   "zh": "只读查看 Amazon SES 的退信、事件和投递统计，适合排查事务邮件送达问题。",
+   "warning": "需要 AWS/SES 侧授权或托管服务账号，实际配置成本高。"
+  },
+  "io.github.Vrun-design/openflowkit-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops",
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "让代理在 OpenFlowKit 画布上画架构图或编辑图文件，适合需要可视化系统的人。"
+  },
+  "io.github.TickDB/tickdb-market-data": {
+   "verdict": "optional",
+   "keyless": false,
+   "zh": "查询股票、外汇、加密和指数的实时与历史行情，适合金融数据应用。",
+   "warning": "托管行情服务，通常需要账号或订阅，实时数据还受版权限制。"
+  },
+  "io.github.ClickHouse/mcp-clickhouse": {
+   "verdict": "optional",
+   "scenarios": [
+    "database"
+   ],
+   "keyless": false,
+   "zh": "官方 ClickHouse 查询和探索工具，也支持 chDB，适合分析型数据库用户。",
+   "warning": "需要 ClickHouse 连接信息；查询权限过大时可能读取敏感数据。"
+  },
+  "io.github.AVIDS2/memorix": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "本地优先的项目记忆服务，适合让编码代理记住长期决策和上下文。"
+  },
+  "io.github.feder-cr/invisible-playwright-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend",
+    "research"
+   ],
+   "keyless": true,
+   "zh": "用自然语言驱动真实浏览器点击、输入和读页面，适合网页自动化和测试。",
+   "warning": "浏览器代理可能执行有副作用的操作，登录态环境要谨慎开放。"
+  },
+  "io.github.kody-hq/kody": {
+   "verdict": "optional",
+   "scenarios": [
+    "multi-provider",
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "把代理、任务、包和凭证放进云端控制面，适合团队统一管理 AI 工作流。",
+   "warning": "托管平台会集中保存任务和凭证，需评估信任边界。"
+  },
+  "io.github.artokun/comfyui-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "video"
+   ],
+   "keyless": true,
+   "zh": "让 AI 调 ComfyUI 工作流、生成图片并管理模型和显存，适合本地生成式媒体玩家。",
+   "warning": "需要先跑 ComfyUI，模型文件和显存占用都可能很大。"
+  },
+  "io.github.riponcm/projectmem": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "为每个项目保存本地编码记忆，并提醒别重复失败修复，适合长期维护项目的人。"
+  },
+  "io.github.karanb192/reddit-mcp-buddy": {
+   "verdict": "optional",
+   "scenarios": [
+    "marketing",
+    "research"
+   ],
+   "keyless": true,
+   "zh": "免密钥浏览 Reddit 内容，适合调研社区讨论、竞品反馈和选题。",
+   "warning": "免密钥浏览可能受 Reddit 限流和规则影响；高级分析仍需凭证。"
+  },
+  "io.github.duriantaco/skylos": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "扫描 Python、TypeScript、Go 的死代码、秘密泄露和安全质量问题，适合代码体检。"
+  },
+  "io.github.tufantunc/ssh-mcp": {
+   "verdict": "caution",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "带策略、审批和审计的 SSH 远程访问，适合必须让代理管服务器的团队。",
+   "warning": "远程 shell 能力破坏性很高，必须限制主机、角色和命令白名单。"
+  },
+  "io.github.VibeTensor/attestix": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "给 AI 代理签发身份凭证、委派权限并保存治理证据，适合做代理合规审计。"
+  },
+  "io.github.sbroenne/mcp-server-excel": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "让 AI 操作 Excel 表格、Power Query、DAX 和 VBA，适合重度 Excel 办公用户。",
+   "warning": "仅支持 Windows 且需要本机 Excel，VBA 自动化风险较高。"
+  },
+  "io.github.vercel/next-devtools-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "给 Next.js 开发提供官方诊断和项目上下文，适合 Next.js 开发者日常调试。"
+  },
+  "io.github.mnemox-ai/idea-reality-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "research",
+    "marketing"
+   ],
+   "keyless": true,
+   "zh": "在 GitHub、HN、npm、PyPI 等平台扫描类似产品，给创业或工具点子做现实检验。"
+  },
+  "io.github.Ark0N/codeman": {
+   "verdict": "optional",
+   "scenarios": [
+    "multi-provider"
+   ],
+   "keyless": false,
+   "zh": "统一启动、提问和读取 Claude Code、Codex、Gemini CLI 等编码代理会话。",
+   "warning": "需要配置 Codeman 服务地址，可能依赖其专有控制面。"
+  },
+  "io.github.unbrowse-ai/unbrowse": {
+   "verdict": "caution",
+   "scenarios": [
+    "reverse",
+    "research"
+   ],
+   "keyless": false,
+   "zh": "把网站变成可调用的 API，还能用云端浏览器和保存的登录态执行站点任务。",
+   "warning": "保存登录态和云端浏览会放大账号泄露风险，也可能触碰网站条款。"
+  },
+  "io.github.cartesiancs/cartcut": {
+   "verdict": "optional",
+   "scenarios": [
+    "video"
+   ],
+   "keyless": true,
+   "zh": "让 AI 控制 CartCut 桌面编辑器剪视频、加字幕和特效，适合视频创作者。",
+   "warning": "依赖 CartCut 桌面应用，不是通用视频库。"
+  },
+  "io.github.Get-Concord-AI/concord-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "multi-provider"
+   ],
+   "keyless": true,
+   "zh": "在多个编码代理之间共享工作状态和通信，适合同时跑多套 agent harness 的人。"
+  },
+  "io.github.ethanjyx/openbrand": {
+   "verdict": "optional",
+   "scenarios": [
+    "marketing",
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "从网站提取 Logo、品牌色、背景图和品牌名，适合做品牌页或市场素材整理。"
+  },
+  "io.github.trypostit/trypost": {
+   "verdict": "optional",
+   "scenarios": [
+    "marketing"
+   ],
+   "keyless": false,
+   "zh": "连接各社交平台，让代理规划、撰写并发布内容，适合社媒运营人员。",
+   "warning": "托管服务且需要连接社交账号，自动发帖前要人工审核。"
+  },
+  "io.github.tiliondev/fortress": {
+   "verdict": "caution",
+   "scenarios": [
+    "reverse",
+    "research"
+   ],
+   "keyless": true,
+   "zh": "用隐身浏览器抓取 Cloudflare、DataDome 或验证码背后的页面，适合安全研究和反爬测试。",
+   "warning": "明确用于绕过防护和验证码，可能违反目标网站条款或法律边界。"
+  },
+  "dev.farmjs/docs": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "搜索和阅读 Farm.js 官方文档、示例与配置，适合正在用 Farm.js 的开发者。",
+   "warning": "只服务 Farm.js 生态，离开该框架价值很小。"
+  },
+  "io.github.docling-project/docling-mcp": {
+   "verdict": "recommended",
+   "scenarios": [
+    "research",
+    "writing",
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "把 PDF 和各类文档转成结构化内容，适合经常让 AI 读论文、合同和资料的人。"
+  },
+  "io.github.alisaitteke/photoshop-mcp": {
+   "verdict": "caution",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "让 AI 控制 Photoshop 的生成式功能和批处理流程，适合专业视觉设计工作流。",
+   "warning": "128 个工具很容易撑爆上下文，还需要已授权的 Photoshop 桌面环境。"
+  },
+  "io.github.taybenlor/runno": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "在 Runno 沙箱中运行代码片段，适合想隔离执行 AI 生成代码的开发者。",
+   "conflicts": [
+    "io.github.vndee/llm-sandbox"
+   ]
+  },
+  "io.github.ronak-create/fablecut": {
+   "verdict": "optional",
+   "scenarios": [
+    "video"
+   ],
+   "keyless": true,
+   "zh": "用 JSON 时间线驱动浏览器视频编辑器并导出成片，适合轻量化自动剪辑。"
+  },
+  "io.github.HelpCode-ai/anythingmcp": {
+   "verdict": "caution",
+   "scenarios": [
+    "devops",
+    "database"
+   ],
+   "keyless": false,
+   "zh": "把 REST、SOAP、GraphQL、SQL 等企业系统包装成 MCP 工具，适合集成遗留系统。",
+   "warning": "宣称 561 个连接器，若大量加载会严重膨胀上下文；托管集成还涉及凭证安全。"
+  },
+  "io.github.AnxForever/stylekit-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "提供 StyleKit 的样式、设计 token、配方、lint 和修复能力，适合前端统一视觉规范。",
+   "warning": "依赖 StyleKit 生态，通用性不如主流设计系统工具。"
+  },
+  "io.github.RareSense/Nova3D": {
+   "verdict": "optional",
+   "keyless": false,
+   "zh": "让 AI 生成带命名部件的 3D 模型（GLB 格式），附预览链接和 Blender 脚本，适合做 3D 内容或游戏资产的开发者。",
+   "warning": "生成依赖云端服务，大概率需要注册账号"
+  },
+  "io.github.Kentucky-ai/opentakeoff": {
+   "verdict": "optional",
+   "keyless": false,
+   "zh": "建筑工程算量工具：加载图纸、定比例、测量计数并带出处的导出，适合造价和施工行业人士。",
+   "warning": "极垂直行业工具，且疑似商业 SaaS"
+  },
+  "io.github.chenxiachan/thoughtdag": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "搜索本地历史 AI 对话记录，按文件或短语找回当时的对话片段，适合经常用 AI 编程想回溯上下文的人。"
+  },
+  "io.github.eat-pray-ai/yutu": {
+   "verdict": "optional",
+   "scenarios": [
+    "video",
+    "marketing"
+   ],
+   "keyless": false,
+   "zh": "用 AI 自动化 YouTube 运营工作流：上传、管理视频和频道，适合 YouTube 创作者和运营。",
+   "warning": "需要配置 Google/YouTube API 凭证"
+  },
+  "io.github.cyanheads/obsidian-mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity",
+    "writing"
+   ],
+   "keyless": true,
+   "zh": "让 AI 读写搜索你的 Obsidian 笔记、标签和 frontmatter，Obsidian 重度用户的必备桥。",
+   "warning": "需先装 Obsidian Local REST API 插件并配置本地密钥"
+  },
+  "io.github.Buoy-gg/mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend",
+    "ios"
+   ],
+   "keyless": true,
+   "zh": "让 AI 直接读取和操作正在运行的 React Native 或 Flutter 应用，适合移动开发调试。",
+   "warning": "依赖 Buoy devtools 环境"
+  },
+  "io.github.feimacode/open-design": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend",
+    "marketing"
+   ],
+   "keyless": true,
+   "zh": "给 AI 装上设计技能：生成落地页、PPT、原型、海报等设计产物，适合需要快速出图的独立开发者。"
+  },
+  "io.github.SonarSource/sonarqube-mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "SonarQube 官方 MCP，让 AI 直接查询代码质量和安全扫描结果，适合已用 SonarQube 的团队。",
+   "warning": "需要已有 SonarQube Server/Cloud 实例和 token"
+  },
+  "com.decionis/mcp": {
+   "verdict": "optional",
+   "keyless": false,
+   "zh": "给 AI agent 的高危操作加人工审批闸门，执行前先获得授权，适合对 agent 安全敏感的场景。",
+   "warning": "托管服务，依赖第三方云端审批链路",
+   "conflicts": [
+    "io.github.emiliaprotocol/mcp-server"
+   ]
+  },
+  "io.github.joaoh82/rustunnel": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "把本地服务暴露成公网 HTTPS/TCP/UDP 地址，开源可自托管，适合需要临时演示或 webhook 调试的开发者。"
+  },
+  "com.neon/mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "database"
+   ],
+   "keyless": false,
+   "zh": "Neon 官方 MCP，让 AI 管理 Neon 的 serverless Postgres 项目和数据库，Neon 用户直接装。",
+   "warning": "需要 Neon 云账号"
+  },
+  "io.github.samvallad33/vestige": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "给 AI agent 的操作留带签名的因果日志，出故障可追溯到根因，适合搭建可审计 agent 系统的开发者。",
+   "warning": "概念较新，实际价值待验证"
+  },
+  "io.github.ggozad/haiku-rag": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": true,
+   "zh": "本地优先的 RAG 检索：混合搜索、重排序、带引用的文档问答，适合想私有部署知识库检索的人。",
+   "conflicts": [
+    "io.github.shinpr/mcp-local-rag"
+   ]
+  },
+  "io.github.nirholas/xactions": {
+   "verdict": "caution",
+   "scenarios": [
+    "marketing"
+   ],
+   "keyless": true,
+   "zh": "免 API key 操作 X/Twitter：抓取、发帖、定时、互动分析，适合做社媒自动化但不想付 X API 费用的人。",
+   "warning": "绕过官方 API 抓取违反 X 服务条款，账号有封禁风险"
+  },
+  "io.github.sandbaseai/sandbase-harness": {
+   "verdict": "optional",
+   "keyless": false,
+   "zh": "SandBase Harness agent 平台的 stdio 桥，管理会话、产物和取消操作，仅适合该平台用户。",
+   "warning": "强绑定 SandBase 平台，独立使用无意义"
+  },
+  "io.github.RekklesNA/proxmox-mcp-plus": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "用 AI 管理 Proxmox 虚拟化平台：虚拟机、容器、快照、备份、集群操作，适合自建 homelab 或运维。",
+   "warning": "需要 Proxmox API token"
+  },
+  "io.github.StuMason/coolify": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "用 AI 管理 Coolify 自托管基础设施，含诊断和文档搜索，适合用 Coolify 部署应用的开发者。",
+   "warning": "46 个工具偏多，注意上下文占用"
+  },
+  "io.github.8beeeaaat/touchdesigner-mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "video"
+   ],
+   "keyless": true,
+   "zh": "让 AI 控制 TouchDesigner 做可视化编程和实时视觉项目，适合新媒体艺术和视觉创作者。",
+   "warning": "需安装 TouchDesigner"
+  },
+  "io.github.emiliaprotocol/mcp-server": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "AI agent 高危操作的精确审批协议：请求、跟踪、验证签名回执，适合构建可审计 agent 的人。",
+   "warning": "与 decionis 等审批类 MCP 功能重叠",
+   "conflicts": [
+    "com.decionis/mcp"
+   ]
+  },
+  "io.github.levnikolaevich/hex-research-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": true,
+   "zh": "用研究图谱管理假设、目标、实验跑批和信源质量，适合系统性做深度调研的人。"
+  },
+  "io.github.levnikolaevich/hex-ssh-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "省 token 的 SSH 工具：哈希校验文件加持久 tmux 会话，适合需要 AI 远程操作服务器的人。",
+   "conflicts": [
+    "io.github.bvisible/mcp-ssh-manager"
+   ]
+  },
+  "io.github.levnikolaevich/hex-line-mcp": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "哈希校验的文件编辑 MCP，主打节省 token，适合对上下文成本敏感的重度 AI 编程用户。",
+   "warning": "与编辑器内置文件编辑能力重叠"
+  },
+  "io.github.MaxFreedomPollard/compartment": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "完全离线的加密 agent 持久记忆，无网络无云端无 API key，适合隐私敏感的本地记忆需求。",
+   "conflicts": [
+    "io.github.TeleAI-UAGI/telemem",
+    "io.github.Lyellr88/marm-mcp-server"
+   ]
+  },
+  "io.github.neiltron/apple-health-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "ios",
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "本地查询你的苹果健康数据：睡眠、运动、心率，让 AI 帮你分析身体状况，适合 Apple 生态用户。",
+   "warning": "仅限 macOS，需先导出健康数据"
+  },
+  "io.github.ooples/token-optimizer-mcp": {
+   "verdict": "caution",
+   "keyless": true,
+   "zh": "号称通过缓存压缩和智能文件工具省 60-90% token，适合上下文成本敏感的重度用户。",
+   "warning": "省 token 的宣传数字偏夸张，实际收益需自测"
+  },
+  "io.github.YichengYang-Ethan/oracle3": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "抓取 Kalshi 和 Polymarket 预测市场数据做无套利检查和模拟交易，适合量化交易研究者。",
+   "warning": "极垂直，仅适合预测市场玩家",
+   "conflicts": [
+    "io.github.agent-next/polymarket-paper-trader"
+   ]
+  },
+  "io.github.avansaber/seo-monster": {
+   "verdict": "optional",
+   "scenarios": [
+    "marketing"
+   ],
+   "keyless": false,
+   "zh": "本地优先的 SEO 工具箱：AI 引用追踪、Search Console、GA4、PageSpeed 等，适合网站运营和 SEO 从业者。",
+   "warning": "接 Search Console/GA4 等仍需配置对应 Google 凭证"
+  },
+  "io.github.Ikalus1988/misakanet": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "编程 agent 的失败记忆库：按错误信息检索带证据评级的踩坑教训，避免重复犯错。"
+  },
+  "io.github.oxbshw/watch-skill": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "让 agent 观看视频和实时会话并留时间戳证据，用于核验 agent 自己的工作成果。",
+   "warning": "用途偏实验性"
+  },
+  "io.github.UI5/webcomponents-react-mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "UI5 Web Components for React 的官方文档和 API 助手，仅适合用这套组件库的前端开发。",
+   "warning": "仅对 UI5 技术栈有用"
+  },
+  "ai.ankimcp/anki-mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "让 AI 管理 Anki 记忆卡片：自适应复习、笔记、媒体和牌组管理，适合用 Anki 学习的人。",
+   "warning": "需先安装 AnkiConnect 插件"
+  },
+  "io.github.anyproto/anytype-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity",
+    "writing"
+   ],
+   "keyless": false,
+   "zh": "Anytype 官方 MCP，让 AI 读写你的加密本地优先知识库，适合 Anytype 用户。",
+   "warning": "需要配置 Anytype API 凭证"
+  },
+  "io.github.motherduckdb/mcp-server-motherduck": {
+   "verdict": "optional",
+   "scenarios": [
+    "database"
+   ],
+   "keyless": true,
+   "zh": "让 AI 用 DuckDB/MotherDuck 做 SQL 分析和数据工程，本地 DuckDB 模式免 key，适合数据分析师。",
+   "warning": "用 MotherDuck 云端功能仍需 token"
+  },
+  "io.github.sv-number/mcp-server": {
+   "verdict": "caution",
+   "keyless": false,
+   "zh": "给 AI agent 租用真实手机号并读取短信验证码，用于自动化注册验证流程。",
+   "warning": "接码绕过平台验证属灰色用途，有合规和账号封禁风险"
+  },
+  "io.github.mozilla/firefox-devtools-mcp": {
+   "verdict": "recommended",
+   "scenarios": [
+    "frontend",
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "Mozilla 官方出品：让 AI 控制和调试 Firefox，导航、填表、抓网络请求、看控制台，前端调试利器。",
+   "conflicts": [
+    "io.github.jumodada/drissionpage-mcp"
+   ]
+  },
+  "io.github.kOlapsis/maintenant": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "给 AI 装上 Docker 监控眼睛：看日志、历史、告警，只读不改容器，适合运维排障。"
+  },
+  "io.github.bvisible/mcp-ssh-manager": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "带审批、密码保险箱和审计日志的 SSH 工具，让 AI 安全地远程操作服务器，适合运维。",
+   "conflicts": [
+    "io.github.levnikolaevich/hex-ssh-mcp"
+   ]
+  },
+  "io.github.chrisdoc/hevy-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "让 AI 管理 Hevy 健身应用里的训练、动作和计划数据，适合用 Hevy 记录健身的人。",
+   "warning": "需要 Hevy API key"
+  },
+  "io.github.pab1it0/prometheus-mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "让 AI 查询 Prometheus 监控指标、跑 PromQL，适合用 Prometheus 做监控的运维和 SRE。",
+   "warning": "需要有可访问的 Prometheus 实例"
+  },
+  "io.github.razzant/claudexor": {
+   "verdict": "optional",
+   "scenarios": [
+    "multi-provider"
+   ],
+   "keyless": true,
+   "zh": "在 Claude Code、Codex、Cursor、OpenCode 之间分发编程任务并共享上下文，适合多 agent 玩家。"
+  },
+  "io.github.Muvon/octocode": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "AI 驱动的代码索引器，提供语义搜索和知识图谱，适合需要在大型代码库里精准找代码的人。"
+  },
+  "io.github.partcad/partcad": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "检查、渲染、测试和导出 PartCAD 硬件零件包，适合做硬件开源设计的工程师。",
+   "warning": "极垂直的硬件 CAD 工具"
+  },
+  "io.github.ilyautov/humanizer-ru": {
+   "verdict": "skip",
+   "scenarios": [
+    "writing"
+   ],
+   "keyless": true,
+   "zh": "检测并清洗俄语文本里的 AI 痕迹，给文本打「人类纯度」分数。",
+   "skipReason": "核心用途是去除 AI 生成痕迹、规避 AI 检测，属违规用途"
+  },
+  "io.github.tugcantopaloglu/godot-mcp": {
+   "verdict": "caution",
+   "keyless": true,
+   "zh": "全面控制 Godot 4.x 引擎做 AI 驱动游戏开发，适合 Godot 游戏开发者。",
+   "warning": "165 个工具极易撑爆上下文窗口",
+   "conflicts": [
+    "io.github.tomyud1/godot-mcp"
+   ]
+  },
+  "io.github.salemalem/npmscan": {
+   "verdict": "optional",
+   "scenarios": [
+    "reverse",
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "检测恶意或有漏洞的 npm 包：注册表搜索加 OSV 和 GitHub  advisory 查询，适合装依赖前做安全检查。"
+  },
+  "io.github.r-huijts/strava-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "让 AI 读取你的 Strava 骑行跑步数据，适合用 Strava 的运动爱好者。",
+   "warning": "需要自行申请 Strava API 三个凭证，配置繁琐"
+  },
+  "io.github.PV-Bhat/vibe-check-mcp-server": {
+   "verdict": "caution",
+   "keyless": false,
+   "zh": "给 AI agent 加元认知监督：自适应中断让它反思对齐，防止跑偏。",
+   "warning": "概念实验性强，且需自配 API key，实际收益不明确"
+  },
+  "io.github.agent-next/polymarket-paper-trader": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "用 1 万美元虚拟资金在 Polymarket 真实订单簿上模拟交易，适合测试预测市场策略的人。",
+   "warning": "极垂直",
+   "conflicts": [
+    "io.github.YichengYang-Ethan/oracle3"
+   ]
+  },
+  "io.github.TeleAI-UAGI/telemem": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "电信研究院出品的 agent 长期多模态记忆库，兼容 mem0，可完全本地跑，适合搭建有记忆的 agent。",
+   "conflicts": [
+    "io.github.MaxFreedomPollard/compartment",
+    "io.github.Lyellr88/marm-mcp-server"
+   ]
+  },
+  "io.github.cablate/google-map": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": false,
+   "zh": "18 个谷歌地图工具：地理编码、搜索、路线、天气等，适合需要位置服务的应用开发。",
+   "warning": "需要 Google Maps API key（计费）"
+  },
+  "io.github.krystonschwarze/coolicons": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "按含义搜索 coolicons 图标并直接拿到 SVG 源码和导入语句，适合前端快速找图标。"
+  },
+  "io.github.flytohub/flyto-core": {
+   "verdict": "caution",
+   "keyless": true,
+   "zh": "AI agent 执行引擎：浏览器、文件、Docker、数据、加密等 412 个模块一把梭。",
+   "warning": "412 个模块严重撑爆上下文，违背 MCP 精简原则"
+  },
+  "io.github.jumodada/drissionpage-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend",
+    "reverse"
+   ],
+   "keyless": true,
+   "zh": "基于 DrissionPage 的本地浏览器自动化，让 AI 操作真实浏览器，适合爬虫和网页自动化。",
+   "conflicts": [
+    "io.github.mozilla/firefox-devtools-mcp"
+   ]
+  },
+  "io.github.juyterman1000/entroly": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "AI 上下文工程保障：优化上下文、压缩 AI 成本、验证输出，适合重度 AI 编程用户。",
+   "warning": "功能描述偏营销，实际效果需自测",
+   "conflicts": [
+    "io.github.ooples/token-optimizer-mcp"
+   ]
+  },
+  "io.github.superserve-ai/mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "让 AI 创建和管理 Firecracker microVM 沙箱并在里面执行命令，适合需要安全隔离执行的 agent 场景。",
+   "warning": "托管 SaaS，需要 API key"
+  },
+  "io.github.cdump/evmole": {
+   "verdict": "optional",
+   "scenarios": [
+    "reverse"
+   ],
+   "keyless": true,
+   "zh": "本地结构化分析以太坊 EVM 合约字节码，适合做链上合约逆向和安全研究的开发者。"
+  },
+  "io.github.openaccountants/openaccountants-mcp": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "覆盖 134 个国家的开源税务技能库，由持证会计师核验，适合处理跨国税务问题的人。",
+   "warning": "税务建议仍需专业人士复核"
+  },
+  "io.github.openaccountants/openaccountants": {
+   "verdict": "duplicate",
+   "keyless": true,
+   "zh": "OpenAccountants 同一项目的另一个目录条目。",
+   "conflicts": [
+    "io.github.openaccountants/openaccountants-mcp"
+   ]
+  },
+  "io.github.leancoderkavy/premiere-pro": {
+   "verdict": "optional",
+   "scenarios": [
+    "video"
+   ],
+   "keyless": true,
+   "zh": "本地控制 Adobe Premiere Pro 做视频剪辑工作流自动化，适合视频剪辑师和内容创作者。",
+   "warning": "需安装 Premiere Pro，部分功能可能受限"
+  },
+  "com.gitkraken/gk-cli": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops",
+    "general"
+   ],
+   "keyless": false,
+   "zh": "GitKraken 出品的统一 git 管理：跨 GitHub、GitLab、Bitbucket 管仓库、PR 和 issue。",
+   "warning": "操作各平台仍需对应账号授权"
+  },
+  "io.github.domdomegg/airtable-mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "database",
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "让 AI 读写 Airtable 的表结构、数据表和记录，适合用 Airtable 管理数据的团队。",
+   "warning": "需要 Airtable API key"
+  },
+  "com.zapier/mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity",
+    "marketing"
+   ],
+   "keyless": false,
+   "zh": "Zapier 托管 MCP，一个入口接通 9000 多个应用和 4 万多个动作，最适合想把 AI 接上各种 SaaS 的人。",
+   "warning": "需要 Zapier 账号，用量大需付费"
+  },
+  "io.github.Beever-AI/beever-atlas": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "把团队聊天记录沉淀成带类型的知识图谱和自动生成的 wiki，适合团队知识管理。"
+  },
+  "io.github.delorenj/mcp-server-trello": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "让 AI 管理 Trello 看板，带速率限制和类型安全，适合用 Trello 做项目管理的人。",
+   "warning": "需要 Trello API key 和 token"
+  },
+  "io.github.tomyud1/godot-mcp": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "让 AI 控制 Godot 编辑器做游戏开发，适合 Godot 开发者，与另一款 godot-mcp 实现不同。",
+   "warning": "与 tugcantopaloglu/godot-mcp 功能重叠，二选一即可",
+   "conflicts": [
+    "io.github.tugcantopaloglu/godot-mcp"
+   ]
+  },
+  "io.github.metadist/synaplan": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity",
+    "research"
+   ],
+   "keyless": true,
+   "zh": "自托管 AI 工作区：语义化文档 RAG 搜索、长期记忆和 AI 对话，适合想私有部署的团队。",
+   "warning": "需自行部署服务端"
+  },
+  "io.github.abelljs/abell": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "Abell 静态网站生成器的配套 MCP，仅适合使用 Abell 这一小众框架的开发者。",
+   "warning": "描述信息极少，生态小众"
+  },
+  "io.github.zhuzhaoyun/molio": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity",
+    "research"
+   ],
+   "keyless": true,
+   "zh": "只读访问你本地的 Molio 知识库：搜索、阅读、浏览和 AI 问答，适合 Molio 用户。",
+   "warning": "绑定 Molio 知识库软件"
+  },
+  "io.github.formulahendry/spec-driven-development": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "规格驱动开发工作流 MCP，让 AI 先写规格再写码而不是纯 vibe coding，适合追求工程规范的团队。"
+  },
+  "com.monday/monday.com": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "monday.com 官方 MCP，让 AI 管理项目看板和工单，适合用 monday.com 的团队。",
+   "warning": "需要 monday.com 账号"
+  },
+  "dev.classifier/classifier": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "把最多 1000 条文本按你自定义的标签分类并给出校准置信度，免 API key，适合做数据标注清洗。",
+   "warning": "远程服务，数据需上传到第三方"
+  },
+  "dev.classifier/docs": {
+   "verdict": "duplicate",
+   "keyless": true,
+   "zh": "classifier.dev 同一项目的文档查询入口。",
+   "conflicts": [
+    "dev.classifier/classifier"
+   ]
+  },
+  "io.github.neuledge/context": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "本地优先的文档检索：离线、即时、私密地给 AI agent 提供文档上下文，适合离线开发场景。"
+  },
+  "io.github.Community-Access/accessibility-agents": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "WCAG 2.2 无障碍扫描器：网页、Office、PDF、ePub、Markdown 全覆盖，适合做无障碍合规的前端和内容团队。"
+  },
+  "io.github.Lyellr88/marm-mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "通用记忆 MCP：给 AI 加语义搜索的长期记忆，适合想让 agent 跨会话记事的人。",
+   "conflicts": [
+    "io.github.TeleAI-UAGI/telemem",
+    "io.github.MaxFreedomPollard/compartment"
+   ]
+  },
+  "io.github.shinpr/mcp-local-rag": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": true,
+   "zh": "极简配置的本地 RAG 服务器，让 AI 检索你的本地文档，适合想快速搭私有知识库的人。",
+   "conflicts": [
+    "io.github.ggozad/haiku-rag"
+   ]
+  },
+  "io.github.erpipe-org/mcp-odoo": {
+   "verdict": "optional",
+   "keyless": false,
+   "zh": "让 AI 操作 Odoo ERP，带写入门禁和多实例支持，适合用 Odoo 做企业管理的公司。",
+   "warning": "需要 Odoo 实例的完整账号密码"
+  },
+  "io.github.koreal6803/finlab-ai": {
+   "verdict": "optional",
+   "keyless": false,
+   "zh": "台湾量化交易工具包：900 多个数据栏位、回测和 60 多个策略示例，适合台股量化交易者。",
+   "warning": "依赖 FinLab 平台账号，完整数据需付费订阅"
+  },
+  "io.github.ShaftHQ/shaft-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops",
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "SHAFT 测试框架的浏览器自动化 MCP，支持失败离线诊断，适合做 Web UI 自动化测试的 QA。"
+  },
+  "io.github.drfccv/mcp-server-12306": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "查询 12306 火车票余票信息，让 AI 帮你查票，适合经常坐火车的国内用户。"
+  },
+  "io.github.flohoeller/affectui": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "搜索并安装面向 AI 产品的 React 组件、页面和区块，适合前端快速搭原型。"
+  },
+  "io.github.activeing123/mcptoon": {
+   "verdict": "recommended",
+   "scenarios": [
+    "general",
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "把 MCP 工具和技能改成按需加载索引，大幅省上下文，适合装很多工具的 agent 用户。",
+   "warning": "quickstart 会扫描并写入多种 agent 配置，首次使用前建议备份配置。"
+  },
+  "io.github.indragiek/uniprof": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "用统一方式给程序做 CPU 性能分析，并把结果整理成人或 agent 都能读的形式。"
+  },
+  "io.github.ghost-in-the-droid/android-agent": {
+   "verdict": "caution",
+   "scenarios": [
+    "ios"
+   ],
+   "keyless": true,
+   "zh": "让 agent 操控真实 Android 或 iPhone 做移动自动化，适合 App 测试和移动开发团队。",
+   "warning": "62 个工具会明显占用上下文；还要准备真机或模拟器，误操作风险较高。",
+   "conflicts": [
+    "io.github.domdomegg/computer-use-mcp",
+    "io.github.AmrDab/clawdcursor"
+   ]
+  },
+  "io.github.VectifyAI/pageindex-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "research",
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "把长 PDF 建成可按结构推理检索的索引，适合经常读论文、合同和长报告的人。",
+   "warning": "实际依赖 PageIndex 云服务，需要账号、OAuth 或 API key；免费页数有限。"
+  },
+  "io.github.DeHor-Labs/mcp-fiscal-brasil": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "查询巴西 CNPJ、NF-e、税率和税制规则，适合处理巴西发票与财税业务的人。",
+   "warning": "只面向巴西税制，法规口径和更新时效仍需人工核对。"
+  },
+  "io.github.AmrDab/clawdcursor": {
+   "verdict": "caution",
+   "scenarios": [
+    "general",
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "让 agent 通过鼠标键盘直接操作桌面应用，适合没有 API 时做跨系统兜底自动化。",
+   "warning": "桌面控制权很高，误点击或误输入可能造成真实破坏，最好在隔离环境使用。",
+   "conflicts": [
+    "io.github.domdomegg/computer-use-mcp"
+   ]
+  },
+  "io.github.xang1234/stockscreen-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": true,
+   "zh": "免密钥查看多市场股票筛选、相对强弱和市场宽度，适合个人投资者每日复盘。",
+   "conflicts": [
+    "io.github.aahl/mcp-aktools"
+   ]
+  },
+  "io.github.zhongweili/nanobanana-mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "marketing",
+    "frontend"
+   ],
+   "keyless": false,
+   "zh": "调用 Gemini 做图片生成和编辑，适合想在 agent 里快速出图、改图的创作者。",
+   "warning": "需要 GEMINI_API_KEY，调用量会产生 Google 侧费用。"
+  },
+  "io.github.PlanExeOrg/planexe": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "把一句自然语言需求扩写成项目计划初稿，适合需要快速拆任务和估步骤的人。",
+   "warning": "云端服务需要 PlanExe 账号、API key 和额度；自部署则通常还要 OpenRouter key。"
+  },
+  "io.github.ai-dashboad/flutter-skill": {
+   "verdict": "caution",
+   "scenarios": [
+    "ios",
+    "frontend",
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "让 AI 直接看见并操作运行中的 Web、移动和桌面应用，用自然语言做端到端测试。",
+   "warning": "253 个工具极易撑爆上下文；多平台 SDK 接入和自动化误操作也需要小心。",
+   "conflicts": [
+    "io.github.Arenukvern/flutter-mcp-toolkit"
+   ]
+  },
+  "io.github.Arenukvern/flutter-mcp-toolkit": {
+   "verdict": "optional",
+   "scenarios": [
+    "ios",
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "检查和驱动调试中的 Flutter 应用或游戏，适合 Flutter 开发者做界面调试。",
+   "warning": "需要接入 Flutter debug 会话，不适合直接操作生产应用。",
+   "conflicts": [
+    "io.github.ai-dashboad/flutter-skill"
+   ]
+  },
+  "io.github.Keesan12/martin-loop": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity",
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "给编码 agent 外层加运行、验证、恢复和交接流程，适合管理较长软件任务的人。"
+  },
+  "io.github.aahl/mcp-aktools": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": true,
+   "zh": "通过 AkShare 获取股票和加密货币行情数据，适合量化入门和行情查询。",
+   "warning": "依赖公开数据源和抓取接口，字段或可用性可能随上游变化。",
+   "conflicts": [
+    "io.github.xang1234/stockscreen-mcp"
+   ]
+  },
+  "io.github.domdomegg/computer-use-mcp": {
+   "verdict": "caution",
+   "scenarios": [
+    "general",
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "让 agent 看屏幕并控制鼠标键盘，适合自动化那些没有 API 的桌面软件。",
+   "warning": "等同于把电脑交给模型操作，误删、误发或泄露隐私的风险很高。",
+   "conflicts": [
+    "io.github.AmrDab/clawdcursor",
+    "io.github.ghost-in-the-droid/android-agent"
+   ]
+  },
+  "io.github.colorjs/color-space": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "在两百多种色彩空间之间转换并检查色域，适合前端、设计和图像工具开发者。"
+  },
+  "io.github.BlockRunAI/blockrun-mcp": {
+   "verdict": "caution",
+   "scenarios": [
+    "research",
+    "multi-provider"
+   ],
+   "keyless": true,
+   "zh": "用按次付费的钱包访问搜索、研究、链上数据和预测市场，适合加密玩家。",
+   "warning": "可真实花 USDC 甚至下单交易；19 个工具约占用 14.5K token 上下文。"
+  },
+  "io.github.ruvnet/ruv-swarm": {
+   "verdict": "caution",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": true,
+   "zh": "实验性的神经网络 swarm 编排和 WASM 推理工具，适合研究小型模型调度的人。",
+   "warning": "项目边界复杂、实验性强，生产可用性和长期维护都需要先验证。"
+  },
+  "io.github.mcpware/claude-code-organizer": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "用拖拽界面整理 Claude Code 的记忆、技能、MCP、命令和规则，适合配置很多的人。"
+  },
+  "io.github.lewisdonovan/google-news": {
+   "verdict": "optional",
+   "scenarios": [
+    "general",
+    "research"
+   ],
+   "keyless": true,
+   "zh": "免密钥搜索 Google News、读取头条和文章，适合需要快速追踪新闻的人。"
+  },
+  "io.github.stefanoamorelli/sec-edgar-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": true,
+   "zh": "检索美国 SEC EDGAR 上市公司公告和财报文件，适合美股研究与尽调。",
+   "warning": "SEC 要求配置 User-Agent 标识；这不是 API key，但缺失会被限流。"
+  },
+  "io.github.FunplayAI/funplay-cocos-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "把本地 Cocos Creator 编辑器接到 agent，适合 Cocos 游戏开发者自动处理项目。",
+   "warning": "必须本机安装并运行兼容版本的 Cocos Creator。"
+  },
+  "ai.cotal/cotal": {
+   "verdict": "skip",
+   "keyless": true,
+   "zh": "主要是查询 Cotal 官网、提交反馈、加等待名单和预约电话的营销型入口。",
+   "skipReason": "不是真正管理 Cotal agent 空间的工具，核心价值是官网信息和营销动作。"
+  },
+  "io.github.Goldentrii/agent-recall": {
+   "verdict": "optional",
+   "scenarios": [
+    "general",
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "本地保存 agent 被纠正后的教训并追踪是否遵守，适合长期调教个人 agent。",
+   "conflicts": [
+    "io.github.aayoawoyemi/ori-memory",
+    "io.github.varun29ankuS/shodh-memory",
+    "io.github.plur-ai/plur",
+    "io.github.oleksiijko/pmb-ai"
+   ]
+  },
+  "io.github.yunshenwuchuxun/smart-drawio": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity",
+    "writing",
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "生成、校验、修复和美化可编辑 draw.io 图表，适合经常画架构和流程图的人。"
+  },
+  "io.github.mapbox/mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": false,
+   "zh": "调用 Mapbox 做地理编码、POI 搜索、路线和等时圈，适合开发地图产品的人。",
+   "warning": "需要 MAPBOX_ACCESS_TOKEN，调用量按 Mapbox 计费规则计算。"
+  },
+  "io.github.DMontgomery40/deepseek": {
+   "verdict": "optional",
+   "scenarios": [
+    "multi-provider"
+   ],
+   "keyless": false,
+   "zh": "把 DeepSeek 聊天、补全、文件和余额接口暴露给 agent，适合 DeepSeek 用户。",
+   "warning": "第三方维护而非 DeepSeek 官方实现；需要 DEEPSEEK_API_KEY。"
+  },
+  "io.github.IMNMV/clauder": {
+   "verdict": "optional",
+   "scenarios": [
+    "research",
+    "database"
+   ],
+   "keyless": true,
+   "zh": "把 RStudio 接到 AI 助手做交互式 R 编程和数据分析，适合 R 用户与研究者。",
+   "warning": "需要本机 RStudio/R 环境，执行代码前仍要审查。"
+  },
+  "io.github.spences10/mcp-omnisearch": {
+   "verdict": "optional",
+   "scenarios": [
+    "research",
+    "multi-provider"
+   ],
+   "keyless": false,
+   "zh": "把 Tavily、Brave、Kagi、Exa 等多个搜索提供商统一给 agent 调用。",
+   "warning": "至少需要配置一个搜索服务商 API key；没有 key 的提供商会直接不可用。"
+  },
+  "io.github.OyadotAI/oya-browser": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity",
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "给 agent 一个可接管的真实 Chrome，适合网页流程自动化和录制回放。",
+   "warning": "桌面免费额度有限，云端和团队功能需要登录或付费计划。"
+  },
+  "io.github.ffroliva/gflow-cli": {
+   "verdict": "caution",
+   "scenarios": [
+    "video",
+    "marketing"
+   ],
+   "keyless": false,
+   "zh": "通过 Google Flow 调用 Veo 生成视频、Imagen 生成图片，适合视觉创作者。",
+   "warning": "需要可用的 Google/Flow 账号与配额；走网页自动化，会话和界面变化都易失效。"
+  },
+  "io.github.morluto/jacobian": {
+   "verdict": "optional",
+   "scenarios": [
+    "research",
+    "general"
+   ],
+   "keyless": true,
+   "zh": "为 agent 提供可执行数学计算和独立验证，适合需要减少计算幻觉的人。"
+  },
+  "io.github.andrea9293/mcp-documentation-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "research",
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "本地管理文档并做语义搜索，适合给编码 agent 建私有知识库。",
+   "warning": "首次使用会下载本地 embedding 模型；高级 AI 搜索另需 Gemini key。",
+   "conflicts": [
+    "io.github.bibinprathap/veritasgraph",
+    "io.github.HarimxChoi/google-surf-mcp"
+   ]
+  },
+  "io.github.willyfh/visualtorch": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": true,
+   "zh": "把 PyTorch 模型结构渲染成图或动画，适合机器学习教学和论文讲解。",
+   "warning": "需要能提供可信的 PyTorch 模型源码，复杂模型图可能很庞大。"
+  },
+  "io.github.airbytehq/airbyte": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops",
+    "database"
+   ],
+   "keyless": false,
+   "zh": "用对话创建、诊断和管理 Airbyte 数据管道，适合数据工程和 analytics 团队。",
+   "warning": "需要 Airbyte 账号或已有部署；实时查询等能力只在付费计划提供。"
+  },
+  "io.github.aa0101181514/tw-legal-rag": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": false,
+   "zh": "检索台湾法院判决、法规和行政解释并附引用，适合台湾法律研究。",
+   "warning": "已改为登录制，需要法律侦探账号授权；只覆盖台湾法律资料。"
+  },
+  "io.github.vfarcic/dot-ai": {
+   "verdict": "caution",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "用 AI 查询 Kubernetes 集群、推荐部署方式并辅助排障，适合平台工程团队。",
+   "warning": "仍是 beta，需要 Kubernetes 环境和模型供应商凭据；部署栈较重。"
+  },
+  "dev.svelte/mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "Svelte 官方文档查询和自动修复工具，适合写 Svelte/SvelteKit 的前端开发者。"
+  },
+  "io.github.aayoawoyemi/ori-memory": {
+   "verdict": "optional",
+   "scenarios": [
+    "general",
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "给 agent 提供身份、知识图谱和可搜索的长期记忆，适合打造持续型助手。",
+   "conflicts": [
+    "io.github.Goldentrii/agent-recall",
+    "io.github.varun29ankuS/shodh-memory",
+    "io.github.plur-ai/plur",
+    "io.github.oleksiijko/pmb-ai"
+   ]
+  },
+  "io.github.enuno/unifi-mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "通过官方 UniFi API 查看和管理网络设备，适合使用 UniFi 的家庭或企业网管。",
+   "warning": "需要 UniFi 主机地址、用户名和密码；写操作可能影响整个网络。"
+  },
+  "io.github.no-human-ai/no_human": {
+   "verdict": "caution",
+   "scenarios": [
+    "general",
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "把开发 ticket 交给本地无人值守流程，自动写代码、跑测试并开 PR。",
+   "warning": "需要自己的模型凭据；会自动改代码和开 PR，仓库权限必须最小化。"
+  },
+  "dev.emisar/emisar": {
+   "verdict": "caution",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "通过审批和审计让 agent 操作服务器与生产系统，适合有成熟运维流程的团队。",
+   "warning": "需要账号和 runner 注册 key；本质是高权限生产访问，误配后果严重。"
+  },
+  "io.github.audiojs/audio": {
+   "verdict": "optional",
+   "scenarios": [
+    "video",
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "在本地剪辑、分析和转换音频，支持响度、降噪、EQ、BPM 等处理。"
+  },
+  "io.github.hypothesi/mcp-server-tauri": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "让 AI 助手检查和操作 Tauri v2 应用，适合桌面应用开发者调试界面。",
+   "warning": "只适用于按文档接入的 Tauri v2 应用。"
+  },
+  "net.2anki/mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity",
+    "research",
+    "writing"
+   ],
+   "keyless": false,
+   "zh": "把文本、网页或照片转成 Anki 卡片牌组，适合学生和知识复习用户。",
+   "warning": "需要 2anki 账号 OAuth 登录；免费账户有卡片和照片额度。"
+  },
+  "io.github.bibinprathap/veritasgraph": {
+   "verdict": "caution",
+   "scenarios": [
+    "research",
+    "database"
+   ],
+   "keyless": true,
+   "zh": "离线、带引用的企业 GraphRAG 服务，适合数据不能出网的团队做知识检索。",
+   "warning": "企业级离线图检索部署和维护成本高，小规模知识库不一定划算。",
+   "conflicts": [
+    "io.github.andrea9293/mcp-documentation-server",
+    "io.github.HarimxChoi/google-surf-mcp"
+   ]
+  },
+  "io.github.melonelish/context-engine": {
+   "verdict": "optional",
+   "scenarios": [
+    "general",
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "把日志、检索片段和代码上下文压缩成结构化信号，适合节省模型上下文。"
+  },
+  "com.postman/postman-mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "让 agent 操作 Postman 里的集合、环境和 API 工作流，适合 API 开发团队。",
+   "warning": "需要 Postman API key 和账号；目录元数据把同一 key 重复列了多次。"
+  },
+  "io.github.AliAkhtari78/spotifyscraper": {
+   "verdict": "optional",
+   "scenarios": [
+    "research",
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "免密钥读取 Spotify 公开曲目、歌词和播客信息，适合音乐资料检索。",
+   "warning": "依赖公开页面抓取，Spotify 页面结构变化可能导致失效。"
+  },
+  "ai.packmind/mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops",
+    "productivity",
+    "multi-provider"
+   ],
+   "keyless": false,
+   "zh": "集中管理团队工程规范并同步到 Copilot、Claude、Cursor 等多种 agent。",
+   "warning": "需要 Packmind Cloud 账号或自部署平台，团队 adoption 前要先建 playbook。"
+  },
+  "io.github.saurabhsharma2u/search-console-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "marketing",
+    "frontend"
+   ],
+   "keyless": false,
+   "zh": "统一查询 Google Search Console、Bing、GA4 和 AdSense，适合 SEO 运营。",
+   "warning": "需要分别完成 Google/Bing 等 OAuth 或服务账号配置，setup 不轻。"
+  },
+  "io.github.apollographql/apollo-mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend",
+    "devops",
+    "database"
+   ],
+   "keyless": true,
+   "zh": "把选定 GraphQL 操作包装成 agent 工具，适合已有 GraphQL API 的团队。",
+   "warning": "若暴露 mutation，需要严格允许列表和权限控制；目标 API 自身可能要求认证。"
+  },
+  "io.github.varun29ankuS/shodh-memory": {
+   "verdict": "optional",
+   "scenarios": [
+    "general",
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "给 agent 提供语义搜索、学习和知识图谱式记忆，适合实验长期记忆的人。",
+   "conflicts": [
+    "io.github.Goldentrii/agent-recall",
+    "io.github.aayoawoyemi/ori-memory",
+    "io.github.plur-ai/plur",
+    "io.github.oleksiijko/pmb-ai"
+   ]
+  },
+  "io.github.rhel-lightspeed/linux-mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "只读查看 Linux 系统状态、日志和诊断信息，适合安全的运维排查。"
+  },
+  "io.github.jordanburke/reddit-mcp-server": {
+   "verdict": "caution",
+   "scenarios": [
+    "marketing",
+    "research"
+   ],
+   "keyless": true,
+   "zh": "搜索和浏览 Reddit，也可发帖评论，适合社区研究、运营和内容分析。",
+   "warning": "免 key 只能读且依赖第三方存档；写操作要账号凭据，Reddit API 正收紧。"
+  },
+  "io.github.Higangssh/homebutler": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "告诉 agent 服务器自上次检查后的变化，覆盖 Docker、备份和 Proxmox。"
+  },
+  "io.github.cr7258/elasticsearch-mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "database",
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "让 agent 查询和操作 Elasticsearch 索引与文档，适合搜索和日志平台维护者。",
+   "warning": "需要已有 Elasticsearch 集群；生产集群要限制索引和写权限。"
+  },
+  "io.github.workopia/workopia-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity",
+    "writing"
+   ],
+   "keyless": false,
+   "zh": "搜索企业官网职位并定制简历、求职信，适合正在找工作的人。",
+   "warning": "所有工具都要求 Workopia OAuth 登录，活动会关联到个人账号。"
+  },
+  "io.github.ucsandman/dashclaw": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "给无人值守 agent 加策略检查、审批记录和受控 HTTP 能力，适合企业自动化。",
+   "warning": "需要 DashClaw 服务地址和 API key，先要部署治理后端。"
+  },
+  "io.github.wiresage/mikrotik-mcp": {
+   "verdict": "caution",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "通过 SSH 管理 MikroTik 路由器的防火墙、NAT、DHCP、DNS 和 VPN。",
+   "warning": "需要路由器凭据；错误防火墙或路由操作可能直接断网。"
+  },
+  "io.github.plur-ai/plur": {
+   "verdict": "optional",
+   "scenarios": [
+    "general",
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "本地优先的 agent 长期记忆，可读取、纠正、删除并通过 MCP 共享。",
+   "conflicts": [
+    "io.github.Goldentrii/agent-recall",
+    "io.github.aayoawoyemi/ori-memory",
+    "io.github.varun29ankuS/shodh-memory",
+    "io.github.oleksiijko/pmb-ai"
+   ]
+  },
+  "io.github.FavioVazquez/showtime": {
+   "verdict": "optional",
+   "scenarios": [
+    "video",
+    "marketing"
+   ],
+   "keyless": true,
+   "zh": "在本机生成分镜、配音、音乐和字幕，适合让编码 agent 顺手做演示视频。",
+   "warning": "本地视频生成依赖较多，可能需要较大模型、磁盘和算力。"
+  },
+  "io.github.vishalsachdev/canvas-mcp": {
+   "verdict": "caution",
+   "scenarios": [
+    "productivity",
+    "research"
+   ],
+   "keyless": false,
+   "zh": "连接 Canvas LMS 查询课程、作业、成绩和讨论，适合学生、教师和教学设计者。",
+   "warning": "需要 Canvas API token；最多 128 个工具，且会接触学生数据，隐私要求高。"
+  },
+  "io.github.JSONbored/heyclaude": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity",
+    "general"
+   ],
+   "keyless": true,
+   "zh": "搜索 HeyClaude 目录里的 Claude agents、MCP、技能和工作流，适合找工具的人。"
+  },
+  "io.github.ohad6k/emulo": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "把本地 AI 编程会话日志整理成带时间证据的 you.md 个人工作画像。",
+   "warning": "会读取本地编码会话日志，可能包含代码、路径和私有项目信息。"
+  },
+  "com.squirrelscan/squirrelscan": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend",
+    "marketing",
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "审计网站 SEO、性能、安全和可访问性并给出修复建议，适合站长和前端。",
+   "warning": "本地审计免费；云端渲染、监控和 AI 分析需要账号及额度。"
+  },
+  "io.github.asdecided/core": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops",
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "从仓库里只读检索团队已审定的工程决策，适合需要约束 agent 架构行为的人。"
+  },
+  "io.github.yonatangross/orchestkit": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops",
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "只读搜索并抓取 OrchestKit 官方文档，适合已经在用 OrchestKit 的用户。"
+  },
+  "io.github.noskillish/bankmcp": {
+   "verdict": "caution",
+   "scenarios": [
+    "productivity",
+    "database"
+   ],
+   "keyless": false,
+   "zh": "自托管读取自己的银行账户数据，适合想给个人财务 agent 接入账本的人。",
+   "warning": "需要 Enable Banking 与银行授权；涉及高度敏感的财务数据和合规责任。"
+  },
+  "io.github.guaardvark/guaardvark": {
+   "verdict": "optional",
+   "scenarios": [
+    "video",
+    "marketing",
+    "research"
+   ],
+   "keyless": true,
+   "zh": "把本地 GPU 上的图像、视频、音乐、语音和 RAG 工作室暴露给 agent。",
+   "warning": "必须先安装 Guaardvark 应用，并依赖足够强的本地 GPU 资源。"
+  },
+  "io.github.burningion/video-editing-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "video",
+    "marketing"
+   ],
+   "keyless": false,
+   "zh": "调用 Video Jungle 分析、搜索、生成和编辑视频，适合视频内容团队。",
+   "warning": "需要 VJ_API_KEY，处理量和生成能力取决于 Video Jungle 账户。"
+  },
+  "io.github.Continuum-AI-Corp/orcareplay": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops",
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "读取、回放和分叉已记录的编码 agent 运行过程，适合调试自动化工作流。",
+   "warning": "只有已有兼容格式的 agent 运行记录时才有价值。"
+  },
+  "ai.tetrees.ex/mcp": {
+   "verdict": "caution",
+   "scenarios": [
+    "productivity",
+    "multi-provider"
+   ],
+   "keyless": false,
+   "zh": "在 Tetrees 市场购买、运行和交易所谓可移植 agent 智能包。",
+   "warning": "需要账号 token 和 Points/BYOK；26 个工具较多，市场交易与收益承诺需谨慎。"
+  },
+  "io.github.HarimxChoi/google-surf-mcp": {
+   "verdict": "caution",
+   "scenarios": [
+    "research",
+    "general"
+   ],
+   "keyless": true,
+   "zh": "免 key 用本机 Chrome 搜索网页、论文和代码，并沉淀成本地知识图谱。",
+   "warning": "依赖 Google 页面抓取，CAPTCHA 和反爬会影响稳定性；本地索引进程较重。",
+   "conflicts": [
+    "io.github.andrea9293/mcp-documentation-server",
+    "io.github.bibinprathap/veritasgraph"
+   ]
+  },
+  "io.github.oleksiijko/pmb-ai": {
+   "verdict": "optional",
+   "scenarios": [
+    "general",
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "本地优先的编码 agent 持久记忆，适合想跨会话保留项目上下文的人。",
+   "conflicts": [
+    "io.github.Goldentrii/agent-recall",
+    "io.github.aayoawoyemi/ori-memory",
+    "io.github.varun29ankuS/shodh-memory",
+    "io.github.plur-ai/plur"
+   ]
+  },
+  "io.github.explorium-ai/vibeprospecting": {
+   "verdict": "caution",
+   "scenarios": [
+    "marketing"
+   ],
+   "keyless": false,
+   "zh": "查询 B2B 公司和联系人数据，做线索列表、补充字段、研究和外联。",
+   "warning": "需要 OAuth 登录；联系人数据用于外联时需注意隐私、反垃圾邮件和 GDPR 合规。"
+  },
+  "io.github.Alfanous-team/alfanous": {
+   "verdict": "optional",
+   "scenarios": [
+    "research",
+    "writing"
+   ],
+   "keyless": true,
+   "zh": "搜索古兰经阿拉伯原文、转写和相关内容，适合宗教学术与写作引用。"
+  },
+  "io.github.geolens-io/geolens": {
+   "verdict": "optional",
+   "scenarios": [
+    "database",
+    "research"
+   ],
+   "keyless": false,
+   "zh": "只读查询自托管 GeoLens 空间数据目录、要素、地图和沙盒 SQL。",
+   "warning": "需要先部署 GeoLens 实例；平台本身有用户、RBAC 和 API key 体系。"
+  },
+  "io.github.SupercmoHQ/supercmo": {
+   "verdict": "optional",
+   "scenarios": [
+    "marketing",
+    "video"
+   ],
+   "keyless": false,
+   "zh": "给 agent 接入营销图片、视频和配音生成流程，适合增长和内容团队。",
+   "warning": "明确要求自带各生成服务 key，实际成本和质量取决于所接 provider。"
+  },
+  "io.github.codespar/mcp-bcra": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": true,
+   "zh": "查询阿根廷央行公开数据，如汇率、通胀和储备，适合拉美经济研究。"
+  },
+  "io.github.codespar/mcp-stark-bank": {
+   "verdict": "optional",
+   "keyless": false,
+   "zh": "对接巴西 Stark Bank 的转账、Pix、票据等银行业务，只适合用这家银行的巴西开发者"
+  },
+  "io.github.codespar/mcp-z-api": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "通过 Z-API 这个付费服务收发 WhatsApp 消息，适合需要做 WhatsApp 自动化的拉美用户"
+  },
+  "io.github.Elnaril/uniswap-universal-router-decoder": {
+   "verdict": "optional",
+   "scenarios": [
+    "reverse"
+   ],
+   "keyless": true,
+   "zh": "本地编解码 Uniswap 链上交易 calldata，只读不签名，适合分析链上交易的 Web3 安全/逆向玩家"
+  },
+  "com.speakeasy.ai/platform": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "Speakeasy 的 MCP 管控平台入口，用来统一管理其他 MCP server，前提是你已经在用他家服务"
+  },
+  "io.github.CrowdStrike/falcon-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "reverse",
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "把 AI 接入 CrowdStrike Falcon 做安全分析和响应，适合已采购 Falcon 的企业安全团队"
+  },
+  "io.github.s-stefanov/actual-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "让 AI 读写 Actual Budget 的账目和预算，适合用这款开源自托管记账软件的个人理财用户"
+  },
+  "io.github.SepineTam/stata-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": true,
+   "zh": "让 AI 帮你跑 Stata 回归分析，适合用 Stata 做计量经济学/社科研究的人群，需本地装 Stata"
+  },
+  "io.github.jfarcand/mirroir-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "ios"
+   ],
+   "keyless": true,
+   "zh": "通过 macOS 的 iPhone 镜像功能截图、点按、滑动来控制真机，适合做 iOS 自动化测试的 Mac 用户",
+   "warning": "仅支持 macOS+iPhone Mirroring 环境"
+  },
+  "io.github.sachitrafa/cognitive-ai-memory": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": false,
+   "zh": "带艾宾浩斯遗忘曲线的持久记忆服务，记忆随时间衰减、召回增强，需要自己准备数据库"
+  },
+  "io.github.sachitrafa/yourmemory": {
+   "verdict": "duplicate",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "与 cognitive-ai-memory 同一作者的重复条目",
+   "conflicts": [
+    "io.github.sachitrafa/cognitive-ai-memory"
+   ]
+  },
+  "io.github.HaD0Yun/gopeak": {
+   "verdict": "caution",
+   "keyless": true,
+   "zh": "Godot 引擎的全能 MCP，支持 LSP、调试、截图，适合 Godot 游戏开发者",
+   "warning": "95+ 工具会严重占用上下文窗口"
+  },
+  "io.github.kvoltmer/audionaut": {
+   "verdict": "optional",
+   "scenarios": [
+    "video"
+   ],
+   "keyless": true,
+   "zh": "让 AI 剪辑 Audionaut 多轨音频工程：剪切、淡入淡出、导出，前提是你装了这款音频软件"
+  },
+  "io.github.benbalter/word-to-markdown": {
+   "verdict": "optional",
+   "scenarios": [
+    "writing"
+   ],
+   "keyless": true,
+   "zh": "把 Word docx 转成 Markdown 的小工具，适合经常要处理文档格式转换的写作者"
+  },
+  "io.github.qualixar/superlocalmemory": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "本地优先的 AI 记忆系统，带来源追溯和治理功能，适合想要私有化记忆层的重度用户"
+  },
+  "io.github.Atomic-Mail/mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "给 AI agent 一个可编程邮箱，能收发真实邮件，适合需要 agent 独立收发邮件的场景"
+  },
+  "io.github.TranHoaiHung/figma-ui-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "双向 Figma 集成：AI 既能读设计稿也能直接在画布上画 UI，适合设计转代码的前端"
+  },
+  "io.github.aartiq/servicenow-mcp": {
+   "verdict": "caution",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "覆盖 ServiceNow 全模块的企业级 MCP，适合 ServiceNow 重度企业用户",
+   "warning": "400+ 工具会撑爆上下文；需要 ServiceNow 实例和账号"
+  },
+  "io.github.aartiq/nowaikit": {
+   "verdict": "duplicate",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "与 servicenow-mcp 同一厂商的重复条目",
+   "conflicts": [
+    "io.github.aartiq/servicenow-mcp"
+   ]
+  },
+  "io.github.mldsveda/pyscrappy": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "22 个网页抓取工具把站点数据转成 JSON，适合需要轻量爬虫又不想写代码的人"
+  },
+  "io.github.nirholas/three.ws": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "3D 头像、glTF 工具和链上 agent 身份的集合，比较小众，适合玩 3D/Web3 的实验型用户"
+  },
+  "io.github.nirholas/threews-3d-studio": {
+   "verdict": "optional",
+   "scenarios": [
+    "video"
+   ],
+   "keyless": true,
+   "zh": "文字或图片生成可绑骨、可动画的 3D 模型（GLB），适合做 3D 内容的创作者"
+  },
+  "io.github.nirholas/threews-agent": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "给 agent 配一个 x402 钱包，用 USDC 付费调用服务或自己赚钱，适合玩 agent 支付的 crypto 用户"
+  },
+  "io.github.brekkylab/backlot": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "本地模拟 Slack/Gmail/GitHub/Jira 等 SaaS 的仿真环境，带权限控制，适合做 agent 集成测试的开发者"
+  },
+  "io.github.QVerisAI/mcp": {
+   "verdict": "optional",
+   "keyless": false,
+   "zh": "AI 服务发现和调用审计平台，需要注册拿 API key，适合想统一管理 agent 工具调用的团队"
+  },
+  "io.github.anousss007/blatui": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "Laravel Blade 版的 shadcn/ui 组件库助手，适合用 Laravel 做全栈的 PHP 开发者"
+  },
+  "io.github.fkiene/llmtrim": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "压缩 prompt 和工具输出的代理层，帮你省 token 费用，适合高频使用 AI 的重度用户"
+  },
+  "io.github.dengyier/OpenWorkProof": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "给 agent 工作结果提供可验证的契约证明，比较小众，适合对 agent 产出需要审计的场景"
+  },
+  "com.submitmap/directory": {
+   "verdict": "optional",
+   "scenarios": [
+    "marketing"
+   ],
+   "keyless": true,
+   "zh": "产品发布平台目录，告诉你产品能在哪些平台发、表单怎么填，适合做冷启动推广的独立开发者"
+  },
+  "io.github.SamMorrowDrums/remarkable": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "读取、搜索、管理 reMarkable 电子纸平板上的文档，适合 reMarkable 用户"
+  },
+  "io.github.imshaikot/browsentic": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "让 agent 直接操作你已登录的真实浏览器，适合需要带着登录态做网页自动化的用户"
+  },
+  "io.github.yuque/yuque-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "writing",
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "语雀官方 MCP，把语雀知识库暴露给 AI，适合用语雀做团队文档的国内用户",
+   "warning": "语雀 API 需要 access token"
+  },
+  "io.github.king-of-the-grackles/reddit-research-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "research",
+    "marketing"
+   ],
+   "keyless": true,
+   "zh": "把 Reddit 讨论整理成带引用的结构化调研结果，适合做用户调研、舆情分析的人"
+  },
+  "io.github.sonpiaz/watch-cli": {
+   "verdict": "optional",
+   "scenarios": [
+    "video",
+    "research"
+   ],
+   "keyless": true,
+   "zh": "把社交平台的视频拆成帧+字幕交给 AI 分析，适合做视频内容研究或二创的人"
+  },
+  "io.github.l33tdawg/sage": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "本地运行的共识校验记忆系统，给多个 agent 共享长期记忆，适合多 agent 玩家"
+  },
+  "io.github.tolenonetwork/toleno-mcp": {
+   "verdict": "optional",
+   "keyless": false,
+   "zh": "用自然语言管理 Toleno 挖矿账号，只适用于这个很小众的挖矿平台用户"
+  },
+  "io.github.maxanatsko/mcp-engine": {
+   "verdict": "optional",
+   "scenarios": [
+    "database"
+   ],
+   "keyless": true,
+   "zh": "Power BI 语义模型的 MCP 接口，让 AI 查询 BI 数据，适合用 Power BI 的数据分析师"
+  },
+  "io.github.MobAI-App/mobai-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "ios"
+   ],
+   "keyless": true,
+   "zh": "AI 驱动的 Android/iOS 真机和模拟器自动化，适合做移动端 UI 测试的开发者"
+  },
+  "io.github.ykarapazar/word-mcp-live": {
+   "verdict": "optional",
+   "scenarios": [
+    "writing",
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "实时编辑 Microsoft Word：修订模式、批注、撤销，适合需要 AI 精修 Word 文档的办公人群",
+   "warning": "需要本机安装 Microsoft Word"
+  },
+  "io.github.ArtyMcLabin/Gmail-MCP-Server": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "精简版 Gmail MCP，自动处理 OAuth 认证，适合想让 AI 读发邮件的 Gmail 用户",
+   "warning": "需要配置 Google OAuth 凭证"
+  },
+  "io.github.OpenImageDebugger/oid-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "reverse"
+   ],
+   "keyless": true,
+   "zh": "让 AI 在 gdb/lldb 调试会话中直接查看图像 buffer，适合做图像处理或底层调试的 C++ 开发者"
+  },
+  "io.github.GabrieleLozupone/kokon": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "本地 GPU 离线跑 Qwen-Image 生成编辑图片，适合有显卡且重视隐私的用户",
+   "warning": "需要 Kokon 桌面端和足够显存"
+  },
+  "io.github.marianfoo/mcp-sap-docs": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "SAP 官方文档统一搜索（SAPUI5/CAP/OpenUI5），BM25 全文检索，适合 SAP 生态开发者"
+  },
+  "io.github.pyth-network/mcp": {
+   "verdict": "optional",
+   "keyless": false,
+   "zh": "Pyth 的实时行情数据：加密货币、股票、外汇、大宗商品，适合量化或金融数据玩家",
+   "warning": "Pro 数据服务可能需要订阅"
+  },
+  "io.github.estruyf/vscode-demo-time": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "让 AI 帮你用 Demo Time 插件制作演示和 demo，适合经常做技术分享讲演的开发者"
+  },
+  "io.github.scarletkc/vexor": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "本地文件和代码的语义搜索引擎，适合想在大量文档代码里做语义检索的用户"
+  },
+  "io.github.agenticmail/mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "给 agent 提供真实邮箱和手机号收发短信，能接验证码，适合需要 agent 注册账号的场景",
+   "warning": "托管服务需要账号"
+  },
+  "io.github.PramodDutta/qaskills": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "搜索安装 400+ 软件测试技能包到 MCP 客户端，适合 QA 测试工程师"
+  },
+  "io.github.arc-mcp/arc-1": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "连接 SAP ABAP 系统的 MCP，适合 SAP 企业系统开发者",
+   "warning": "需要 SAP 系统账号"
+  },
+  "io.github.surendranb/google-analytics-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "marketing"
+   ],
+   "keyless": false,
+   "zh": "让 AI 查询 GA4 数据做分析，适合做网站流量运营的市场人员",
+   "warning": "需要 GCP 服务账号凭证"
+  },
+  "io.github.pgEdge/postgres-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "database"
+   ],
+   "keyless": true,
+   "zh": "企业级 PostgreSQL MCP：自然语言查询、向量+全文混合搜索，适合 Postgres 重度用户"
+  },
+  "io.github.cyanheads/git-mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "功能全面的 Git 操作 MCP：clone、commit、worktree 等，适合想让 AI 精细操作 git 的用户",
+   "warning": "多数编码 agent 已内置 git 能力，增量价值有限"
+  },
+  "io.github.formulahendry/code-runner": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "让 AI 直接运行多种编程语言的代码片段，适合需要快速验证代码的场景"
+  },
+  "io.github.nhadaututtheky/neural-memory": {
+   "verdict": "caution",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "类神经激活扩散的记忆系统，适合喜欢折腾 agent 记忆方案的实验型用户",
+   "warning": "55 个工具数量偏多，占用上下文"
+  },
+  "io.github.VictoriaMetrics-Community/mcp-victoriametrics": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "查询 VictoriaMetrics 监控数据和文档，适合用 VM 做监控的运维团队"
+  },
+  "io.github.zwldarren/akshare-one-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": true,
+   "zh": "通过 akshare 获取中国 A 股市场数据，适合做国内股票量化分析的用户"
+  },
+  "io.github.aplaceforallmystuff/mcp-arr": {
+   "verdict": "optional",
+   "scenarios": [
+    "video"
+   ],
+   "keyless": true,
+   "zh": "管理 Sonarr/Radarr/Lidarr 等媒体自动化套件，适合自建家庭影音库的玩家"
+  },
+  "io.github.MarcellM01/tinysearch": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": true,
+   "zh": "自托管的网页调研工具，给 agent 提供搜索能力，适合不想依赖商业搜索 API 的用户"
+  },
+  "io.github.clearcotelabs/clearcote-mcp": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "驱动 Clearcote 浏览器读页面、点击、填表、截图，适合需要浏览器自动化的用户",
+   "warning": "依赖特定 Chromium 浏览器"
+  },
+  "com.uibeats/mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "搜索安装带动效的 React 组件，适合追求页面动效的前端开发者"
+  },
+  "io.github.aloth/olcli": {
+   "verdict": "optional",
+   "scenarios": [
+    "research",
+    "writing"
+   ],
+   "keyless": false,
+   "zh": "从 MCP 客户端操作 Overleaf 项目：编译 PDF、diff、批注，适合用 LaTeX 写论文的科研人",
+   "warning": "靠 Overleaf session cookie 认证，容易过期失效"
+  },
+  "io.github.KyaniteLabs/mcp-video": {
+   "verdict": "skip",
+   "keyless": true,
+   "skipReason": "只是迁移占位包，实际功能已转移到 Kinocut，无独立价值"
+  },
+  "io.github.lobu-ai/lobu": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "给团队 agent 提供共享的、带权限和审计的公司上下文，适合企业知识管理场景"
+  },
+  "io.github.codeofaxel/kiln": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "让 agent 完成 3D 打印全流程：设计、切片、打印、监控，适合有 3D 打印机的创客"
+  },
+  "io.github.SikamikanikoBG/homelab-monitor": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "自托管家庭实验室监控面板，只读暴露主机、Docker、GPU 状态，适合 homelab 玩家"
+  },
+  "io.github.piotr-agier/google-drive-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "访问 Google Drive、Docs、Sheets、Slides、日历，适合深度用 Google 套件的办公用户",
+   "warning": "需要配置 Google OAuth 凭证"
+  },
+  "io.github.morluto/flameox": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "提供本地运行时的证据采集和分析，描述比较抽象，适合对 agent 行为审计感兴趣的实验型用户"
+  },
+  "io.github.achiya-automation/safari-mcp": {
+   "verdict": "caution",
+   "scenarios": [
+    "ios"
+   ],
+   "keyless": true,
+   "zh": "原生 Safari 浏览器自动化，无 Chrome 开销，适合 Mac 上做网页自动化的用户",
+   "warning": "98 个工具偏多占用上下文；仅支持 macOS"
+  },
+  "io.github.omega-memory/core": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "本地优先的编码 agent 持久记忆，号称 LongMemEval 第一，适合想要跨会话记忆的开发者"
+  },
+  "io.github.omega-memory/omega-memory": {
+   "verdict": "duplicate",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "与 omega-memory/core 同一项目的重复条目",
+   "conflicts": [
+    "io.github.omega-memory/core"
+   ]
+  },
+  "io.github.JeanExtreme002/PyMemoryEditor": {
+   "verdict": "optional",
+   "scenarios": [
+    "reverse"
+   ],
+   "keyless": true,
+   "zh": "类似 Cheat Engine 的进程内存读写扫描库，适合做逆向、游戏修改的安全研究人员"
+  },
+  "io.github.comet-ml/opik-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "读取和评分 Opik 的 LLM trace、实验和 prompt，适合用 Comet 做 LLM 评估的团队"
+  },
+  "com.xquik/mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "marketing",
+    "research"
+   ],
+   "keyless": false,
+   "zh": "付费的 X/Twitter 数据 API，号称最快最便宜，适合做推特数据分析抓取的用户",
+   "warning": "商业付费 API"
+  },
+  "io.github.yusong652/itasca-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": true,
+   "zh": "操作 ITASCA 岩土仿真软件（PFC/FLAC3D 等）查文档跑模拟，适合岩土工程科研人员",
+   "warning": "需要安装昂贵的 ITASCA 商业软件"
+  },
+  "io.github.alphavantage/alpha_vantage_mcp": {
+   "verdict": "optional",
+   "keyless": false,
+   "zh": "Alpha Vantage 官方行情数据：股票、外汇、加密、经济指标，适合做金融分析的用户",
+   "warning": "需要 Alpha Vantage API key（免费档有严格限流）"
+  },
+  "io.github.meysam81/parse-dmarc": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "自动抓取解析 DMARC 邮件报告并可视化合规情况，适合管理邮件域名安全的运维"
+  },
+  "io.github.node9-ai/node9": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "给 AI agent 和 MCP 工具调用加访问控制：放行、审批或拦截，适合关心 agent 安全的团队"
+  },
+  "io.github.taisly/agent": {
+   "verdict": "optional",
+   "scenarios": [
+    "marketing",
+    "video"
+   ],
+   "keyless": false,
+   "zh": "一键把视频发布到 TikTok/Reels/Shorts/X/Facebook，适合做多平台分发的内容创作者",
+   "warning": "托管服务需要账号"
+  },
+  "io.github.MPP32/mpp32-mcp-server": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "agent 支付层：一个 MCP 打通五种支付协议调用付费 API，适合玩 agent 经济的实验型用户"
+  },
+  "io.github.cafeTechne/antigravity-link": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "用手机远程控制 Antigravity IDE 会话，适合用这款 IDE 且想远程监控 agent 的用户",
+   "warning": "非常小众，仅限 Antigravity IDE 用户"
+  },
+  "io.github.RLabs-Inc/gemini-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "multi-provider"
+   ],
+   "keyless": false,
+   "zh": "在任意 MCP 客户端调用 Gemini 3 的 30+ 能力：图像、视频、TTS、代码执行，适合多模型玩家",
+   "warning": "需要 Gemini API key"
   }
  },
  "conflictGroups": [

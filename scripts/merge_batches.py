@@ -9,7 +9,7 @@ manual_mcps = set(cur["mcps"].keys())
 manual_skills = set(cur["skills"].keys())
 
 stats = {"mcp_added": 0, "skill_added": 0, "skipped_manual": 0, "errors": []}
-VALID_V = {"recommended","optional","caution","skip"}
+VALID_V = {"recommended","optional","caution","skip","duplicate"}
 VALID_S = {"general","ios","frontend","research","reverse","multi-provider","devops","database","writing","productivity","video","marketing"}
 
 for f in sorted(glob.glob(os.path.join(BASE, "batches", "out*.json"))):
