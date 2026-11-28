@@ -210,7 +210,7 @@ function guideHTML(){
   return DATA.guide.map(sec=>`
   <div class="cgroup" style="margin-bottom:20px">
     <h2 class="sec" style="margin-top:0">${esc(sec.title)}</h2>
-    <p style="color:var(--dim);font-size:.9em;margin-bottom:12px">${esc(sec.intro)}</p>
+    <p style="color:var(--dim);font-size:.9em;margin-bottom:12px">${esc(sec.intro)}${sec.link?` <a href="${sec.link}" target="_blank" style="color:var(--acc)">官方文档 ↗</a>`:""}</p>
     ${sec.items.map(it=>`
     <div style="border-top:1px solid var(--border);padding:12px 0">
       <div style="font-weight:600;margin-bottom:4px">${esc(it.title)}</div>

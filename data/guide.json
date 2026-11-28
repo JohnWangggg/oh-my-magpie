@@ -1,39 +1,72 @@
 {
-  "_meta": {"description": "设置与路由讲解内容，人工策展。每条含 zh 人话讲解 + 复制即用命令 + 坑警告。来源：2026-11-28 本机实测优化全流程。", "updated": "2026-11-28"},
+  "_meta": {"description": "设置与路由讲解，人工策展 + 官方文档(usemagpie.ai/docs)交叉校正。每条含 zh 人话讲解 + 复制即用命令 + 坑警告。", "updated": "2026-11-28"},
   "sections": [
     {
       "id": "routing",
-      "title": "路由：让对的模型干对的活",
-      "intro": "magpie 最核心的能力。多数人只用一个固定模型死撑所有任务，等于白花冤枉钱还慢。路由三件套：分组、自动分级、规则分流。",
+      "title": "路由组：多模型容灾与分流",
+      "intro": "magpie 最核心的能力。多数人只用一个固定模型死撑所有任务，等于白花钱还慢。",
+      "link": "https://usemagpie.ai/docs/intent",
       "items": [
         {
-          "title": "路由组（group）：多模型容灾互为备份",
-          "zh": "把同一模型的多个供应商/账号塞进一个组，一个挂了自动切下一个。smart 路由会优先用额度最先重置的订阅，等于自动榨干每家的免费额度。",
-          "command": "magpie group add 主力组 models=供应商A/模型,供应商B/模型 routing=smart\nmagpie claude group/主力组",
+          "title": "路由组（group）：一个挂了自动切下一个",
+          "zh": "把同一模型的多个供应商/账号塞进一个组，一个耗尽或宕机自动切下一个。smart 路由优先用额度最先重置的订阅，自动榨干每家免费额度。组内容灾管模型，provider fallback 管供应商，两层都要。",
+          "command": "magpie group add 主力组 models=供应商A/模型,供应商B/模型 routing=smart\nmagpie claude group/主力组\nmagpie provider fallback 主供应商 备用供应商/模型",
           "warning": "group add 用已存在的名字会整体替换，先 magpie groups 查看"
         },
         {
-          "title": "零配置建组：template 从你已有的模型自动生成",
-          "zh": "不知道配什么成员？template 直接扫描你现有的全部模型，一键生成三种经典组：smart（难分好/易分便宜）、thrifty（便宜优先兜底升级）、steady（三家互为备份）。",
+          "title": "零配置建组：template 扫描你已有的模型自动生成",
+          "zh": "不知道配什么成员？template 扫描你现有的全部模型，一键生成三种经典组：smart（难分好/易分便宜）、thrifty（便宜优先兜底升级）、steady（三家互为备份）。先 dry-run 看会生成什么，确认再建。",
           "command": "magpie group template        # 先列出会生成什么\nmagpie group template smart   # 确认后再建",
           "warning": ""
         },
         {
-          "title": "effort=auto：自动推理分级，简单题不再浪费 max",
-          "zh": "主力组开启后，分类器模型会判断每个回合的难度自动选推理档位——简单对话走低档省钱，复杂任务才上高档。需要一个便宜快速的分类器模型（任何小模型都行）。",
+          "title": "effort=auto：简单题不再浪费 max 推理",
+          "zh": "开启后分类器模型判断每个回合的难度，自动选推理档位——闲聊走低档省钱，硬任务才上高档。分类器用任何便宜快速的小模型都行，不需要是组成员。",
           "command": "magpie group set 主力组 effort=auto classifier=某家/小模型",
           "warning": "classifier 必须是你实际有 key/订阅的模型"
         },
         {
-          "title": "规则分流：带图自动转视觉、压缩自动转免费",
-          "zh": "两条最值的规则：带图片的回合自动路由到视觉模型；Agent 做上下文压缩时自动切到免费/低档高速模型——压缩摘要不需要智商，别浪费钱。",
-          "command": "magpie group rule add 主力组 use=视觉模型 images\nmagpie group rule add 主力组 use=免费模型 use-effort=low compact",
-          "warning": "规则从上到下匹配，第一条命中的生效；use= 的模型必须是组成员"
+          "title": "意图路由（intent）：按'你在干什么'选模型",
+          "zh": "官方文档里的旗舰功能，多数用户不知道。给规则写一句自然语言意图（如'写或修测试'），回合开始时分类器读你的最新消息判断意图编号，命中就把对应模型排第一。比如：快速问答→便宜的 Flash，写测试→Pro，超长上下文→Kimi。规则还可以配 use-effort，同一模型按意图调不同推理档位。",
+          "command": "magpie group rule add coder use=deepseek/deepseek-v4-flash intent=\"简单问答\" classifier=groq/llama-3.1-8b-instant\nmagpie group rule add coder use=deepseek/deepseek-v4-pro intent=\"写或修测试\"\nmagpie group rule add coder use=deepseek/deepseek-v4-pro use-effort=low intent=\"简单修改\"",
+          "warning": "意图判断每回合只发生一次（你发消息时），分类器超时默认 15 秒可调 classifyTimeout 1-60；classifier= 只需第一条规则带一次"
         },
         {
-          "title": "provider fallback：供应商级最后防线",
-          "zh": "某家供应商额度耗尽或宕机时，请求自动落到备用供应商。组内容灾管模型，fallback 管供应商，两层都要。",
-          "command": "magpie provider fallback 主供应商 备用供应商/模型",
+          "title": "规则分流全家桶：按条件自动转模型",
+          "zh": "规则条件不止意图：tokens（上下文超长转长上下文模型）、images（带图转视觉模型）、reasoning（高推理档位转强模型）、agent（按 Agent 分流）、compact（压缩回合转免费模型——压缩摘要不需要智商）。规则从上到下匹配，第一条命中的生效。",
+          "command": "magpie group rule add 主力组 use=视觉模型 images\nmagpie group rule add 主力组 use=免费模型 use-effort=low compact\nmagpie group rule add 主力组 use=kimi/kimi-k2.5 tokens=128000\nmagpie group rule 主力组            # 查看编号\nmagpie group rule mv 主力组 3 1     # 调整顺序",
+          "warning": "use= 的模型必须是组成员；规则赢过 Stays 设置，每个新回合重新判断"
+        }
+      ]
+    },
+    {
+      "id": "mcphub",
+      "title": "MCP Router 与 Library：一处配置，全员共享",
+      "intro": "Library 是 magpie 的中央仓库：指令、MCP、技能、Hooks、子代理在一处维护，写进每个勾选 Agent 自己的配置文件。MCP Router 则是颠覆性的一步。",
+      "link": "https://usemagpie.ai/docs/mcp-router",
+      "items": [
+        {
+          "title": "MCP Router：装 30 个服务和装 3 个占用一样",
+          "zh": "默认每个 MCP 单独写进各 Agent 配置、各起一份进程。开 Router 后 Agent 只挂一个 magpie 入口：命令型服务全局只跑一份（10 分钟无调用自动休眠），工具按需查找加载——超过 10 个工具时 Agent 只看到 find_tools/call_tool 两个元工具，上下文占用与服务数量脱钩。这是敢放心装 MCP 的前提。",
+          "command": "magpie library mcp router on\nmagpie library          # 查看哪些 Agent 走了 Router、哪些保留独立条目及原因",
+          "warning": "Router 默认关闭；Claude Code/Codex/Pi/Droid/omp 自己会搜索工具所以例外地拿到全量；经 Hub 共享运行的服务 cwd 不是你的项目，依赖路径的工具要传绝对路径"
+        },
+        {
+          "title": "Library 即真相源：sync 修复一切手改",
+          "zh": "Library 每次改动自动备份（保留最近 30 份，各 tab 有 Backups 按钮）。如果你手改或重装了某个 Agent 导致配置漂移，一条 sync 把 Library 重新写进所有 Agent。共享指令写在标记行之间，标记外的内容永远不动。",
+          "command": "magpie library sync",
+          "warning": ""
+        },
+        {
+          "title": "Hooks 与子代理也能统一分发",
+          "zh": "Hooks（回合结束通知、编辑后格式化等）用可移植事件写一次，magpie 翻译成各 Agent 自己的事件名——支持 Claude Code/Codex/Gemini CLI/Cursor/Grok。子代理（subagent）同理：一份 prompt 分发到各 Agent 的子代理目录。",
+          "command": "",
+          "warning": "dsh、omp、Pi 等不支持 Hooks；改动过的 hook 条目会变成'你自己的'不再被 Library 管理"
+        },
+        {
+          "title": "兼容性冷知识：不是所有 Agent 都吃所有服务",
+          "zh": "Codex/Goose/dsh/Grok/Command Code/Zed 不支持 SSE 类型的 MCP；Claude Desktop 完全不支持远程 MCP。条目里的 ${VAR} 变量会按各 Agent 自己的语法翻译，没有变量语法的 Agent 直接不分发该服务。部分 Agent 还支持单工具级开关。",
+          "command": "",
           "warning": ""
         }
       ]
@@ -42,6 +75,7 @@
       "id": "switches",
       "title": "隐形开关：一次开启，永久省心",
       "intro": "settings 里藏着一批默认关闭但开了就回不去的开关。以下全部经本机实测验证，逐条可独立开启。",
+      "link": "https://usemagpie.ai/docs/masking",
       "items": [
         {
           "title": "redact：隐私脱敏",
@@ -83,8 +117,9 @@
     },
     {
       "id": "search",
-      "title": "免 Key 搜索链：白嫖也要有尊严",
-      "intro": "模型自己不会联网时，magpie 的搜索链按顺序fallback。以下全部免 Key，四层容灾。",
+      "title": "免 Key 搜索链",
+      "intro": "模型自己不会联网时，magpie 的搜索链按顺序 fallback。以下全部免 Key，多层容灾。",
+      "link": "",
       "items": [
         {
           "title": "四层免 Key 搜索链",
@@ -96,26 +131,15 @@
     },
     {
       "id": "tokens",
-      "title": "省 Token：RTK + Hub 按需加载",
-      "intro": "上下文就是钱。这三样是本机实测省 35% token 的组合拳。",
+      "title": "省 Token：RTK 压缩",
+      "intro": "上下文就是钱。RTK 是本机实测省 35% token 的单项冠军。",
+      "link": "https://usemagpie.ai/docs/library",
       "items": [
         {
-          "title": "RTK：命令行输出压缩，实测省 35%",
-          "zh": "Agent 跑 shell 命令的输出经 RTK 压缩后再进上下文。本机 9,662 条命令省下 95.2 万 token（35%）。7 个主流 Agent 全覆盖。",
+          "title": "RTK：shell 输出压缩，实测省 35%",
+          "zh": "Agent 跑 shell 命令的输出经 RTK 压缩后再进上下文。本机 9,662 条命令省下 95.2 万 token（35%）。Library › RTK tab 逐 Agent 开启，magpie 可代装 RTK 本体，关闭时 RTK 不在也能正常工作。",
           "command": "magpie library rtk install        # 装 RTK 本体\nmagpie library rtk on claude      # 逐 Agent 开启\nmagpie library rtk                # 查看覆盖率",
-          "warning": "DeepSeek Harness 和 Grok 的 hook 机制不支持，开了也无效"
-        },
-        {
-          "title": "mcpHub：工具再多也不撑爆上下文",
-          "zh": "开了 Hub 后，Agent 只看到 1 个 magpie 入口，工具按需查找加载——装 30 个 MCP 和装 3 个，上下文占用几乎一样。这是敢放心装 MCP 的前提。",
-          "command": "magpie library mcp router on",
-          "warning": "经 Hub 共享运行的 stdio MCP 工作目录不是你的项目，依赖 cwd 的工具（如 sem）调用时要传绝对路径"
-        },
-        {
-          "title": "skillRouter：技能按需触发",
-          "zh": "同理，技能只挂载一个索引，用到才读全文。24 个技能全部随身携带也不占地方。",
-          "command": "magpie library skill router on",
-          "warning": ""
+          "warning": "DeepSeek Harness 和 Grok 的 hook 机制不支持，开了也无效；如果 RTK 已自行装了 hook，不要在 Library 再声明同名 hook，否则每条命令压缩两遍"
         }
       ]
     },
@@ -123,6 +147,7 @@
       "id": "safety",
       "title": "备份与回滚：敢折腾的底气",
       "intro": "所有优化都应该能一键撤销。magpie 的快照机制用好了，随便折腾。",
+      "link": "",
       "items": [
         {
           "title": "profile 快照：改动前必存",
@@ -132,7 +157,7 @@
         },
         {
           "title": "异盘备份：备份和数据别放同一块盘",
-          "zh": "默认 auto-backup 和主数据同盘——硬盘挂了连备份一起没。移到外置盘/网盘，或加密同步到 GitHub 私有仓库。",
+          "zh": "Library 的自动备份（最近 30 份）和主数据同盘——硬盘挂了连备份一起没。整机备份移到外置盘/网盘，或加密同步到 GitHub 私有仓库。",
           "command": "magpie backup ~/备份目录/magpie-backup.zip    # 手动整机备份\nmagpie github on github://你的用户名/私有仓库   # 加密同步",
           "warning": "backup 含 key 和登录态，存放位置注意保密"
         }
@@ -140,30 +165,25 @@
     },
     {
       "id": "pitfalls",
-      "title": "防坑指南：全是实测踩出来的",
-      "intro": "这些坑文档里不会告诉你，每一个都真实消耗过时间。",
+      "title": "防坑指南：实测踩出来的",
+      "intro": "这些坑官方文档不会强调，每一个都真实消耗过时间。",
+      "link": "",
       "items": [
         {
           "title": "绝不手改 magpie 的受管配置文件",
-          "zh": "providers.json / library.json / settings.json 这些文件有锁和校验，手改可能丢配置或损坏状态。一切通过 magpie CLI 或 GUI 改。",
+          "zh": "providers.json / library.json / settings.json 有锁和校验，手改可能丢配置或损坏状态。一切通过 CLI 或 GUI 改。手改了 Agent 侧文件不用慌，magpie library sync 会重写。",
           "command": "",
-          "warning": "唯一例外：Agent 自己的配置文件（如 ~/.claude/settings.json 里清残留环境变量）可以手改"
+          "warning": "唯一例外：Agent 自己的配置文件里清残留环境变量可以手改"
         },
         {
           "title": "MCP 配置写对 ≠ 服务能跑",
-          "zh": "library.json 里结构正确不代表进程能启动。真实案例：xcodebuildmcp 缺 mcp 子命令、scrapling 缺 [ai] extra，都是装了从来不工作的空壳。验证方法：看 Hub 里该服务是否列出工具。",
+          "zh": "library.json 结构正确不代表进程能启动。真实案例：xcodebuildmcp 缺 mcp 子命令、scrapling 缺 [ai] extra，装了从来不工作的空壳。验证方法：看 Hub 里该服务是否列出工具。",
           "command": "",
           "warning": "stdio MCP 务必锁版本：npx -y 包@版本，防止拉到当天刚发布的供应链投毒版本"
         },
         {
-          "title": "Hooks 不要重复收编",
-          "zh": "Library 写 hook 是 append 不去重——RTK 等外部工具自己已装了 hook，Library 里再声明一遍，每条 shell 命令就会跑两遍压缩。",
-          "command": "",
-          "warning": ""
-        },
-        {
           "title": "CLI 没有 library instructions clear",
-          "zh": "想停掉共享指令的分发要用 agents none，网上（包括早期文档）流传的 clear 子命令不存在。",
+          "zh": "想停掉共享指令的分发要用 agents none，网上流传的 clear 子命令不存在。",
           "command": "magpie library instructions agents none",
           "warning": ""
         },
@@ -177,6 +197,18 @@
           "title": "替换 MCP 只能 rm + add",
           "zh": "library mcp add 遇同名直接拒绝，set 子命令又改不了启动命令。换命令只能先 rm 再 add（同名同 agents），magpie 会自动备份旧状态。",
           "command": "magpie library mcp rm 名字\nmagpie library mcp add 名字 新命令 agents=claude,codex",
+          "warning": ""
+        },
+        {
+          "title": "Antigravity 账号有被 Google 封的风险",
+          "zh": "官方文档明确警告：把 Antigravity 的 Claude/Gemini 模型给别的 Agent 用，Google 可能封号。要用就用小号，别用主力账号。",
+          "command": "",
+          "warning": ""
+        },
+        {
+          "title": "远程共享 Router 等于共享你本机的命令执行权",
+          "zh": "MCP Router 对局域网开放时，持有无限制 gateway key 的人可以通过它调用你本机的命令型 MCP——等于以你的权限执行程序。只把 key 给信任的人，或给 key 加上模型/额度限制（受限 key 只能拿到 URL 型服务）。",
+          "command": "",
           "warning": ""
         }
       ]
