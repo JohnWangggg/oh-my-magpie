@@ -1,0 +1,2229 @@
+{
+ "_meta": {
+  "description": "人工策展层：基于 2026-11-28 本机实测（macOS · magpie 0.1.4987）。verdict: recommended=直接推荐 optional=按需 caution=有坑需注意 skip=明确不推荐。verified 表示实机握手/启动验证通过。",
+  "updated": "2026-11-28"
+ },
+ "mcps": {
+  "io.github.cameroncooke/XcodeBuildMCP": {
+   "verdict": "recommended",
+   "scenarios": [
+    "ios"
+   ],
+   "keyless": true,
+   "zh": "原生管理 Xcode 构建、模拟器与调试，iOS/macOS 开发必备",
+   "verified": {
+    "tools": 24,
+    "pinned": "xcodebuildmcp@2.7.0",
+    "install": "magpie library mcp add xcodebuild agents=<agents> -- npx -y xcodebuildmcp@2.7.0 mcp"
+   },
+   "warning": "必须带 mcp 子命令！裸 xcodebuildmcp 只打印帮助（装了是空壳）。目录里有 io.github 和 com.xcodebuildmcp 两个重复条目，是同一个东西"
+  },
+  "io.github.callstackincubator/agent-device": {
+   "verdict": "recommended",
+   "scenarios": [
+    "ios",
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "让 Agent 直接检查、操控、调试 iOS/Android/macOS 真机与模拟器的 UI",
+   "verified": {
+    "tools": 63,
+    "pinned": "agent-device@0.21.41",
+    "install": "magpie library mcp add agent-device agents=<agents> -- npx -y agent-device@0.21.41 mcp"
+   },
+   "warning": "需要 mcp 子命令。63 个工具建议经 mcpHub 按需加载。最新版发布频繁，锁 7 天前稳定版"
+  },
+  "io.github.DeusData/codebase-memory-mcp": {
+   "verdict": "recommended",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "162 种语言的本地代码知识图谱，按符号/调用链/依赖毫秒级查询，大型多仓库省 token 神器",
+   "verified": {
+    "tools": 17,
+    "pinned": "codebase-memory-mcp@0.12.1",
+    "install": "magpie library mcp add codebase-memory agents=<agents> -- npx -y codebase-memory-mcp@0.12.1"
+   },
+   "conflicts": [
+    "io.github.oraios/serena"
+   ]
+  },
+  "io.github.oraios/serena": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "IDE 级符号操作，与 Codebase Memory 功能高度重叠，二选一即可",
+   "conflicts": [
+    "io.github.DeusData/codebase-memory-mcp"
+   ]
+  },
+  "io.github.yamadashy/repomix": {
+   "verdict": "recommended",
+   "scenarios": [
+    "general",
+    "research"
+   ],
+   "keyless": true,
+   "zh": "一键把本地或远程仓库打包为 AI 友好上下文，跨仓库源码调研利器",
+   "verified": {
+    "tools": 6,
+    "pinned": "repomix@1.19.0",
+    "install": "magpie library mcp add repomix agents=<agents> -- npx -y repomix@1.19.0 --mcp"
+   }
+  },
+  "io.github.D4Vinci/Scrapling": {
+   "verdict": "recommended",
+   "scenarios": [
+    "general",
+    "reverse"
+   ],
+   "keyless": true,
+   "zh": "隐身浏览器 + 绕过 Cloudflare 的高级抓取，远强于基础 fetch",
+   "verified": {
+    "tools": 17,
+    "pinned": "scrapling[ai]==0.5.1",
+    "install": "magpie library mcp add scrapling agents=<agents> -- uvx --from \"scrapling[ai]==0.5.1\" scrapling mcp"
+   },
+   "warning": "必须装 [ai] extra！裸 uvx scrapling mcp 报 ModuleNotFoundError 启动即死"
+  },
+  "io.github.Ataraxy-Labs/sem": {
+   "verdict": "recommended",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "实体级代码智能：语义 diff、变更影响面分析，大重构前自动把控影响范围",
+   "verified": {
+    "tools": 8,
+    "pinned": "@ataraxy-labs/sem@0.30.1",
+    "install": "magpie library mcp add sem agents=<agents> -- npx -y @ataraxy-labs/sem@0.30.1 mcp"
+   },
+   "warning": "经 Hub 共享运行时 cwd 不是你的项目，调用需传绝对路径或设 SEM_REPO"
+  },
+  "io.github.blazickjp/arxiv-mcp-server": {
+   "verdict": "recommended",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": true,
+   "zh": "arXiv 论文搜索/全文/语义检索/引用图谱/主题订阅，调研工作流完整闭环",
+   "verified": {
+    "tools": 19,
+    "pinned": "arxiv-mcp-server==0.8.2",
+    "install": "magpie library mcp add arxiv agents=<agents> -- uvx arxiv-mcp-server==0.8.2"
+   }
+  },
+  "io.github.SylphxAI/anymd": {
+   "verdict": "recommended",
+   "scenarios": [
+    "research",
+    "general"
+   ],
+   "keyless": true,
+   "zh": "PDF/Office/EPUB/音视频 → 干净 Markdown，Rust 原生无依赖",
+   "verified": {
+    "tools": 4,
+    "pinned": "@sylphx/anymd@8.5.14",
+    "install": "magpie library mcp add anymd agents=<agents> -- npx -y @sylphx/anymd@8.5.14"
+   }
+  },
+  "io.github.dembrandt/dembrandt": {
+   "verdict": "recommended",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "从任意在线站点提取设计 token（色板/字体/间距/组件），并可对比漂移",
+   "verified": {
+    "tools": 21,
+    "pinned": "dembrandt@0.41.0",
+    "install": "magpie library mcp add dembrandt agents=<agents> -- npx -y dembrandt@0.41.0 mcp"
+   },
+   "warning": "必须带 mcp 子命令！裸 dembrandt 报 missing required argument 'url'"
+  },
+  "io.github.KKKKhazix/aihot": {
+   "verdict": "recommended",
+   "scenarios": [
+    "multi-provider",
+    "general"
+   ],
+   "keyless": true,
+   "zh": "中文 AI 热点雷达，还追踪各订阅（Codex/Claude/Grok/Antigravity）额度重置时间",
+   "verified": {
+    "tools": 11,
+    "remote": "https://aihot.news/api/mcp",
+    "install": "magpie library mcp add aihot https://aihot.news/api/mcp agents=<agents>"
+   }
+  },
+  "io.github.hanzohanzhe/grandet": {
+   "verdict": "recommended",
+   "scenarios": [
+    "multi-provider"
+   ],
+   "keyless": true,
+   "zh": "全网官方/推理商/中转站模型比价与免费额度雷达",
+   "verified": {
+    "remote": "https://grandet.ai/mcp",
+    "install": "magpie library mcp add grandet https://grandet.ai/mcp agents=<agents>"
+   }
+  },
+  "io.github.signerlabs/shipswift": {
+   "verdict": "recommended",
+   "scenarios": [
+    "ios"
+   ],
+   "keyless": true,
+   "zh": "40+ 生产级 SwiftUI 配方远程 MCP，减少 iOS/macOS UI 试错",
+   "verified": {
+    "tools": 6,
+    "remote": "https://api.shipswift.app/mcp",
+    "install": "magpie library mcp add shipswift https://api.shipswift.app/mcp agents=<agents>"
+   }
+  },
+  "io.github.compiler-explorer/compiler-explorer": {
+   "verdict": "recommended",
+   "scenarios": [
+    "reverse",
+    "general"
+   ],
+   "keyless": true,
+   "zh": "godbolt.org 官方 MCP，实时编译查汇编，底层优化与逆向分析利器",
+   "verified": {
+    "tools": 7,
+    "remote": "https://godbolt.org/mcp",
+    "install": "magpie library mcp add compiler-explorer https://godbolt.org/mcp agents=<agents>"
+   }
+  },
+  "io.github.upstash/context7": {
+   "verdict": "recommended",
+   "scenarios": [
+    "general",
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "实时拉取库文档与代码示例，避免模型凭记忆写错版本 API",
+   "verified": {
+    "tools": 2,
+    "remote": "https://mcp.context7.com/mcp",
+    "install": "magpie library mcp add context7 https://mcp.context7.com/mcp agents=<agents>"
+   }
+  },
+  "com.cloudflare.mcp/mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "Cloudflare 官方文档 MCP（注意该条目有 15 个 remote，只需 docs 那一个）",
+   "verified": {
+    "tools": 2,
+    "remote": "https://docs.mcp.cloudflare.com/mcp",
+    "install": "magpie library mcp add cloudflare-docs https://docs.mcp.cloudflare.com/mcp agents=<agents>"
+   }
+  },
+  "ai.exa/exa": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "网页搜索+抓取。与 magpie-web-search/scrapling 有重叠，按需",
+   "verified": {
+    "tools": 2,
+    "remote": "https://mcp.exa.ai/mcp"
+   }
+  },
+  "io.github.mamertofabian/mcp-everything-search": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "macOS 走 Spotlight mdfind 毫秒级文件定位，仅 1 个工具，轻量无负担",
+   "verified": {
+    "tools": 1,
+    "pinned": "mcp-server-everything-search==0.3.3",
+    "install": "magpie library mcp add everything-search agents=<agents> -- uvx mcp-server-everything-search==0.3.3"
+   }
+  },
+  "io.github.DayuanJiang/next-ai-drawio": {
+   "verdict": "optional",
+   "scenarios": [
+    "general",
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "本地浏览器画布交互编辑图表；另有零配置远程版 https://mcp.draw.io/mcp（本机已验证可用）",
+   "verified": {
+    "tools": 4,
+    "remote": "https://mcp.draw.io/mcp",
+    "install": "magpie library mcp add drawio https://mcp.draw.io/mcp agents=<agents>"
+   }
+  },
+  "io.github.bytebase/dbhub": {
+   "verdict": "skip",
+   "scenarios": [],
+   "keyless": false,
+   "zh": "数据库直连查询。需要 DSN 连接串，无数据库使用场景就是纯占位",
+   "skipReason": "需要 DSN 配置，非免配置"
+  },
+  "com.microsoft/microsoft-learn-mcp": {
+   "verdict": "optional",
+   "scenarios": [],
+   "keyless": true,
+   "zh": "微软官方文档。仅当你做 Azure/.NET/微软栈开发时值得装",
+   "verified": {
+    "remote": "https://learn.microsoft.com/api/mcp"
+   }
+  },
+  "io.github.safedep/vet-mcp": {
+   "verdict": "caution",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "供应链投毒拦截，理念好但只有 docker/oci 形式，依赖过重",
+   "skipReason": "仅 docker 形式，无 docker 环境勿装"
+  },
+  "io.github.Jeomon/macos-mcp": {
+   "verdict": "skip",
+   "scenarios": [],
+   "keyless": true,
+   "zh": "macOS 桌面自动化。成熟度低（230★）且与 agent-device/computer-use 重叠",
+   "skipReason": "与 agent-device 重叠且成熟度低"
+  },
+  "io.github.bx33661/wireshark-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "reverse"
+   ],
+   "keyless": true,
+   "zh": "tshark 抓包分析。需要先 brew install wireshark，按需",
+   "warning": "依赖本机安装 tshark"
+  },
+  "io.github.opendatalab/mineru-open-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": false,
+   "zh": "复杂公式/双栏中文论文扫描件解析，需 MINERU_API Key；普通文档 anymd 已够",
+   "skipReason": "需 API Key，与 anymd 部分重叠"
+  },
+  "io.github.docsagent/docsagent": {
+   "verdict": "skip",
+   "scenarios": [],
+   "keyless": true,
+   "zh": "Zotero+Obsidian+Apple Notes 打通。不用这三者就是空壳",
+   "skipReason": "需实际使用 Zotero/Obsidian 才有价值"
+  },
+  "io.github.54yyyu/zotero-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": true,
+   "zh": "Zotero 文献库直连，仅 Zotero 用户有用"
+  },
+  "io.github.microsoft/playwright-mcp": {
+   "verdict": "caution",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "浏览器自动化 25 工具。与 chrome-devtools(33)/magpie-browser 三重叠，建议只留一个日常用",
+   "conflicts": [
+    "chrome-devtools",
+    "magpie-browser"
+   ],
+   "warning": "三套浏览器工具不要同时全开，工具定义白白占用上下文"
+  },
+  "io.github.firecrawl/firecrawl-mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": false,
+   "zh": "抓取服务，与 scrapling 重叠且需 Key，二选一建议 scrapling（免 Key）",
+   "conflicts": [
+    "io.github.D4Vinci/Scrapling"
+   ]
+  },
+  "io.github.tavily-ai/tavily-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": false,
+   "zh": "搜索+提取，需 Key。免 Key 替代：magpie 内置搜索链（You.com/AnySearch/Parallel）"
+  },
+  "io.github.brave/brave-search-mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": false,
+   "zh": "独立索引搜索，需 Key，与 exa 语料不同可交叉验证"
+  },
+  "io.github.morluto/rea": {
+   "verdict": "optional",
+   "scenarios": [
+    "reverse"
+   ],
+   "keyless": true,
+   "zh": "用 AI 逆向分析应用行为与二进制，适合安全研究人员"
+  },
+  "com.browser-use/browser-use": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "让 AI 操作浏览器跑任务、填表单、抓数据",
+   "warning": "实际跑 agent 通常还需自备 LLM Key；与多个浏览器自动化 MCP 重叠",
+   "conflicts": [
+    "io.github.Skyvern-AI/skyvern",
+    "io.github.seleniumbase/seleniumbase",
+    "io.github.feder-cr/aihawk"
+   ]
+  },
+  "io.github.netdata/mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "查询服务器实时监控指标与告警，适合运维排障",
+   "warning": "需先在机器上部署 Netdata agent 才有数据可查"
+  },
+  "io.github.ruvnet/claude-flow": {
+   "verdict": "caution",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "多智能体编排框架，号称提供 87 个 MCP 工具",
+   "warning": "工具数量超大，严重占用上下文窗口；宣传成分重，多数功能可用更简单方案替代"
+  },
+  "io.github.thedaviddias/front-end-checklist": {
+   "verdict": "recommended",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "按 386 条规则检查前端代码和页面质量，适合前端开发者"
+  },
+  "io.github.ChromeDevTools/chrome-devtools-mcp": {
+   "verdict": "recommended",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "官方出品，让 AI 直接用 Chrome DevTools 调试网页"
+  },
+  "io.github.tldraw/tldraw": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "在 tldraw 画布上与 AI 一起画图和视觉协作"
+  },
+  "io.github.ccxt/ccxt-mcp": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "查询 100+ 交易所行情并支持交易，适合量化用户",
+   "warning": "实盘交易需在交易所配置 API Key，误操作有资金风险"
+  },
+  "com.puter/mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "管理 Puter 云桌面上的文件、网站和应用",
+   "warning": "需要注册 Puter 账号，生态较小众"
+  },
+  "io.github.PostHog/mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "查询 PostHog 产品分析数据、Feature Flag 与实验",
+   "warning": "需要 PostHog 账号和 API Key"
+  },
+  "io.github.bytedance/mcp-server-browser": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "字节的浏览器操作 MCP，让 AI 浏览和操作网页",
+   "warning": "与 chrome-devtools-mcp、browser-use 等大量同类重叠",
+   "conflicts": [
+    "io.github.ChromeDevTools/chrome-devtools-mcp",
+    "com.browser-use/browser-use"
+   ]
+  },
+  "io.github.bytedance/mcp-server-commands": {
+   "verdict": "caution",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "让 AI 执行任意 shell 命令的轻量服务",
+   "warning": "可执行任意命令，权限风险高；多数编码 agent 已内置终端能力",
+   "conflicts": [
+    "io.github.wonderwhy-er/desktop-commander"
+   ]
+  },
+  "io.github.bytedance/mcp-server-search": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": true,
+   "zh": "为 AI 提供网页搜索能力，适合资料检索"
+  },
+  "io.github.github/github-mcp-server": {
+   "verdict": "recommended",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": false,
+   "zh": "官方 GitHub 服务，用自然语言管理仓库、Issue 和 PR",
+   "warning": "需要 GitHub 账号授权"
+  },
+  "io.github.feder-cr/aihawk": {
+   "verdict": "caution",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": false,
+   "zh": "按自然语言指令自动浏览、点击、填写网页",
+   "warning": "实际运行需自备 LLM Key；与 browser-use、Skyvern 功能高度重叠",
+   "conflicts": [
+    "com.browser-use/browser-use",
+    "io.github.Skyvern-AI/skyvern"
+   ]
+  },
+  "io.github.t8y2/dbx": {
+   "verdict": "optional",
+   "scenarios": [
+    "database"
+   ],
+   "keyless": true,
+   "zh": "复用 DBX 里已配置的数据库连接，让 AI 直接查库",
+   "warning": "需先安装 DBX 并配置好连接"
+  },
+  "dev.ohmyposh/validator": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "校验 oh-my-posh 终端主题配置是否符合官方 schema",
+   "warning": "仅对 oh-my-posh 用户有用，受众很窄"
+  },
+  "io.github.Skyvern-AI/skyvern": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": false,
+   "zh": "AI 驱动的浏览器自动化，导航、填表、抓数据",
+   "warning": "需要自备 LLM API Key；与 browser-use 等同类重叠",
+   "conflicts": [
+    "com.browser-use/browser-use",
+    "io.github.feder-cr/aihawk"
+   ]
+  },
+  "io.github.screenpipe/screenpipe-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "搜索本地录屏、语音转写等电脑使用记录",
+   "warning": "需先安装并运行 screenpipe 桌面应用持续录制，涉及隐私数据"
+  },
+  "io.github.modelscope/funasr-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "本地离线转写音频，中文识别好，隐私不出机",
+   "warning": "首次使用需下载语音识别模型，依赖 Python 环境"
+  },
+  "io.github.keploy/mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "从 OpenAPI、curl 或真实流量自动生成并跑 API 测试"
+  },
+  "com.gitdiagram/gitdiagram": {
+   "verdict": "recommended",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": true,
+   "zh": "为任意公开 GitHub 仓库生成架构图和讲解，读码利器"
+  },
+  "io.github.GLips/Figma-Context-MCP": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": false,
+   "zh": "读取 Figma 设计稿，让 AI 一次性还原成前端代码",
+   "warning": "需要 Figma API Key"
+  },
+  "io.github.spree/ecommerce-docs": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "为 AI 提供 Spree Commerce 开发文档，做电商二次开发用",
+   "warning": "仅适用于基于 Spree 的电商项目，受众窄"
+  },
+  "com.apify/apify-mcp-server": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": false,
+   "zh": "调用 Apify 商店数千个爬虫，抓取任意网站数据",
+   "warning": "实际需要 Apify API Token，免费额度有限"
+  },
+  "io.github.seleniumbase/seleniumbase": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "基于 CDP 的隐身浏览器自动化，适合测试和抓数据",
+   "warning": "与多个浏览器自动化 MCP 重叠",
+   "conflicts": [
+    "com.browser-use/browser-use",
+    "io.github.ChromeDevTools/chrome-devtools-mcp"
+   ]
+  },
+  "io.github.elie222/inbox-zero": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "搜索 Gmail/Outlook 邮件、存草稿、管理收件规则",
+   "warning": "需要 Google 或微软账号 OAuth 授权"
+  },
+  "io.github.tester-army/e2e": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "打开实时 Web/移动应用会话，辅助调试 e2e 测试定位器",
+   "warning": "需已有 e2e 测试项目才有意义，受众窄"
+  },
+  "io.github.CursorTouch/Windows-MCP": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "让 AI 直接操作 Windows 桌面，点击、输入、操控应用",
+   "warning": "仅支持 Windows 系统"
+  },
+  "io.github.wonderwhy-er/desktop-commander": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "执行终端命令、读写文件、管理进程的经典老牌 MCP",
+   "warning": "与多数编码 agent 内置的 shell 能力重叠",
+   "conflicts": [
+    "io.github.bytedance/mcp-server-commands"
+   ]
+  },
+  "io.github.mobile-next/mobile-mcp": {
+   "verdict": "recommended",
+   "scenarios": [
+    "ios"
+   ],
+   "keyless": true,
+   "zh": "让 AI 直接操控 iOS/Android 模拟器和真机，做移动端自动化测试",
+   "warning": "需本地装好 Xcode 模拟器或 Android SDK/ADB 环境",
+   "conflicts": [
+    "io.github.callstack/agent-device"
+   ]
+  },
+  "io.github.zhouxiaoka/autoclip-mcp": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "把长视频自动剪成带封面字幕的短片，适合内容创作者",
+   "warning": "依赖本地 ffmpeg 等视频处理环境",
+   "conflicts": [
+    "io.github.mutonby/openshorts"
+   ]
+  },
+  "io.github.usekaneo/kaneo": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "在 AI 客户端里管理 Kaneo 的任务、项目和标签",
+   "warning": "需要先部署或注册 Kaneo 实例并配置访问凭证"
+  },
+  "io.github.MervinPraison/praisonai": {
+   "verdict": "optional",
+   "scenarios": [
+    "multi-provider"
+   ],
+   "keyless": false,
+   "zh": "带自我反思的多智能体框架，可挂载 MCP 工具使用",
+   "warning": "本质是 Python 智能体框架而非纯工具服务，需自备模型 API Key"
+  },
+  "dev.openstatus/mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "用 AI 管理 openstatus 的监控、状态页和事故工单",
+   "warning": "需要 openstatus 账号和 API Key",
+   "conflicts": [
+    "com.oneuptime/mcp"
+   ]
+  },
+  "dev.repowise/repowise": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "为编码代理提供代码库图谱、Git 历史和健康度分析",
+   "warning": "项目较新，文档描述偏营销化，实际能力需自行验证"
+  },
+  "io.github.plastic-labs/honcho": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": false,
+   "zh": "给智能体加长期记忆，跨会话学习用户偏好省 token",
+   "warning": "托管服务需注册账号；自托管则需额外部署"
+  },
+  "io.github.apurvsinghgautam/robin": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": false,
+   "zh": "通过 Tor 做暗网 OSINT 情报搜集并生成报告",
+   "warning": "依赖 Tor 环境且需自备模型 API Key，适用场景很窄"
+  },
+  "com.oneuptime/mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "用 AI 管理 OneUptime 的告警、监控、值班和状态页",
+   "warning": "需要 OneUptime 账号和 API Key，与 openstatus 功能重叠",
+   "conflicts": [
+    "dev.openstatus/mcp"
+   ]
+  },
+  "io.github.BuilderIO/agent-native-analytics": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": false,
+   "zh": "连接数据源后用自然语言生成分析图表，类似轻量版 Amplitude",
+   "warning": "Builder.io 托管服务，需要账号，数据需上传到第三方"
+  },
+  "io.github.BuilderIO/agent-native-assets": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": false,
+   "zh": "云端管理图片视频素材，并可生成品牌风格素材",
+   "warning": "Builder.io 托管服务，需要账号，素材存于第三方云"
+  },
+  "io.github.BuilderIO/agent-native-brain": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "把 Slack、会议记录沉淀成可引用的公司知识库",
+   "warning": "Builder.io 托管服务，需要账号，企业数据需上传第三方"
+  },
+  "io.github.mutonby/openshorts": {
+   "verdict": "caution",
+   "keyless": false,
+   "zh": "长视频自动切成竖屏短片并发布到 TikTok/Ins/YouTube",
+   "warning": "发布功能需各平台授权凭证；与 AutoClip 剪辑功能重叠",
+   "conflicts": [
+    "io.github.zhouxiaoka/autoclip-mcp"
+   ]
+  },
+  "io.github.superdesigndev/treg": {
+   "verdict": "caution",
+   "scenarios": [
+    "multi-provider"
+   ],
+   "keyless": false,
+   "zh": "聚合多家工具和数据提供商的统一托管 MCP 网关",
+   "warning": "所有调用经第三方网关转发，存在隐私和可用性风险，需注册账号",
+   "conflicts": [
+    "ai.klavis/strata",
+    "io.github.pollinations/composio"
+   ]
+  },
+  "io.github.irinabuht12-oss/google-meta-ads-ga4-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": false,
+   "zh": "在 AI 里查 Google/Meta 广告和 GA4、搜索控制台数据",
+   "warning": "需要 Google 与 Meta 多平台的 OAuth 授权，配置繁琐"
+  },
+  "com.xcodebuildmcp/XcodeBuildMCP": {
+   "verdict": "recommended",
+   "scenarios": [
+    "ios"
+   ],
+   "keyless": true,
+   "zh": "让 AI 直接编译 Xcode 项目、管理模拟器，iOS 开发必备",
+   "warning": "仅支持 macOS 且需安装 Xcode"
+  },
+  "io.github.FlorianBruniaux/claude-code-guide": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "在任意 MCP 客户端里检索 Claude Code 使用指南",
+   "warning": "内容为第三方整理的指南，可能滞后于官方文档更新"
+  },
+  "io.github.Q00/ouroboros": {
+   "verdict": "caution",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": false,
+   "zh": "让编码代理按验收规格自我评估、迭代进化的实验性框架",
+   "warning": "框架较重、概念实验性强，需接入模型 API，接入成本高"
+  },
+  "io.github.nirholas/claude-code-explorer-mcp": {
+   "verdict": "skip",
+   "keyless": true,
+   "zh": "浏览 Claude Code CLI 的源码、工具和命令",
+   "skipReason": "用途狭窄的新奇工具，直接读源码或用官方文档更直接，实用价值低"
+  },
+  "io.github.wiltodelta/remove-ai-watermarks": {
+   "verdict": "caution",
+   "keyless": true,
+   "zh": "识别并去除图片视频中的 AI 水印和溯源元数据",
+   "warning": "去除 AI 溯源标识存在合规与伦理风险，部分场景可能违反平台政策或法规"
+  },
+  "ai.klavis/strata": {
+   "verdict": "optional",
+   "scenarios": [
+    "multi-provider"
+   ],
+   "keyless": false,
+   "zh": "Klavis 托管的工具路由层，按需渐进加载大量 MCP 工具",
+   "warning": "需要 Klavis 账号和 API Key，请求经第三方托管服务",
+   "conflicts": [
+    "io.github.superdesigndev/treg"
+   ]
+  },
+  "io.github.KnockOutEZ/wigolo": {
+   "verdict": "caution",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": false,
+   "zh": "本地优先的网页情报抓取服务，供编码代理查资料",
+   "warning": "环境变量名为占位符 YOUR_API_KEY，配置文档不规范，需谨慎验证"
+  },
+  "io.github.JerBouma/financetoolkit": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": false,
+   "zh": "从原始财报计算 200 多种金融指标，适合量化研究",
+   "warning": "需要 Financial Modeling Prep 的 API Key"
+  },
+  "io.github.homeassistant-ai/ha-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": false,
+   "zh": "用 AI 全面管理 Home Assistant 智能家居设备和自动化",
+   "warning": "需要有运行中的 Home Assistant 实例并配置访问令牌"
+  },
+  "io.github.pollinations/ask-jev": {
+   "verdict": "skip",
+   "keyless": true,
+   "zh": "用选择题、打分、概率提问的方式评估状态",
+   "skipReason": "描述空洞、价值不明，本质是给模型包一层提问接口，无实际增益"
+  },
+  "io.github.pollinations/composio": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity",
+    "multi-provider"
+   ],
+   "keyless": false,
+   "zh": "通过 Composio 读写 Gmail、GitHub、Sheets、Slack 等应用",
+   "warning": "需要 Composio 账号且各应用需单独 OAuth 授权",
+   "conflicts": [
+    "io.github.superdesigndev/treg"
+   ]
+  },
+  "io.github.pollinations/computer": {
+   "verdict": "caution",
+   "keyless": false,
+   "zh": "一台云端持久化的私人电脑，带文件系统和 bash shell",
+   "warning": "远程托管 shell，文件和命令都在第三方服务器上，勿放敏感数据"
+  },
+  "io.github.callstack/agent-device": {
+   "verdict": "optional",
+   "scenarios": [
+    "ios"
+   ],
+   "keyless": true,
+   "zh": "开源设备控制层，让 AI 操作手机、网页、电视和桌面应用",
+   "warning": "与 mobile-mcp 在移动端场景高度重叠，桌面/电视端支持较新",
+   "conflicts": [
+    "io.github.mobile-next/mobile-mcp"
+   ]
+  },
+  "com.jitsu/mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "用 AI 管理 Jitsu 数据管道的目的地、连接和实时事件",
+   "warning": "需要 Jitsu 账号或自托管实例的访问凭证"
+  },
+  "io.github.atilaahmettaner/tradingview-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": true,
+   "zh": "为 AI 接入 TradingView 行情数据做市场分析和筛选",
+   "warning": "依赖 TradingView 公开数据接口，可能受反爬限制影响稳定性"
+  },
+  "io.github.speedyapply/jobspy": {
+   "verdict": "optional",
+   "scenarios": [
+    "research",
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "聚合搜索 LinkedIn、Indeed 等主流招聘网站的职位信息，适合求职者和 HR 调研。",
+   "warning": "抓取招聘网站可能受反爬限制，稳定性随目标站策略变化"
+  },
+  "io.github.IvanMurzak/Unity-MCP": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "让 AI 直接操作 Unity 编辑器做 3D 游戏开发，适合 Unity 开发者。",
+   "warning": "需在 Unity 编辑器中安装配套插件，仅对 Unity 项目有用"
+  },
+  "io.github.firebase/firebase-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops",
+    "frontend"
+   ],
+   "keyless": false,
+   "zh": "官方 Firebase 助手，管理项目、Firestore、Auth 等，适合 Firebase 开发者。",
+   "warning": "需要本地登录 gcloud/firebase 账号凭证"
+  },
+  "io.github.basicmachines-co/basic-memory": {
+   "verdict": "recommended",
+   "scenarios": [
+    "writing",
+    "productivity",
+    "research"
+   ],
+   "keyless": true,
+   "zh": "用本地 Markdown 文件做持久知识库，AI 可读写双向同步，适合知识管理用户。"
+  },
+  "io.github.antvis/mcp-server-chart": {
+   "verdict": "recommended",
+   "scenarios": [
+    "general",
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "用 AntV 生成各类统计图表，适合需要数据可视化的用户。"
+  },
+  "io.github.haris-musa/excel-mcp-server": {
+   "verdict": "recommended",
+   "scenarios": [
+    "productivity",
+    "general"
+   ],
+   "keyless": true,
+   "zh": "无需安装 Excel 即可创建编辑表格、图表、透视表和公式，适合办公自动化。"
+  },
+  "io.github.tolgee/tolgee": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": false,
+   "zh": "管理 Tolgee 平台的翻译键值、触发机器翻译，适合用 Tolgee 做 i18n 的团队。",
+   "warning": "需要 Tolgee 账号和 API key，仅对使用 Tolgee 的项目有意义"
+  },
+  "io.github.nowork-studio/notfair": {
+   "verdict": "caution",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "一个入口串联 Google、Meta、X 等多个平台的 OAuth 接入，适合多渠道营销管理。",
+   "warning": "需逐个平台完成 OAuth 授权，凭证经过第三方中继，敏感账号需谨慎"
+  },
+  "com.microsoft/template-server-name": {
+   "verdict": "skip",
+   "keyless": true,
+   "zh": "微软的 MCP server 模板示例，仅供开发者参考脚手架。",
+   "skipReason": "空壳模板，非实际可用的服务器"
+  },
+  "com.microsoft/microsoft-fabric": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops",
+    "database"
+   ],
+   "keyless": false,
+   "zh": "操作 Microsoft Fabric 数据平台的官方工具，适合 Fabric 企业用户。",
+   "warning": "需要 Azure/Fabric 账号凭证，面向企业数据平台场景",
+   "conflicts": [
+    "com.microsoft/azure"
+   ]
+  },
+  "com.microsoft/azure": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "官方 Azure 全家桶接入，让 AI 管理各类 Azure 云服务，适合 Azure 用户。",
+   "warning": "需要 Azure 账号登录；工具数量庞大，可能占用大量上下文",
+   "conflicts": [
+    "com.microsoft/microsoft-fabric"
+   ]
+  },
+  "io.github.grafana/mcp-grafana": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "查询 Grafana 仪表盘、数据源和告警，适合用 Grafana 做监控的运维团队。",
+   "warning": "需要自建或云 Grafana 实例及访问凭证"
+  },
+  "io.github.revolist/revogrid-mcp-pro": {
+   "verdict": "skip",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "RevoGrid 表格组件的 Pro 版文档问答服务，适合 RevoGrid 付费用户。",
+   "skipReason": "仅服务单一商业组件库的文档查询，与免费版重叠且适用面极窄",
+   "conflicts": [
+    "io.github.revolist/revogrid-mcp"
+   ]
+  },
+  "io.github.revolist/revogrid-mcp": {
+   "verdict": "caution",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "免 token 查询 RevoGrid 表格组件的结构化文档，适合 RevoGrid 使用者。",
+   "warning": "只对使用 RevoGrid 这一个组件库的项目有用",
+   "conflicts": [
+    "io.github.revolist/revogrid-mcp-pro"
+   ]
+  },
+  "io.github.giancarloerra/socraticode": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "本地代码库索引、语义搜索和依赖图分析，适合需要理解大型代码库的开发者。",
+   "warning": "首次索引大型仓库可能耗时较长",
+   "conflicts": [
+    "io.github.jgravelle/jcodemunch-mcp"
+   ]
+  },
+  "com.omnara/omnara": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "在 Omnara 平台上部署和管理持久运行的 AI agent，适合需要托管 agent 的团队。",
+   "warning": "依赖 Omnara 平台账号，属平台绑定型工具"
+  },
+  "io.github.software-mansion/argent": {
+   "verdict": "optional",
+   "scenarios": [
+    "ios",
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "从 AI 直接驱动 iOS 模拟器、Android 模拟器和 Electron 应用做自动化测试。",
+   "warning": "需要本地已安装相应模拟器/开发环境"
+  },
+  "io.github.butterbase-ai/mcp": {
+   "verdict": "caution",
+   "scenarios": [
+    "devops",
+    "database"
+   ],
+   "keyless": false,
+   "zh": "管理 Butterbase 后端的 schema、认证、函数和部署，适合 Butterbase 用户。",
+   "warning": "绑定单一商业 BaaS 平台，需 API key，社区较小",
+   "conflicts": [
+    "com.supabase/mcp"
+   ]
+  },
+  "com.supabase/mcp": {
+   "verdict": "recommended",
+   "scenarios": [
+    "database",
+    "devops",
+    "frontend"
+   ],
+   "keyless": false,
+   "zh": "官方 Supabase 接入，管理数据库、边缘函数和项目，适合 Supabase 开发者。",
+   "warning": "需要 SUPABASE_ACCESS_TOKEN；注意授权 AI 操作生产数据库的风险"
+  },
+  "ai.vexa/vexa": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "会议机器人接入 Google Meet/Teams/Zoom，获取带说话人标记的实时转录。",
+   "warning": "需 Vexa 服务账号；会议录音转录涉及隐私合规需留意"
+  },
+  "io.github.chrisryugj/kordoc": {
+   "verdict": "optional",
+   "scenarios": [
+    "writing",
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "解析韩文 HWP/HWPX 及常见办公文档为 Markdown，适合处理韩国文档的用户。",
+   "warning": "主要面向韩文文档场景，中文用户用处有限"
+  },
+  "io.github.dgunning/edgartools": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": false,
+   "zh": "查询 SEC EDGAR 全部类型上市公司财报 filings，适合美股研究分析。",
+   "warning": "SEC 要求设置 EDGAR_IDENTITY（姓名+邮箱）作为身份标识"
+  },
+  "io.github.jgravelle/jcodemunch-mcp": {
+   "verdict": "recommended",
+   "scenarios": [
+    "general"
+   ],
+   "keyless": true,
+   "zh": "按符号精确提取函数代码而非整个文件，大幅节省上下文，适合所有写代码的用户。",
+   "conflicts": [
+    "io.github.giancarloerra/socraticode"
+   ]
+  },
+  "io.github.chrisryugj/korean-law-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": true,
+   "zh": "查询韩国法律条文、判例和条约并核验引用，适合韩国法律从业者。",
+   "warning": "仅覆盖韩国法律，面向韩语用户"
+  },
+  "com.medplum/mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "database"
+   ],
+   "keyless": false,
+   "zh": "访问管理 Medplum 上的 FHIR 医疗数据，适合医疗信息化开发者。",
+   "warning": "需 Medplum 账号；涉及医疗健康数据，注意合规要求"
+  },
+  "io.github.nteract/semiotic": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "生成并校验修复 React 图表组件，适合前端数据可视化开发。",
+   "warning": "与 mcp-server-chart 功能有重叠，面向 React 技术栈",
+   "conflicts": [
+    "io.github.antvis/mcp-server-chart"
+   ]
+  },
+  "io.github.brightdata/brightdata-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": false,
+   "zh": "通过 Bright Data 代理网络搜索抓取网页，适合需要稳定大规模抓取的团队。",
+   "warning": "需 API_TOKEN，按用量付费，成本较高"
+  },
+  "io.github.llmsresearch/paperbanana": {
+   "verdict": "optional",
+   "scenarios": [
+    "research",
+    "writing"
+   ],
+   "keyless": true,
+   "zh": "从文字描述生成学术示意图和统计图，适合写论文的科研人员。"
+  },
+  "io.github.dongdongbh/mindwtr": {
+   "verdict": "caution",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "通过 SQLite 或本地 API 做任务管理自动化，默认只读较安全。",
+   "warning": "绑定 Mindwtr 自有任务体系，通用性一般"
+  },
+  "io.github.moorcheh-ai/memanto": {
+   "verdict": "caution",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "为 AI agent 提供持久化语义记忆，适合需要跨会话记忆的用户。",
+   "warning": "与 basic-memory 等记忆类工具功能重叠，生态较新",
+   "conflicts": [
+    "io.github.basicmachines-co/basic-memory"
+   ]
+  },
+  "io.github.usertour/mcp": {
+   "verdict": "optional",
+   "keyless": false,
+   "zh": "管理应用内引导流程、清单和问卷，适合已用 Usertour 的产品团队",
+   "warning": "需有 Usertour 账号才能发挥价值"
+  },
+  "io.github.HUANGCHIHHUNGLeo/claude-real-video": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "让 AI 在本地观看视频并检索看过的内容，适合视频分析场景"
+  },
+  "com.boostedchat/travel": {
+   "verdict": "optional",
+   "keyless": false,
+   "zh": "为 AI 代理提供机票搜索与预订能力，适合旅行类产品开发",
+   "warning": "“比 OTA 便宜”属营销宣传，需自行核实票价",
+   "conflicts": [
+    "io.github.LetsFG/letsfg"
+   ]
+  },
+  "io.github.LetsFG/letsfg": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "搜索并预订机票酒店，适合旅行类 AI 应用场景",
+   "warning": "与 BoostedTravel 功能重叠，按需二选一",
+   "conflicts": [
+    "com.boostedchat/travel"
+   ]
+  },
+  "io.github.containers/kubernetes-mcp-server": {
+   "verdict": "recommended",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "用自然语言管理 Kubernetes 和 OpenShift 集群，适合运维与平台工程师"
+  },
+  "io.github.vybenetwork/vybe-solana-api": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "查询 Solana 链上钱包、交易与市场数据，适合 Web3 开发者",
+   "warning": "与同作者的 solana-mcp-vybe 高度重复，装一个即可",
+   "conflicts": [
+    "io.github.vybenetwork/solana-mcp-vybe"
+   ]
+  },
+  "io.github.vybenetwork/solana-mcp-vybe": {
+   "verdict": "caution",
+   "keyless": true,
+   "zh": "Solana 链上数据与交易开发工具集，适合 Web3 开发者",
+   "warning": "与 vybe-solana-api 是同一项目的重复条目，避免同时安装",
+   "conflicts": [
+    "io.github.vybenetwork/vybe-solana-api"
+   ]
+  },
+  "io.github.bergside/typeui": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": true,
+   "zh": "为 AI 编程工具提供 UI 设计系统与布局提示，适合前端开发者"
+  },
+  "com.figma.mcp/mcp": {
+   "verdict": "recommended",
+   "scenarios": [
+    "frontend"
+   ],
+   "keyless": false,
+   "zh": "把 Figma 设计稿上下文直接接入 AI 编程流程，适合前端和设计师",
+   "warning": "需登录 Figma 账号授权"
+  },
+  "io.github.A9T9/uivision-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "用 OCR 和图像识别操控浏览器与桌面，适合界面自动化需求",
+   "warning": "需先安装 Ui.Vision 桌面应用才能使用"
+  },
+  "io.github.vmoranv/jshookmcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "reverse"
+   ],
+   "keyless": true,
+   "zh": "面向 JavaScript 逆向分析的搜索优先工具集，适合逆向工程师",
+   "warning": "工具多达 735 个，注意上下文占用"
+  },
+  "io.github.zereight/gitlab-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "管理 GitLab 项目、合并请求、流水线和 Wiki，适合 GitLab 用户",
+   "warning": "实际使用通常需配置 GitLab 个人访问令牌"
+  },
+  "com.stripe/mcp": {
+   "verdict": "optional",
+   "keyless": false,
+   "zh": "管理 Stripe 客户、产品与支付，适合接入在线支付的开发者",
+   "warning": "需 Stripe 账号授权，注意勿在密钥中混入生产环境凭证"
+  },
+  "io.github.zhuyansen/new-term-radar": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": false,
+   "zh": "追踪新出现的 AI 模型、产品与搜索热词，适合关注行业动态的人"
+  },
+  "io.github.timescale/pg-aiguide": {
+   "verdict": "optional",
+   "scenarios": [
+    "database"
+   ],
+   "keyless": false,
+   "zh": "查询 PostgreSQL 文档与最佳实践，适合 PG 开发者日常参考",
+   "warning": "远程服务开箱即用；列出的数据库与 OpenAI 凭证仅自托管时需要"
+  },
+  "io.github.OpenOSINT/openosint": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": false,
+   "zh": "开源情报收集工具集，可查邮箱、IP、域名泄露信息，适合安全研究",
+   "warning": "涉及敏感信息采集，注意合规与授权边界"
+  },
+  "io.github.iwe-org/iwe": {
+   "verdict": "optional",
+   "scenarios": [
+    "writing",
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "把 Markdown 笔记目录变成 AI 可检索的知识库，适合笔记重度用户",
+   "warning": "作用于启动时所在目录，需注意启动路径"
+  },
+  "com.relaticle/crm": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": false,
+   "zh": "让 AI 读写开源 CRM 中的客户、商机与任务，适合销售团队",
+   "warning": "写入类操作需 Relaticle 账号，注意数据权限"
+  },
+  "io.github.mims-harvard/tooluniverse": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "keyless": true,
+   "zh": "汇集两千多个科学计算与文献工具，适合生命科学等科研人员",
+   "warning": "工具数量超 2700 个，上下文占用大，建议按需启用"
+  },
+  "io.github.blitzdotdev/blitz": {
+   "verdict": "recommended",
+   "scenarios": [
+    "ios"
+   ],
+   "keyless": true,
+   "zh": "让 AI 全面操控 iOS/macOS 开发流程，适合苹果平台开发者",
+   "warning": "仅限 macOS，需安装 Blitz 原生应用"
+  },
+  "io.github.theopenco/llmgateway": {
+   "verdict": "optional",
+   "scenarios": [
+    "multi-provider"
+   ],
+   "keyless": false,
+   "zh": "一个入口调用多家大模型并查看用量费用，适合多模型使用者",
+   "warning": "托管版本需注册账号，调用模型按量计费"
+  },
+  "io.github.kubeshop/testkube-mcp": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": false,
+   "zh": "用 AI 管理 Testkube 测试工作流与执行记录，适合 K8s 测试团队",
+   "warning": "仅对已在用 Testkube 的团队有价值"
+  },
+  "io.github.patrickchugh/terravision": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "根据提示或 Terraform 代码生成云架构图，适合写架构文档的人",
+   "warning": "本地运行依赖 Graphviz 等组件"
+  },
+  "io.github.svnscha/mcp-windbg": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "用 WinDbg 分析 Windows 崩溃转储文件，适合 Windows 平台调试工程师",
+   "warning": "仅适用于 Windows 环境"
+  },
+  "io.github.silverstein/minutes": {
+   "verdict": "recommended",
+   "scenarios": [
+    "productivity"
+   ],
+   "keyless": true,
+   "zh": "本地录制转写并检索会议内容，适合注重隐私的重度会议用户"
+  },
+  "io.github.hashicorp/terraform-mcp-server": {
+   "verdict": "recommended",
+   "scenarios": [
+    "devops"
+   ],
+   "keyless": true,
+   "zh": "生成更准确的 Terraform 代码并查询 registry，适合基础设施工程师",
+   "warning": "HCP Terraform 自动化等高级功能需额外令牌"
+  },
+  "io.github.robotmcp/ros-mcp-server": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "把 AI 接入 ROS 机器人系统进行控制与交互，适合机器人开发者"
+  },
+  "io.github.mohitagw15856/pm-claude-skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity",
+    "writing"
+   ],
+   "keyless": true,
+   "zh": "检索千余条产品与职场类 Agent 技能模板，适合产品经理和文职场景",
+   "warning": "本质是 Markdown 技能内容库，与直接安装 Claude 插件功能重叠"
+  },
+  "io.github.akfamily/aktools": {
+   "verdict": "optional",
+   "scenarios": [
+    "database",
+    "research"
+   ],
+   "keyless": true,
+   "zh": "查询 AKShare 股票、期货、基金与宏观数据，适合中文金融数据分析",
+   "warning": "通常需先在本地启动 AKTools 服务"
+  },
+  "com.empryo/docs": {
+   "verdict": "optional",
+   "keyless": true,
+   "zh": "只读检索 Empryo 产品文档，仅适合 Empryo 用户",
+   "warning": "服务范围仅限单一厂商文档，适用面很窄"
+  }
+ },
+ "conflictGroups": [
+  {
+   "name": "记忆服务器",
+   "members": [
+    "memory",
+    "magpie-memory",
+    "nowledge-mem",
+    "io.github.basicmachines-co/basic-memory"
+   ],
+   "advice": "别同时全开。nowledge-mem 最全（76 工具），magpie-memory 轻量；商店里一堆 xxx-memory 基本都是同类，选一个就够"
+  },
+  {
+   "name": "浏览器自动化",
+   "members": [
+    "io.github.microsoft/playwright-mcp",
+    "chrome-devtools",
+    "magpie-browser"
+   ],
+   "advice": "日常用 magpie-browser（借真实登录态），前端调试开 chrome-devtools，playwright 留给 E2E 测试"
+  },
+  {
+   "name": "网页抓取",
+   "members": [
+    "io.github.D4Vinci/Scrapling",
+    "io.github.firecrawl/firecrawl-mcp-server",
+    "fetch",
+    "exa"
+   ],
+   "advice": "免 Key 首选 scrapling（能过 Cloudflare），轻量抓取 fetch 即可"
+  },
+  {
+   "name": "代码智能",
+   "members": [
+    "io.github.DeusData/codebase-memory-mcp",
+    "io.github.oraios/serena",
+    "io.github.Ataraxy-Labs/sem"
+   ],
+   "advice": "codebase-memory（图谱查询）与 sem（变更影响面）互补，serena 与前两者重叠"
+  }
+ ],
+ "skills": {
+  "obra/superpowers": {
+   "verdict": "recommended",
+   "zh": "顶级工程方法论：brainstorming/systematic-debugging/TDD/verification-before-completion",
+   "warning": "认准 obra！有 6 个同名 superpowers 营销镜像包（101-skills/magentosh/qu-skills/skills-shell/its-a-skill-issue/bankai-skills）勿装"
+  },
+  "mattpocock/skills": {
+   "verdict": "recommended",
+   "zh": "全库安装量第1。切忌全装54个，精选 grill-me/tdd/improve-codebase-architecture/handoff/triage",
+   "warning": "按需勾选，别全开"
+  },
+  "emilkowalski/skills": {
+   "verdict": "recommended",
+   "zh": "顶级交互/动效设计，含 apple-design 与 write-swift，Apple 生态+前端双杀",
+   "scenarios": [
+    "ios",
+    "frontend"
+   ]
+  },
+  "pbakaus/impeccable": {
+   "verdict": "recommended",
+   "zh": "收尾打磨套件 polish/critique/audit/delight，AI 自动当设计总监",
+   "scenarios": [
+    "frontend"
+   ]
+  },
+  "juliusbrussee/caveman": {
+   "verdict": "recommended",
+   "zh": "极简输出压缩套件，省 50%+ token，与 RTK 互补"
+  },
+  "vercel-labs/agent-skills": {
+   "verdict": "recommended",
+   "zh": "React 最佳实践/Web Design Guidelines 官方出品",
+   "scenarios": [
+    "frontend"
+   ]
+  },
+  "addyosmani/agent-skills": {
+   "verdict": "recommended",
+   "zh": "Google 工程大牛出品：规格驱动开发/性能/安全/ADR，按需挑 5-8 个"
+  },
+  "kepano/obsidian-skills": {
+   "verdict": "optional",
+   "zh": "Obsidian CEO 出品，含网页净化 defuddle，配合记忆工具极佳",
+   "scenarios": [
+    "research"
+   ]
+  },
+  "dietrichgebert/ponytail": {
+   "verdict": "optional",
+   "zh": "懒惰资深架构师模式，专治 AI 过度设计"
+  },
+  "lllllllama/rigorpilot-skills": {
+   "verdict": "optional",
+   "zh": "论文解析/仓库摸底/复现审计，科研调研向",
+   "scenarios": [
+    "research"
+   ]
+  },
+  "liarjsdev/liarjs-skills": {
+   "verdict": "optional",
+   "zh": "浏览器指纹审计/stealth 验证，指纹自动化项目专用"
+  },
+  "larksuite/cli": {
+   "verdict": "optional",
+   "zh": "飞书文档/多维表/IM/日历 28 技能，国内协作场景"
+  },
+  "cloudflare/security-audit-skill": {
+   "verdict": "optional",
+   "zh": "Cloudflare 官方轻量安全审计，发布前扫鉴权与注入"
+  },
+  "heygen-com/hyperframes": {
+   "verdict": "optional",
+   "scenarios": [
+    "video"
+   ],
+   "zh": "教 Agent 用 HTML 写视频、渲染 MP4，适合用代码做视频剪辑与动效的人",
+   "warning": "技能多达 32 个，全装浪费上下文，建议按需安装核心几个",
+   "pick": [
+    "hyperframes-cli",
+    "hyperframes-core",
+    "hyperframes-animation",
+    "remotion-to-hyperframes"
+   ]
+  },
+  "microsoft/azure-skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "zh": "微软官方 Azure 部署、诊断与合规技能，适合 Azure 云上开发者",
+   "warning": "32 个技能全装体积大，按需选择"
+  },
+  "prime-skills/runcomfy-agent-skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "video"
+   ],
+   "zh": "教 Agent 调用各类图像视频生成模型，适合 AI 视觉内容创作者",
+   "warning": "大量技能绑定具体模型版本易过时，且依赖 RunComfy 付费服务",
+   "pick": [
+    "video-edit",
+    "image-edit",
+    "ai-image-generation",
+    "ai-video-generation"
+   ]
+  },
+  "leonxlnx/taste-skill": {
+   "verdict": "recommended",
+   "scenarios": [
+    "frontend"
+   ],
+   "zh": "教 Agent 摆脱 AI 味通用页面、做出有审美的高端前端设计",
+   "warning": "含重复版本技能（如 design-taste-frontend-v1），别全装",
+   "pick": [
+    "design-taste-frontend",
+    "redesign-existing-projects",
+    "minimalist-ui"
+   ]
+  },
+  "coreyhaines31/marketingskills": {
+   "verdict": "optional",
+   "scenarios": [
+    "marketing"
+   ],
+   "zh": "SEO、文案、转化优化等营销方法论合集，适合独立开发者和增长团队",
+   "warning": "48 个技能量大，全装浪费上下文，按需挑选",
+   "pick": [
+    "seo-audit",
+    "copywriting",
+    "copy-editing",
+    "content-strategy"
+   ]
+  },
+  "101-skills/superpowers": {
+   "verdict": "skip",
+   "zh": "抄袭 superpowers 的刷榜营销包，无原创价值",
+   "warning": "与多个同名仓库互相抄袭，正主是 obra/superpowers"
+  },
+  "vercel-labs/skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "zh": "官方 find-skills 技能，教 Agent 按需发现和安装其他技能"
+  },
+  "magentosh/superpowers": {
+   "verdict": "skip",
+   "zh": "抄袭 superpowers 的刷榜营销包，无原创价值",
+   "warning": "与多个同名仓库互相抄袭，正主是 obra/superpowers"
+  },
+  "google/agents-cli": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "zh": "教 Agent 用 Google ADK 构建、评估和部署 AI Agent，适合谷歌云用户"
+  },
+  "anthropics/skills": {
+   "verdict": "recommended",
+   "scenarios": [
+    "general",
+    "writing",
+    "productivity"
+   ],
+   "zh": "Anthropic 官方技能集：文档处理、前端设计、技能创作等通用方法论",
+   "warning": "技能较多，建议按需安装而非全装"
+  },
+  "prisma/skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "database"
+   ],
+   "zh": "官方 Prisma ORM 与 Postgres 使用技能，适合用 Prisma 的全栈开发者",
+   "warning": "部分技能推广自家 Prisma Postgres 服务"
+  },
+  "remotion-dev/skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "video"
+   ],
+   "zh": "官方 Remotion 技能，教 Agent 用 React 代码制作和渲染视频"
+  },
+  "qu-skills/superpowers": {
+   "verdict": "skip",
+   "zh": "抄袭 superpowers 的刷榜营销包，无原创价值",
+   "warning": "与多个同名仓库互相抄袭，正主是 obra/superpowers"
+  },
+  "skills-shell/superpowers": {
+   "verdict": "skip",
+   "zh": "抄袭 superpowers 的刷榜营销包，无原创价值",
+   "warning": "与多个同名仓库互相抄袭，正主是 obra/superpowers"
+  },
+  "its-a-skill-issue/superpowers": {
+   "verdict": "skip",
+   "zh": "抄袭 superpowers 的刷榜营销包，无原创价值",
+   "warning": "与多个同名仓库互相抄袭，正主是 obra/superpowers"
+  },
+  "gencraft-labs/skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "video"
+   ],
+   "zh": "教 Agent 调用 Gencraft 生成图像、视频和音乐，适合 AI 内容创作者",
+   "warning": "绑定自家付费 API"
+  },
+  "bankai-skills/superpowers": {
+   "verdict": "skip",
+   "zh": "抄袭 superpowers 的刷榜营销包，无原创价值",
+   "warning": "与多个同名仓库互相抄袭，正主是 obra/superpowers"
+  },
+  "firebase/agent-skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops",
+    "database"
+   ],
+   "zh": "官方 Firebase 开发技能，含安全规则审计，适合 Firebase 开发者"
+  },
+  "cloudflare/skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops",
+    "frontend"
+   ],
+   "zh": "官方 Cloudflare Workers 开发与性能优化技能，适合边缘计算开发者",
+   "warning": "19 个技能按需安装"
+  },
+  "vercel-labs/agent-browser": {
+   "verdict": "recommended",
+   "scenarios": [
+    "general"
+   ],
+   "zh": "教 Agent 用 agent-browser CLI 高效操作浏览器，通用自动化利器"
+  },
+  "higgsfield-ai/skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "video"
+   ],
+   "zh": "教 Agent 用 Higgsfield 生成产品图、视频和缩略图，适合电商内容创作",
+   "warning": "绑定自家付费 API"
+  },
+  "flowkit-labs/skills": {
+   "verdict": "skip",
+   "zh": "Reddit 自动发帖营销工具，属灰产刷量性质",
+   "warning": "自动化操纵 Reddit 易封号，营销引流用途"
+  },
+  "designed-by-ai/skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "ios"
+   ],
+   "zh": "教 Agent 设计移动端 App 界面，适合独立 App 开发者"
+  },
+  "stablyai/orca": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "zh": "教 Agent 用 Orca 做桌面编排与 computer-use 自动化"
+  },
+  "supabase/agent-skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "database"
+   ],
+   "zh": "官方 Supabase 与 Postgres 最佳实践，适合用 Supabase 的开发者"
+  },
+  "autonnel/autonnel-skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "marketing"
+   ],
+   "zh": "教 Agent 搭建销售漏斗、做落地页转化审计，适合电商运营者",
+   "warning": "带有自家漏斗平台引流性质"
+  },
+  "firecrawl/cli": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "zh": "官方 Firecrawl 技能，教 Agent 抓取、搜索和交互网页数据"
+  },
+  "convex/agent-skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "database"
+   ],
+   "zh": "教 Agent 用 Convex 搭建实时后端、做性能审计，适合 Convex 用户"
+  },
+  "greensock/gsap-skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "zh": "GSAP 官方动画技能，教 Agent 写高性能网页动画，适合前端开发者"
+  },
+  "neondatabase/agent-skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "database"
+   ],
+   "zh": "官方 Neon Serverless Postgres 技能，适合用 Neon 的开发者"
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "zh": "UI/UX 设计系统技能包，教 Agent 做界面与品牌设计",
+   "warning": "与 taste-skill 等设计类技能内容重叠，选一个即可"
+  },
+  "antibrow/anti-detect-browser-skills": {
+   "verdict": "skip",
+   "zh": "反检测浏览器多开技能，主要用于对抗平台风控的灰色用途",
+   "warning": "多账号伪装属灰产工具，合规风险高"
+  },
+  "uizze/uizze": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "zh": "教 Agent 把图片转成 UI 界面代码，适合前端快速还原设计稿"
+  },
+  "googleworkspace/cli": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "zh": "官方 Google Workspace 技能，教 Agent 操作 Gmail 和 Drive"
+  },
+  "shadcn/ui": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "zh": "教 Agent 正确使用 shadcn 组件库搭建界面，React 前端适用",
+   "warning": "与 shadcn-ui/ui 仓库内容重复，装一个即可"
+  },
+  "stripe/ai": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "zh": "官方 Stripe 集成最佳实践与升级指南，适合做支付功能的开发者"
+  },
+  "scrapegraphai/just-scrape": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "zh": "教 Agent 用 ScrapeGraph 抓取网页数据，适合做数据采集的人"
+  },
+  "wind-alice/alicemarket": {
+   "verdict": "skip",
+   "zh": "内容不明的引流技能，疑似为自家市场导流",
+   "warning": "技能内容无法核实，疑似营销引流"
+  },
+  "microsoft/playwright-cli": {
+   "verdict": "recommended",
+   "scenarios": [
+    "general",
+    "devops"
+   ],
+   "zh": "官方 Playwright CLI 技能，教 Agent 做浏览器自动化与端到端测试"
+  },
+  "browser-act/skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "zh": "教 Agent 用 browser-act 操作浏览器自动化，功能与同类重叠",
+   "warning": "与 vercel-labs/agent-browser 等浏览器自动化技能重叠"
+  },
+  "tt-a1i/archify": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "zh": "教 Agent 生成和维护项目架构文档，适合中大型项目维护者"
+  },
+  "sentry/dev": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "zh": "教 Agent 用 Sentry CLI 管理错误监控与发布，适合用 Sentry 的团队"
+  },
+  "wshobson/agents": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend",
+    "general"
+   ],
+   "zh": "TypeScript 高级类型与 Tailwind 设计系统方法论，适合前端进阶者"
+  },
+  "momentic-ai/skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "zh": "教 Agent 用 Momentic 编写和分类自动化测试结果，适合 QA 场景",
+   "warning": "绑定自家测试平台"
+  },
+  "shadcn-ui/ui": {
+   "verdict": "skip",
+   "scenarios": [
+    "frontend"
+   ],
+   "zh": "shadcn 组件库技能，与 shadcn/ui 仓库内容重复",
+   "warning": "与 shadcn/ui 内容重复，保留一个即可"
+  },
+  "arvindrk/extract-design-system": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "zh": "教 Agent 从现有网站提取设计系统，适合做设计迁移的前端"
+  },
+  "better-auth/skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "zh": "官方 better-auth 集成最佳实践，适合 TypeScript 全栈开发者"
+  },
+  "2dmurali/review-loop-skill": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "zh": "教 Agent 建立迭代式自我评审循环，提升代码产出质量"
+  },
+  "solana-foundation/solana-dev-skill": {
+   "verdict": "optional",
+   "zh": "教 Agent 开发 Solana 链上程序，适合区块链开发者"
+  },
+  "currents-dev/playwright-best-practices-skill": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "zh": "Playwright 测试最佳实践方法论，适合写端到端测试的团队",
+   "warning": "与 microsoft/playwright-cli 功能重叠，选一个即可"
+  },
+  "browser-use/browser-use": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "zh": "官方 browser-use 技能，教 Agent 驱动浏览器完成自动化任务",
+   "warning": "与 vercel-labs/agent-browser 重叠，按需选一个"
+  },
+  "typesafe-ai/skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "zh": "教 Agent 编写端到端类型安全的 TypeScript 代码"
+  },
+  "intellectronica/agent-skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "zh": "教 Agent 调用 Notion API 管理文档和数据库"
+  },
+  "mastra-ai/skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "multi-provider"
+   ],
+   "zh": "官方 Mastra 框架技能，教 Agent 用 TypeScript 构建 AI Agent"
+  },
+  "mcollina/skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "zh": "Fastify 核心作者出品的最佳实践，适合 Node.js 后端开发者"
+  },
+  "vercel/turborepo": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "zh": "官方 Turborepo 技能，教 Agent 管理 monorepo 构建与缓存"
+  },
+  "spillwavesolutions/design-doc-mermaid": {
+   "verdict": "optional",
+   "scenarios": [
+    "writing",
+    "general"
+   ],
+   "zh": "教 Agent 用 Mermaid 图表编写设计文档，适合技术方案撰写"
+  },
+  "nutlope/hallmark": {
+   "verdict": "optional",
+   "scenarios": [
+    "writing"
+   ],
+   "zh": "教 Agent 生成带个人印记风格的内容，适合作者打造辨识度",
+   "warning": "技能定位较模糊，安装前建议先看内容"
+  },
+  "nrwl/nx-ai-agents-config": {
+   "verdict": "optional",
+   "scenarios": [
+    "devops"
+   ],
+   "zh": "教 Agent 配置和使用 Nx monorepo 工作区，适合大型项目团队"
+  },
+  "nexscope-ai/amazon-skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "research",
+    "marketing"
+   ],
+   "zh": "教 Agent 做亚马逊选品调研，适合跨境电商卖家"
+  },
+  "herdrdev/herdr": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "zh": "教 Agent 编排管理多个子 Agent 协同工作，适合多 Agent 玩家"
+  },
+  "agentix-cloud/skills": {
+   "verdict": "skip",
+   "zh": "所谓 AI CEO 概念营销包装，缺乏实质工程价值",
+   "warning": "营销性质浓，内容空泛"
+  },
+  "squirrelscan/skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend",
+    "marketing"
+   ],
+   "zh": "教 Agent 审计网站的 SEO、性能与质量问题"
+  },
+  "degausai/wonda": {
+   "verdict": "skip",
+   "zh": "内容不明的 CLI 技能，无法确认实际价值",
+   "warning": "技能内容无法核实"
+  },
+  "jakubkrehel/make-interfaces-feel-better": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "zh": "教 Agent 打磨界面细节质感，让 UI 摆脱廉价感",
+   "warning": "与 taste-skill 等设计技能主题相近"
+  },
+  "expo/skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "ios"
+   ],
+   "zh": "官方 Expo 技能，教 Agent 配置 dev client 开发 React Native 应用"
+  },
+  "vercel/ai": {
+   "verdict": "recommended",
+   "scenarios": [
+    "multi-provider",
+    "general"
+   ],
+   "zh": "官方 AI SDK 技能，教 Agent 统一接入多家大模型构建 AI 应用"
+  },
+  "addyosmani/web-quality-skills": {
+   "verdict": "recommended",
+   "scenarios": [
+    "frontend",
+    "general"
+   ],
+   "zh": "Addy Osmani 出品的无障碍可访问性方法论，前端质量保障必读"
+  },
+  "google-labs-code/stitch-skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "zh": "官方 design-md 技能，教 Agent 用设计文档驱动界面生成"
+  },
+  "msmps/opentui-skill": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "zh": "教 Agent 用 OpenTUI 构建终端界面应用，适合 CLI 工具开发者"
+  },
+  "anthropics/claude-code": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "zh": "官方 frontend-design 技能，教 Agent 写出有设计感的前端页面",
+   "warning": "内容已包含在 anthropics/skills 仓库中，不必重复安装"
+  },
+  "nexscope-ai/ecommerce-skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "marketing"
+   ],
+   "zh": "教 Agent 做跨境电商运营分析，适合出海卖家"
+  },
+  "binance/binance-skills-hub": {
+   "verdict": "optional",
+   "zh": "教 Agent 操作币安钱包与内容发布，适合加密生态开发者",
+   "warning": "非官方认证仓库，注意核实来源"
+  },
+  "benjitaylor/skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "zh": "教 Agent 制作演示展示内容，适合需要对外演示的创作者"
+  },
+  "iannuttall/seo": {
+   "verdict": "optional",
+   "scenarios": [
+    "marketing"
+   ],
+   "zh": "教 Agent 做 SEO 优化，适合内容站点和独立开发者",
+   "warning": "与 marketingskills 中的 SEO 技能内容重叠"
+  },
+  "mbfinotti/sales-skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "marketing"
+   ],
+   "zh": "销售方法论知识包：ICP 定义、拓客话术、 pipeline 管理等",
+   "warning": "27 个技能疑似批量生成，质量参差，按需挑核心的几个",
+   "pick": [
+    "sales-icp-definition",
+    "sales-discovery-questions",
+    "sales-outreach-personalization"
+   ]
+  },
+  "wheresryan22/anatomy": {
+   "verdict": "skip",
+   "zh": "内容不明的单技能仓库，无法确认实际用途",
+   "warning": "技能内容无法核实"
+  },
+  "mbfinotti/revops-skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "marketing"
+   ],
+   "zh": "RevOps 知识包：收入漏斗、数据治理、预测诊断等方法论",
+   "warning": "同一作者批量生成风格，内容同质化，按需挑选",
+   "pick": [
+    "revenue-funnel",
+    "sales-pipeline-hygiene",
+    "crm-data-governance"
+   ]
+  },
+  "mbfinotti/advertising-skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "marketing"
+   ],
+   "zh": "广告投放知识包：预算分配、受众定向、创意测试等方法论",
+   "warning": "31 个技能量大且同质化，按需挑选",
+   "pick": [
+    "ad-creative-brief",
+    "ad-audience-targeting",
+    "cac-roas-benchmark"
+   ]
+  },
+  "vercel-labs/agent-desktop": {
+   "verdict": "optional",
+   "scenarios": [
+    "productivity"
+   ],
+   "zh": "官方 agent-desktop 技能，教 Agent 操作桌面完成 computer-use 任务"
+  },
+  "hypit-ai/hypit": {
+   "verdict": "skip",
+   "zh": "内容不明的单技能仓库，无法确认实际价值",
+   "warning": "技能内容无法核实"
+  },
+  "mvanhorn/last30days-skill": {
+   "verdict": "optional",
+   "scenarios": [
+    "research"
+   ],
+   "zh": "教 Agent 调研最近 30 天的最新信息，适合需要时效性资料的场景"
+  },
+  "jakubkrehel/skills": {
+   "verdict": "optional",
+   "scenarios": [
+    "frontend"
+   ],
+   "zh": "教 Agent 优化 UI 视觉效果，适合追求界面质感的前端",
+   "warning": "与作者另一仓库 make-interfaces-feel-better 主题重复"
+  },
+  "riekelt/multi-agent-review": {
+   "verdict": "optional",
+   "scenarios": [
+    "general"
+   ],
+   "zh": "教 Agent 用多 Agent 交叉评审代码，提升评审覆盖率"
+  }
+ }
+}

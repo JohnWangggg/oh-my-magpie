@@ -1,0 +1,93 @@
+#!/usr/bin/env python3
+"""Merge raw catalogs with the curation overlay into data/entries.json —
+the single database the static site will be generated from."""
+import json, os
+
+BASE = os.path.join(os.path.dirname(__file__), "..", "data")
+raw_mcps = json.load(open(os.path.join(BASE, "raw", "mcps.json")))
+raw_skills = json.load(open(os.path.join(BASE, "raw", "skills.json")))
+cur = json.load(open(os.path.join(BASE, "curation.json")))
+
+def keyless_guess(m):
+    if m["remotes"] and not m["packages"]:
+        return True  # remote http, most keyless (verified individually in curation)
+    for p in m["packages"]:
+        if p["requiredEnv"]:
+            return False
+    return bool(m["packages"] or m["remotes"])
+
+entries = []
+for m in raw_mcps:
+    c = cur["mcps"].get(m["id"], {})
+    e = {
+        "id": m["id"], "title": m["title"], "kind": "mcp",
+        "description_en": m["description"], "stars": m["stars"],
+        "keyless": c.get("keyless", keyless_guess(m)),
+        "verdict": c.get("verdict", "uncurated"),
+        "scenarios": c.get("scenarios", []),
+        "zh": c.get("zh", ""),
+        "warning": c.get("warning", ""),
+        "conflicts": c.get("conflicts", []),
+        "skipReason": c.get("skipReason", ""),
+        "verified": c.get("verified"),
+        "install": (c.get("verified") or {}).get("install", ""),
+    }
+    entries.append(e)
+
+# skills: group by repo, attach curation
+repos = {}
+for s in raw_skills:
+    r = repos.setdefault(s["source"], {"repo": s["source"], "kind": "skill-repo",
+        "skills": [], "installs_total": 0, "official": False})
+    r["skills"].append({"id": s["skillId"], "name": s["name"], "installs": s.get("installs", 0)})
+    r["installs_total"] += s.get("installs", 0)
+    r["official"] = r["official"] or bool(s.get("isOfficial"))
+skill_entries = []
+for src, r in repos.items():
+    c = cur["skills"].get(src, {})
+    r.update({
+        "verdict": c.get("verdict", "uncurated"),
+        "zh": c.get("zh", ""), "warning": c.get("warning", ""),
+        "scenarios": c.get("scenarios", []),
+    })
+    r["skills"].sort(key=lambda x: -x["installs"])
+    skill_entries.append(r)
+skill_entries.sort(key=lambda x: -x["installs_total"])
+
+# dedup: same title+stars = same project listed twice; keep canonical, mark rest
+from collections import defaultdict
+bykey = defaultdict(list)
+for e in entries:
+    bykey[(e["title"], e["stars"])].append(e)
+def canon_score(e):
+    return (0 if e["verdict"] != "uncurated" else 1, 0 if e["id"].startswith("io.github.") else 1, e["id"])
+ndups = 0
+for k, group in bykey.items():
+    if len(group) < 2: continue
+    group.sort(key=canon_score)
+    canon = group[0]
+    for dup in group[1:]:
+        dup["verdict"] = "duplicate"
+        dup["skipReason"] = f"目录重复条目，正主是 {canon['id']}"
+        ndups += 1
+print("duplicates marked:", ndups)
+
+out = {
+    "generated": "2026-11-28",
+    "stats": {
+        "mcp_total": len(entries),
+        "mcp_curated": sum(1 for e in entries if e["verdict"] != "uncurated"),
+        "mcp_recommended": sum(1 for e in entries if e["verdict"] == "recommended"),
+        "skill_repos": len(skill_entries),
+        "skills_total": len(raw_skills),
+    },
+    "conflictGroups": cur["conflictGroups"],
+    "mcps": entries,
+    "skillRepos": skill_entries,
+}
+json.dump(out, open(os.path.join(BASE, "entries.json"), "w"), ensure_ascii=False, indent=1)
+print(json.dumps(out["stats"], ensure_ascii=False))
+# quick sanity: distribution of verdicts
+from collections import Counter
+print(Counter(e["verdict"] for e in entries))
+print("keyless mcp count:", sum(1 for e in entries if e["keyless"]))
