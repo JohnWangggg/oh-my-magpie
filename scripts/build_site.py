@@ -111,6 +111,9 @@ h2.sec small{color:var(--dim);font-weight:400;font-size:.6em;margin-left:10px}
 <div class="tab" data-tab="skills">技能仓库</div>
 <div class="tab" data-tab="conflicts">冲突避坑</div>
 </div>
+<div style="background:#1c1207;border:1px solid #9e6a03;border-radius:8px;padding:10px 14px;font-size:.85em;color:#e3b341;margin-bottom:4px">
+💡 复制命令前请确认 <code>magpie</code> 已加入 PATH（App 内 Settings › About › Command line）；否则 Mac 上用 <code>/Applications/magpie.app/Contents/MacOS/magpie</code> 替代命令开头的 <code>magpie</code>。<code>agents=</code> 后可按你实际用的 Agent 增减（如 claude,codex,omp,pi）。
+</div>
 <div class="toolbar">
 <input id="search" placeholder="搜索名称 / 描述…">
 <div class="fbtns" id="verdictBtns"></div>
@@ -162,7 +165,7 @@ document.querySelectorAll(".tab").forEach(t=>{
 });
 document.getElementById("search").oninput=e=>{state.q=e.target.value.toLowerCase();render()};
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-function fmtStars(n){return n>=1000?(n/1000).toFixed(1)+"k":n}
+function fmtStars(n){return n>=1e6?(n/1e6).toFixed(1)+"M":n>=1000?(n/1000).toFixed(1)+"k":n}
 function pass(item){
   if(state.verdicts.size&&!state.verdicts.has(item.verdict))return false;
   if(state.keyless!==null&&item.keyless!==state.keyless)return false;

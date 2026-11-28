@@ -14,7 +14,7 @@
    "verified": {
     "tools": 24,
     "pinned": "xcodebuildmcp@2.7.0",
-    "install": "magpie library mcp add xcodebuild agents=<agents> -- npx -y xcodebuildmcp@2.7.0 mcp"
+    "install": "magpie library mcp add xcodebuild agents=claude,codex -- npx -y xcodebuildmcp@2.7.0 mcp"
    },
    "warning": "必须带 mcp 子命令！裸 xcodebuildmcp 只打印帮助（装了是空壳）。目录里有 io.github 和 com.xcodebuildmcp 两个重复条目，是同一个东西"
   },
@@ -29,7 +29,7 @@
    "verified": {
     "tools": 63,
     "pinned": "agent-device@0.21.41",
-    "install": "magpie library mcp add agent-device agents=<agents> -- npx -y agent-device@0.21.41 mcp"
+    "install": "magpie library mcp add agent-device agents=claude,codex -- npx -y agent-device@0.21.41 mcp"
    },
    "warning": "需要 mcp 子命令。63 个工具建议经 mcpHub 按需加载。最新版发布频繁，锁 7 天前稳定版"
   },
@@ -43,7 +43,7 @@
    "verified": {
     "tools": 17,
     "pinned": "codebase-memory-mcp@0.12.1",
-    "install": "magpie library mcp add codebase-memory agents=<agents> -- npx -y codebase-memory-mcp@0.12.1"
+    "install": "magpie library mcp add codebase-memory agents=claude,codex -- npx -y codebase-memory-mcp@0.12.1"
    },
    "conflicts": [
     "io.github.oraios/serena"
@@ -71,7 +71,7 @@
    "verified": {
     "tools": 6,
     "pinned": "repomix@1.19.0",
-    "install": "magpie library mcp add repomix agents=<agents> -- npx -y repomix@1.19.0 --mcp"
+    "install": "magpie library mcp add repomix agents=claude,codex -- npx -y repomix@1.19.0 --mcp"
    }
   },
   "io.github.D4Vinci/Scrapling": {
@@ -85,7 +85,7 @@
    "verified": {
     "tools": 17,
     "pinned": "scrapling[ai]==0.5.1",
-    "install": "magpie library mcp add scrapling agents=<agents> -- uvx --from \"scrapling[ai]==0.5.1\" scrapling mcp"
+    "install": "magpie library mcp add scrapling agents=claude,codex -- uvx --from \"scrapling[ai]==0.5.1\" scrapling mcp"
    },
    "warning": "必须装 [ai] extra！裸 uvx scrapling mcp 报 ModuleNotFoundError 启动即死"
   },
@@ -99,7 +99,7 @@
    "verified": {
     "tools": 8,
     "pinned": "@ataraxy-labs/sem@0.30.1",
-    "install": "magpie library mcp add sem agents=<agents> -- npx -y @ataraxy-labs/sem@0.30.1 mcp"
+    "install": "magpie library mcp add sem agents=claude,codex -- npx -y @ataraxy-labs/sem@0.30.1 mcp"
    },
    "warning": "经 Hub 共享运行时 cwd 不是你的项目，调用需传绝对路径或设 SEM_REPO"
   },
@@ -113,7 +113,7 @@
    "verified": {
     "tools": 19,
     "pinned": "arxiv-mcp-server==0.8.2",
-    "install": "magpie library mcp add arxiv agents=<agents> -- uvx arxiv-mcp-server==0.8.2"
+    "install": "magpie library mcp add arxiv agents=claude,codex -- uvx arxiv-mcp-server==0.8.2"
    }
   },
   "io.github.SylphxAI/anymd": {
@@ -127,7 +127,7 @@
    "verified": {
     "tools": 4,
     "pinned": "@sylphx/anymd@8.5.14",
-    "install": "magpie library mcp add anymd agents=<agents> -- npx -y @sylphx/anymd@8.5.14"
+    "install": "magpie library mcp add anymd agents=claude,codex -- npx -y @sylphx/anymd@8.5.14"
    }
   },
   "io.github.dembrandt/dembrandt": {
@@ -140,7 +140,7 @@
    "verified": {
     "tools": 21,
     "pinned": "dembrandt@0.41.0",
-    "install": "magpie library mcp add dembrandt agents=<agents> -- npx -y dembrandt@0.41.0 mcp"
+    "install": "magpie library mcp add dembrandt agents=claude,codex -- npx -y dembrandt@0.41.0 mcp"
    },
    "warning": "必须带 mcp 子命令！裸 dembrandt 报 missing required argument 'url'"
   },
@@ -155,7 +155,7 @@
    "verified": {
     "tools": 11,
     "remote": "https://aihot.news/api/mcp",
-    "install": "magpie library mcp add aihot https://aihot.news/api/mcp agents=<agents>"
+    "install": "magpie library mcp add aihot https://aihot.news/api/mcp agents=claude,codex"
    }
   },
   "io.github.hanzohanzhe/grandet": {
@@ -167,7 +167,7 @@
    "zh": "全网官方/推理商/中转站模型比价与免费额度雷达",
    "verified": {
     "remote": "https://grandet.ai/mcp",
-    "install": "magpie library mcp add grandet https://grandet.ai/mcp agents=<agents>"
+    "install": "magpie library mcp add grandet https://grandet.ai/mcp agents=claude,codex"
    }
   },
   "io.github.signerlabs/shipswift": {
@@ -180,7 +180,7 @@
    "verified": {
     "tools": 6,
     "remote": "https://api.shipswift.app/mcp",
-    "install": "magpie library mcp add shipswift https://api.shipswift.app/mcp agents=<agents>"
+    "install": "magpie library mcp add shipswift https://api.shipswift.app/mcp agents=claude,codex"
    }
   },
   "io.github.compiler-explorer/compiler-explorer": {
@@ -194,7 +194,7 @@
    "verified": {
     "tools": 7,
     "remote": "https://godbolt.org/mcp",
-    "install": "magpie library mcp add compiler-explorer https://godbolt.org/mcp agents=<agents>"
+    "install": "magpie library mcp add compiler-explorer https://godbolt.org/mcp agents=claude,codex"
    }
   },
   "io.github.upstash/context7": {
@@ -208,7 +208,7 @@
    "verified": {
     "tools": 2,
     "remote": "https://mcp.context7.com/mcp",
-    "install": "magpie library mcp add context7 https://mcp.context7.com/mcp agents=<agents>"
+    "install": "magpie library mcp add context7 https://mcp.context7.com/mcp agents=claude,codex"
    }
   },
   "com.cloudflare.mcp/mcp": {
@@ -221,7 +221,7 @@
    "verified": {
     "tools": 2,
     "remote": "https://docs.mcp.cloudflare.com/mcp",
-    "install": "magpie library mcp add cloudflare-docs https://docs.mcp.cloudflare.com/mcp agents=<agents>"
+    "install": "magpie library mcp add cloudflare-docs https://docs.mcp.cloudflare.com/mcp agents=claude,codex"
    }
   },
   "ai.exa/exa": {
@@ -246,7 +246,7 @@
    "verified": {
     "tools": 1,
     "pinned": "mcp-server-everything-search==0.3.3",
-    "install": "magpie library mcp add everything-search agents=<agents> -- uvx mcp-server-everything-search==0.3.3"
+    "install": "magpie library mcp add everything-search agents=claude,codex -- uvx mcp-server-everything-search==0.3.3"
    }
   },
   "io.github.DayuanJiang/next-ai-drawio": {
@@ -260,7 +260,7 @@
    "verified": {
     "tools": 4,
     "remote": "https://mcp.draw.io/mcp",
-    "install": "magpie library mcp add drawio https://mcp.draw.io/mcp agents=<agents>"
+    "install": "magpie library mcp add drawio https://mcp.draw.io/mcp agents=claude,codex"
    }
   },
   "io.github.bytebase/dbhub": {

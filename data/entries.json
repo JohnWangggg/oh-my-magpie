@@ -107,9 +107,9 @@
    "verified": {
     "tools": 17,
     "pinned": "scrapling[ai]==0.5.1",
-    "install": "magpie library mcp add scrapling agents=<agents> -- uvx --from \"scrapling[ai]==0.5.1\" scrapling mcp"
+    "install": "magpie library mcp add scrapling agents=claude,codex -- uvx --from \"scrapling[ai]==0.5.1\" scrapling mcp"
    },
-   "install": "magpie library mcp add scrapling agents=<agents> -- uvx --from \"scrapling[ai]==0.5.1\" scrapling mcp"
+   "install": "magpie library mcp add scrapling agents=claude,codex -- uvx --from \"scrapling[ai]==0.5.1\" scrapling mcp"
   },
   {
    "id": "io.github.netdata/mcp-server",
@@ -184,9 +184,9 @@
    "verified": {
     "tools": 2,
     "remote": "https://mcp.context7.com/mcp",
-    "install": "magpie library mcp add context7 https://mcp.context7.com/mcp agents=<agents>"
+    "install": "magpie library mcp add context7 https://mcp.context7.com/mcp agents=claude,codex"
    },
-   "install": "magpie library mcp add context7 https://mcp.context7.com/mcp agents=<agents>"
+   "install": "magpie library mcp add context7 https://mcp.context7.com/mcp agents=claude,codex"
   },
   {
    "id": "io.github.ChromeDevTools/chrome-devtools-mcp",
@@ -244,9 +244,9 @@
    "verified": {
     "tools": 17,
     "pinned": "codebase-memory-mcp@0.12.1",
-    "install": "magpie library mcp add codebase-memory agents=<agents> -- npx -y codebase-memory-mcp@0.12.1"
+    "install": "magpie library mcp add codebase-memory agents=claude,codex -- npx -y codebase-memory-mcp@0.12.1"
    },
-   "install": "magpie library mcp add codebase-memory agents=<agents> -- npx -y codebase-memory-mcp@0.12.1"
+   "install": "magpie library mcp add codebase-memory agents=claude,codex -- npx -y codebase-memory-mcp@0.12.1"
   },
   {
    "id": "io.github.ccxt/ccxt-mcp",
@@ -399,9 +399,9 @@
    "verified": {
     "tools": 4,
     "remote": "https://mcp.draw.io/mcp",
-    "install": "magpie library mcp add drawio https://mcp.draw.io/mcp agents=<agents>"
+    "install": "magpie library mcp add drawio https://mcp.draw.io/mcp agents=claude,codex"
    },
-   "install": "magpie library mcp add drawio https://mcp.draw.io/mcp agents=<agents>"
+   "install": "magpie library mcp add drawio https://mcp.draw.io/mcp agents=claude,codex"
   },
   {
    "id": "io.github.github/github-mcp-server",
@@ -481,9 +481,9 @@
    "verified": {
     "tools": 6,
     "pinned": "repomix@1.19.0",
-    "install": "magpie library mcp add repomix agents=<agents> -- npx -y repomix@1.19.0 --mcp"
+    "install": "magpie library mcp add repomix agents=claude,codex -- npx -y repomix@1.19.0 --mcp"
    },
-   "install": "magpie library mcp add repomix agents=<agents> -- npx -y repomix@1.19.0 --mcp"
+   "install": "magpie library mcp add repomix agents=claude,codex -- npx -y repomix@1.19.0 --mcp"
   },
   {
    "id": "io.github.t8y2/dbx",
@@ -595,9 +595,9 @@
    "verified": {
     "tools": 7,
     "remote": "https://godbolt.org/mcp",
-    "install": "magpie library mcp add compiler-explorer https://godbolt.org/mcp agents=<agents>"
+    "install": "magpie library mcp add compiler-explorer https://godbolt.org/mcp agents=claude,codex"
    },
-   "install": "magpie library mcp add compiler-explorer https://godbolt.org/mcp agents=<agents>"
+   "install": "magpie library mcp add compiler-explorer https://godbolt.org/mcp agents=claude,codex"
   },
   {
    "id": "io.github.keploy/mcp",
@@ -897,9 +897,9 @@
    "verified": {
     "tools": 11,
     "remote": "https://aihot.news/api/mcp",
-    "install": "magpie library mcp add aihot https://aihot.news/api/mcp agents=<agents>"
+    "install": "magpie library mcp add aihot https://aihot.news/api/mcp agents=claude,codex"
    },
-   "install": "magpie library mcp add aihot https://aihot.news/api/mcp agents=<agents>"
+   "install": "magpie library mcp add aihot https://aihot.news/api/mcp agents=claude,codex"
   },
   {
    "id": "dev.repowise/repowise",
@@ -1124,9 +1124,9 @@
    "verified": {
     "tools": 24,
     "pinned": "xcodebuildmcp@2.7.0",
-    "install": "magpie library mcp add xcodebuild agents=<agents> -- npx -y xcodebuildmcp@2.7.0 mcp"
+    "install": "magpie library mcp add xcodebuild agents=claude,codex -- npx -y xcodebuildmcp@2.7.0 mcp"
    },
-   "install": "magpie library mcp add xcodebuild agents=<agents> -- npx -y xcodebuildmcp@2.7.0 mcp"
+   "install": "magpie library mcp add xcodebuild agents=claude,codex -- npx -y xcodebuildmcp@2.7.0 mcp"
   },
   {
    "id": "com.xcodebuildmcp/XcodeBuildMCP",
@@ -1378,9 +1378,9 @@
    "verified": {
     "tools": 63,
     "pinned": "agent-device@0.21.41",
-    "install": "magpie library mcp add agent-device agents=<agents> -- npx -y agent-device@0.21.41 mcp"
+    "install": "magpie library mcp add agent-device agents=claude,codex -- npx -y agent-device@0.21.41 mcp"
    },
-   "install": "magpie library mcp add agent-device agents=<agents> -- npx -y agent-device@0.21.41 mcp"
+   "install": "magpie library mcp add agent-device agents=claude,codex -- npx -y agent-device@0.21.41 mcp"
   },
   {
    "id": "io.github.callstack/agent-device",
@@ -1531,9 +1531,9 @@
    "verified": {
     "tools": 2,
     "remote": "https://docs.mcp.cloudflare.com/mcp",
-    "install": "magpie library mcp add cloudflare-docs https://docs.mcp.cloudflare.com/mcp agents=<agents>"
+    "install": "magpie library mcp add cloudflare-docs https://docs.mcp.cloudflare.com/mcp agents=claude,codex"
    },
-   "install": "magpie library mcp add cloudflare-docs https://docs.mcp.cloudflare.com/mcp agents=<agents>"
+   "install": "magpie library mcp add cloudflare-docs https://docs.mcp.cloudflare.com/mcp agents=claude,codex"
   },
   {
    "id": "io.github.basicmachines-co/basic-memory",
@@ -1647,9 +1647,9 @@
    "verified": {
     "tools": 21,
     "pinned": "dembrandt@0.41.0",
-    "install": "magpie library mcp add dembrandt agents=<agents> -- npx -y dembrandt@0.41.0 mcp"
+    "install": "magpie library mcp add dembrandt agents=claude,codex -- npx -y dembrandt@0.41.0 mcp"
    },
-   "install": "magpie library mcp add dembrandt agents=<agents> -- npx -y dembrandt@0.41.0 mcp"
+   "install": "magpie library mcp add dembrandt agents=claude,codex -- npx -y dembrandt@0.41.0 mcp"
   },
   {
    "id": "com.microsoft/template-server-name",
@@ -1800,9 +1800,9 @@
    "verified": {
     "tools": 8,
     "pinned": "@ataraxy-labs/sem@0.30.1",
-    "install": "magpie library mcp add sem agents=<agents> -- npx -y @ataraxy-labs/sem@0.30.1 mcp"
+    "install": "magpie library mcp add sem agents=claude,codex -- npx -y @ataraxy-labs/sem@0.30.1 mcp"
    },
-   "install": "magpie library mcp add sem agents=<agents> -- npx -y @ataraxy-labs/sem@0.30.1 mcp"
+   "install": "magpie library mcp add sem agents=claude,codex -- npx -y @ataraxy-labs/sem@0.30.1 mcp"
   },
   {
    "id": "io.github.giancarloerra/socraticode",
@@ -1860,9 +1860,9 @@
    "verified": {
     "tools": 6,
     "remote": "https://api.shipswift.app/mcp",
-    "install": "magpie library mcp add shipswift https://api.shipswift.app/mcp agents=<agents>"
+    "install": "magpie library mcp add shipswift https://api.shipswift.app/mcp agents=claude,codex"
    },
-   "install": "magpie library mcp add shipswift https://api.shipswift.app/mcp agents=<agents>"
+   "install": "magpie library mcp add shipswift https://api.shipswift.app/mcp agents=claude,codex"
   },
   {
    "id": "io.github.blazickjp/arxiv-mcp-server",
@@ -1882,9 +1882,9 @@
    "verified": {
     "tools": 19,
     "pinned": "arxiv-mcp-server==0.8.2",
-    "install": "magpie library mcp add arxiv agents=<agents> -- uvx arxiv-mcp-server==0.8.2"
+    "install": "magpie library mcp add arxiv agents=claude,codex -- uvx arxiv-mcp-server==0.8.2"
    },
-   "install": "magpie library mcp add arxiv agents=<agents> -- uvx arxiv-mcp-server==0.8.2"
+   "install": "magpie library mcp add arxiv agents=claude,codex -- uvx arxiv-mcp-server==0.8.2"
   },
   {
    "id": "io.github.software-mansion/argent",
@@ -3382,9 +3382,9 @@
    "verified": {
     "tools": 4,
     "pinned": "@sylphx/anymd@8.5.14",
-    "install": "magpie library mcp add anymd agents=<agents> -- npx -y @sylphx/anymd@8.5.14"
+    "install": "magpie library mcp add anymd agents=claude,codex -- npx -y @sylphx/anymd@8.5.14"
    },
-   "install": "magpie library mcp add anymd agents=<agents> -- npx -y @sylphx/anymd@8.5.14"
+   "install": "magpie library mcp add anymd agents=claude,codex -- npx -y @sylphx/anymd@8.5.14"
   },
   {
    "id": "io.github.hashgraph-online/hol-guard",
@@ -3419,9 +3419,9 @@
    "skipReason": "",
    "verified": {
     "remote": "https://grandet.ai/mcp",
-    "install": "magpie library mcp add grandet https://grandet.ai/mcp agents=<agents>"
+    "install": "magpie library mcp add grandet https://grandet.ai/mcp agents=claude,codex"
    },
-   "install": "magpie library mcp add grandet https://grandet.ai/mcp agents=<agents>"
+   "install": "magpie library mcp add grandet https://grandet.ai/mcp agents=claude,codex"
   },
   {
    "id": "io.github.scaleway/scaleway-mcp",
@@ -5857,9 +5857,9 @@
    "verified": {
     "tools": 1,
     "pinned": "mcp-server-everything-search==0.3.3",
-    "install": "magpie library mcp add everything-search agents=<agents> -- uvx mcp-server-everything-search==0.3.3"
+    "install": "magpie library mcp add everything-search agents=claude,codex -- uvx mcp-server-everything-search==0.3.3"
    },
-   "install": "magpie library mcp add everything-search agents=<agents> -- uvx mcp-server-everything-search==0.3.3"
+   "install": "magpie library mcp add everything-search agents=claude,codex -- uvx mcp-server-everything-search==0.3.3"
   },
   {
    "id": "io.github.bx33661/wireshark-mcp",
