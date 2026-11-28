@@ -20,8 +20,9 @@ for r in data["skillRepos"]:
         "verdict": r["verdict"], "zh": r["zh"], "warning": r["warning"],
         "scenarios": r.get("scenarios",[]), "official": r["official"],
         "top": [s["name"] for s in r["skills"][:8]]})
+guide = json.load(open(os.path.join(BASE, "data", "guide.json")))
 payload = json.dumps({"mcps": mcps, "skillRepos": repos, "conflictGroups": data["conflictGroups"],
-    "stats": data["stats"], "generated": data["generated"]}, ensure_ascii=False, separators=(",",":"))
+    "guide": guide["sections"], "stats": data["stats"], "generated": data["generated"]}, ensure_ascii=False, separators=(",",":"))
 
 HTML = """<!DOCTYPE html>
 <html lang="zh-CN">
@@ -109,6 +110,7 @@ h2.sec small{color:var(--dim);font-weight:400;font-size:.6em;margin-left:10px}
 <div class="tabs">
 <div class="tab active" data-tab="mcp">MCP 服务器</div>
 <div class="tab" data-tab="skills">技能仓库</div>
+<div class="tab" data-tab="guide">设置与路由</div>
 <div class="tab" data-tab="conflicts">冲突避坑</div>
 </div>
 <div style="background:#1c1207;border:1px solid #9e6a03;border-radius:8px;padding:10px 14px;font-size:.85em;color:#e3b341;margin-bottom:4px">
@@ -204,18 +206,40 @@ window.copyCmd=btn=>{
   const code=btn.parentElement.querySelector("code").textContent;
   navigator.clipboard.writeText(code).then(()=>{btn.textContent="✓ 已复制";setTimeout(()=>btn.textContent="复制",1500)});
 };
+function guideHTML(){
+  return DATA.guide.map(sec=>`
+  <div class="cgroup" style="margin-bottom:20px">
+    <h2 class="sec" style="margin-top:0">${esc(sec.title)}</h2>
+    <p style="color:var(--dim);font-size:.9em;margin-bottom:12px">${esc(sec.intro)}</p>
+    ${sec.items.map(it=>`
+    <div style="border-top:1px solid var(--border);padding:12px 0">
+      <div style="font-weight:600;margin-bottom:4px">${esc(it.title)}</div>
+      <div style="font-size:.9em;margin-bottom:6px">${esc(it.zh)}</div>
+      ${it.warning?`<div class="warn" style="margin-bottom:6px">⚠ ${esc(it.warning)}</div>`:""}
+      ${it.command?`<div class="install"><code style="white-space:pre-wrap">${esc(it.command)}</code><button class="copy" onclick="copyCmd(this)">复制</button></div>`:""}
+    </div>`).join("")}
+  </div>`).join("");
+}
 function render(){
-  conflictSec.style.display=state.tab==="conflicts"?"":"none";
-  grid.style.display=state.tab==="conflicts"?"none":"grid";
-  if(state.tab==="conflicts")return;
+  conflictSec.style.display=(state.tab==="conflicts"||state.tab==="guide")?"":"none";
+  grid.style.display=(state.tab==="conflicts"||state.tab==="guide")?"none":"grid";
+  if(state.tab==="guide"){
+    document.querySelector("#conflictSec h2.sec").style.display="none";
+    document.getElementById("conflictList").innerHTML=guideHTML();
+    return;
+  }
+  document.querySelector("#conflictSec h2.sec").style.display="";
+  if(state.tab==="conflicts"){
+    document.getElementById("conflictList").innerHTML=DATA.conflictGroups.map(g=>
+     `<div class="cgroup"><h3>${esc(g.name)}</h3><p>${esc(g.advice)}</p></div>`).join("");
+    return;
+  }
   let items,fn;
   if(state.tab==="mcp"){items=DATA.mcps;fn=mcpCard}else{items=DATA.skillRepos;fn=skillCard}
   const order={recommended:0,caution:1,optional:2,skip:3,uncurated:4,duplicate:5};
   const shown=items.filter(pass).sort((a,b)=>(order[a.verdict]-order[b.verdict])||((b.stars||b.installs)-(a.stars||a.installs)));
   grid.innerHTML=shown.length?shown.slice(0,200).map(fn).join(""):`<div class="empty">没有匹配的条目</div>`;
 }
-document.getElementById("conflictList").innerHTML=DATA.conflictGroups.map(g=>
- `<div class="cgroup"><h3>${esc(g.name)}</h3><p>${esc(g.advice)}</p></div>`).join("");
 render();
 </script>
 </body>
