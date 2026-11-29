@@ -129,6 +129,17 @@ nav.size .scen{font-size:.78em;padding:4px 12px}
 .stagrow{display:flex;gap:6px;flex-wrap:wrap;margin:7px 0 0}
 .stag{font-size:.72em;border:1px solid var(--border);border-radius:999px;padding:2px 9px;color:var(--dim);cursor:pointer;transition:.15s}
 .stag:hover{border-color:var(--accent);color:var(--accent2)}
+#pickbar{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:70;display:none;gap:8px;align-items:center;
+background:var(--panel2);border:1px solid var(--border2);border-radius:999px;padding:8px 14px;box-shadow:0 10px 34px rgba(0,0,0,.55);font-size:.82em}
+#pickbar .pk{color:var(--accent2);border-color:var(--accent)}
+#pickbar .pkdim{color:var(--dim)}
+.badge.pick{padding:0 7px;cursor:pointer;display:inline-flex;align-items:center;border:1px solid var(--border2)}
+.pickbox{appearance:none;width:13px;height:13px;margin:0;cursor:pointer;border:1.5px solid var(--border2);
+border-radius:4px;background:transparent;display:grid;place-content:center;transition:.15s}
+.pickbox:hover{border-color:var(--accent)}
+.pickbox:checked{background:var(--accent);border-color:var(--accent)}
+.pickbox:checked::after{content:"";width:7px;height:4px;border-left:2px solid #0a0e14;border-bottom:2px solid #0a0e14;transform:rotate(-45deg) translateY(-1px)}
+.card.picked{outline:1px solid var(--accent);outline-offset:-1px}
 .scen.dead,.fbtn.dead{opacity:.32;cursor:default}
 .scen.dead:hover{border-color:var(--border);color:var(--dim)}
 .fbtn.dead:hover{color:var(--dim);border-color:var(--border)}
@@ -293,6 +304,7 @@ font-size:1.1em;z-index:60;transition:.15s}
 <div class="legend" id="legend" data-i18n-html="legend"></div>
 <div class="countline" id="countline"></div>
 <div class="grid" id="grid"></div>
+<div id="pickbar"></div>
 <section class="conflicts" id="conflictSec" style="display:none">
 <h2 class="sec" data-i18n="conflictTitle"></h2>
 <div id="conflictList"></div>
@@ -316,7 +328,7 @@ conflictTitle:"冲突组：这些别同时开",
 footer:'数据生成于 __GEN2__ · 头部条目经实机验证（macOS · magpie 0.1.4987），长尾条目为经验判断 · 非官方社区项目，与 usemagpie.ai 无隶属关系<br>star 数为目录收录时 GitHub 数据 · 免Key 指无需 API Key/账号即可使用 · <a href="https://github.com/JohnWangggg/oh-my-magpie" target="_blank">GitHub 仓库</a>',
 backtop:"回到顶部",copy:"复制",copied:"✓ 已复制",empty:"没有匹配的条目",
 countTpl:(n,rec,limit)=>`共 <b>${n}</b> 条${rec?`，其中推荐 <b>${rec}</b> 条`:""}${n>limit?`，已显示 <b>${limit}</b> 条`:""}`,
-more:"再显示 200 条",
+more:"再显示 200 条",pickCopy:"复制全部安装命令",pickClear:"清空",pickAll:n=>`全选当前 ${n} 条`,pickCount:n=>`已选 ${n} 条`,pickOut:n=>`其中 ${n} 条不在当前筛选内`,pickCopied:"已复制 ✓",
 v:{recommended:"推荐",optional:"按需",caution:"有坑",skip:"不推荐",uncurated:"未评估",duplicate:"重复"},
 scen:[["all","✨ 全部"],["general","🧰 通用必备"],["ios","🍎 iOS/macOS"],["frontend","🎨 前端"],["research","📚 论文/调研"],["multi-provider","🔀 多供应商"],["reverse","🔓 逆向/安全"],["devops","⚙️ 运维部署"],["database","🗄️ 数据库"],["writing","✍️ 写作"],["productivity","📅 效率办公"],["video","🎬 视频"],["marketing","📣 营销"]],
 size:[["all","📦 全部规模"],["big","🏗 合集 20+ 技能"],["mid","🧩 中型 5–19"],["single","🔹 单技能"]],
@@ -336,14 +348,14 @@ conflictTitle:"Conflict groups: don't run these together",
 footer:'Data generated __GEN2__ · top entries verified on real machines (macOS · magpie 0.1.4987), long-tail entries are informed judgment · unofficial community project, not affiliated with usemagpie.ai<br>star counts are GitHub data as of catalog ingestion · keyless means no API key or account needed · <a href="https://github.com/JohnWangggg/oh-my-magpie" target="_blank">GitHub repo</a>',
 backtop:"Back to top",copy:"copy",copied:"✓ copied",empty:"Nothing matches",
 countTpl:(n,rec,limit)=>`<b>${n}</b> ${n===1?"entry":"entries"}${rec?`, <b>${rec}</b> ${rec===1?"top pick":"top picks"}`:""}${n>limit?`, showing <b>${limit}</b>`:""}`,
-more:"Show 200 more",
+more:"Show 200 more",pickCopy:"Copy all install commands",pickClear:"Clear",pickAll:n=>`Select all ${n} shown`,pickCount:n=>`${n} selected`,pickOut:n=>`(${n} outside the current filter)`,pickCopied:"copied ✓",
 v:{recommended:"top pick",optional:"situational",caution:"caveat",skip:"avoid",uncurated:"unevaluated",duplicate:"duplicate"},
 scen:[["all","✨ All"],["general","🧰 Essentials"],["ios","🍎 iOS/macOS"],["frontend","🎨 Frontend"],["research","📚 Research"],["multi-provider","🔀 Multi-provider"],["reverse","🔓 Reversing/Sec"],["devops","⚙️ DevOps"],["database","🗄️ Database"],["writing","✍️ Writing"],["productivity","📅 Productivity"],["video","🎬 Video"],["marketing","📣 Marketing"]],
 size:[["all","📦 Any size"],["big","🏗 Bundle 20+"],["mid","🧩 Medium 5–19"],["single","🔹 Single"]],
 pkind:{middleware:["Middleware","Runs on every request — rename models, inject prompts, trim history, reject requests. The most power; only install what you understand"],tools:["Tools","Gives MCP tools to every agent, served at /mcp/magpie/tools"],page:["Pages","Adds a page to the magpie window"],agent:["Agent bridges","Connects agents magpie doesn't know — only useful if you use that agent"],provider:["Provider bridges","Signs in to a third-party service as a provider. Only install for services you use"]},
 toolsBadge:n=>`${n} tools verified`,skillsBadge:n=>`${n} skills`,installs:n=>`${n} installs`,official:"official",hot:"Top: ",docsLink:"official docs ↗",countUnit:""
 }};
-let state={tab:"onboarding",scen:"all",size:"all",q:"",verdicts:new Set(),keyless:null,limit:200,kind:"all",
+let state={tab:"onboarding",scen:"all",size:"all",q:"",verdicts:new Set(),keyless:null,limit:200,kind:"all",picked:new Set(),
   lang:localStorage.getItem("omm_lang")||((navigator.language||"").toLowerCase().startsWith("zh")?"zh":"en")};
 const S=()=>STR[state.lang];
 const grid=document.getElementById("grid"),conflictSec=document.getElementById("conflictSec");
@@ -438,7 +450,8 @@ function mcpCard(e){
   const badges=[`<span class="badge v-${e.verdict}">${s.v[e.verdict]||e.verdict}</span>`,
     e.keyless?`<span class="badge keyless">${s.keyless}</span>`:`<span class="badge needkey">${s.needkey}</span>`];
   if(e.tools)badges.push(`<span class="badge tools">${s.toolsBadge(e.tools)}</span>`);
-  return `<div class="card vl-${e.verdict} fadein">
+  if(e.install)badges.push(`<label class="badge pick" title="${state.lang==="en"?"add to batch copy":"加入批量复制"}"><input type="checkbox" class="pickbox" data-pick="${esc(e.id)}" ${state.picked.has(e.id)?"checked":""} onchange="togglePick(this)"></label>`);
+  return `<div class="card vl-${e.verdict}${state.picked.has(e.id)?" picked":""} fadein">
   <div class="ctop"><span class="ctitle">${esc(e.title)}</span><span class="stars">★ ${fmtStars(e.stars)}</span></div>
   <div class="badges">${badges.join("")}</div>
   ${scenTags(e)}
@@ -466,6 +479,28 @@ function skillCard(r){
 window.copyCmd=btn=>{
   const code=btn.parentElement.querySelector("code").textContent;
   navigator.clipboard.writeText(code).then(()=>{btn.textContent=S().copied;btn.style.color="var(--green)";setTimeout(()=>{btn.textContent=S().copy;btn.style.color=""},1500)});
+};
+// batch install: checkboxes on MCP cards survive filtering; the bar copies every picked command, one per line
+function updatePickBar(){
+  const s=S(), bar=document.getElementById("pickbar"), n=state.picked.size;
+  if(!n||state.tab!=="mcp"){bar.style.display="none";bar.innerHTML="";return}
+  const vis=tabItems().filter(x=>state.picked.has(x.id)&&pass(x)).length, all=tabItems().filter(x=>pass(x)&&x.install).length;
+  bar.style.display="flex";
+  bar.innerHTML=`<span class="pkcount">${s.pickCount(n)}${vis<n?` <span class="pkdim">${s.pickOut(n-vis)}</span>`:""}</span>`
+    +`<button class="fbtn pk" onclick="copyPicked(this)">${esc(s.pickCopy)}</button>`
+    +`<button class="fbtn" onclick="selectVisible()">${esc(s.pickAll(all))}</button>`
+    +`<button class="fbtn" onclick="clearPicked()">${esc(s.pickClear)}</button>`;
+}
+window.togglePick=el=>{const id=el.dataset.pick;el.checked?state.picked.add(id):state.picked.delete(id);
+  el.closest(".card").classList.toggle("picked",el.checked);updatePickBar()};
+window.clearPicked=()=>{state.picked.clear();render(true)};
+window.selectVisible=()=>{tabItems().filter(x=>pass(x)&&x.install).forEach(x=>state.picked.add(x.id));render(true)};
+window.copyPicked=btn=>{
+  const cmds=DATA.mcps.filter(e=>state.picked.has(e.id)&&e.install).map(e=>e.install);
+  navigator.clipboard.writeText(cmds.join("\\n")).then(()=>{
+    const old=btn.textContent;btn.textContent=S().pickCopied;btn.style.color="var(--green)";
+    setTimeout(()=>{btn.textContent=old;btn.style.color=""},1500);
+  });
 };
 function pluginsHTML(){
   const s=S();
@@ -595,6 +630,7 @@ function render(keep){
   if(withScen)buildChips();
   sizeNav.style.display=state.tab==="skills"?"":"none";
   if(state.tab==="skills")buildSize();
+  updatePickBar();
   document.querySelector(".toolbar").style.display=TAB_VERDICT.includes(state.tab)?"":"none";
   if(TAB_VERDICT.includes(state.tab))buildVerdicts();
   document.getElementById("keylessBtns").style.display=TAB_KEYLESS.includes(state.tab)?"":"none";
