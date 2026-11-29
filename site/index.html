@@ -71,6 +71,11 @@ nav.scenarios{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 14px}
 transition:.15s;font-size:.85em;color:var(--dim)}
 .scen:hover{border-color:var(--accent);color:var(--text)}
 .scen.active{background:rgba(255,140,90,.12);border-color:var(--accent);color:var(--accent2);font-weight:600}
+nav.size{margin:-6px 0 12px}
+nav.size .scen{font-size:.78em;padding:4px 12px}
+.stagrow{display:flex;gap:6px;flex-wrap:wrap;margin:7px 0 0}
+.stag{font-size:.72em;border:1px solid var(--border);border-radius:999px;padding:2px 9px;color:var(--dim);cursor:pointer;transition:.15s}
+.stag:hover{border-color:var(--accent);color:var(--accent2)}
 .scen.dead,.fbtn.dead{opacity:.32;cursor:default}
 .scen.dead:hover{border-color:var(--border);color:var(--dim)}
 .fbtn.dead:hover{color:var(--dim);border-color:var(--border)}
@@ -224,6 +229,7 @@ font-size:1.1em;z-index:60;transition:.15s}
 <div class="wrap">
 <div class="notice"><span>💡</span><span data-i18n-html="notice"></span></div>
 <nav class="scenarios" id="scenNav"></nav>
+<nav class="scenarios size" id="sizeNav"></nav>
 <div class="toolbar">
 <div class="fbtns" id="verdictBtns"></div>
 <div class="fbtns" id="keylessBtns">
@@ -260,6 +266,7 @@ countTpl:(n,rec,limit)=>`共 <b>${n}</b> 条${rec?`，其中推荐 <b>${rec}</b>
 more:"再显示 200 条",
 v:{recommended:"推荐",optional:"按需",caution:"有坑",skip:"不推荐",uncurated:"未评估",duplicate:"重复"},
 scen:[["all","✨ 全部"],["general","🧰 通用必备"],["ios","🍎 iOS/macOS"],["frontend","🎨 前端"],["research","📚 论文/调研"],["multi-provider","🔀 多供应商"],["reverse","🔓 逆向/安全"],["devops","⚙️ 运维部署"],["database","🗄️ 数据库"],["writing","✍️ 写作"],["productivity","📅 效率办公"],["video","🎬 视频"],["marketing","📣 营销"]],
+size:[["all","📦 全部规模"],["big","🏗 合集 20+ 技能"],["mid","🧩 中型 5–19"],["single","🔹 单技能"]],
 pkind:{middleware:["中间件","在每个请求上运行——改模型名、注入提示词、裁历史、拒请求。权力最大，只装看得懂的"],tools:["工具","给所有 Agent 增加 MCP 工具，经 /mcp/magpie/tools 入口调用"],page:["页面","在 magpie 窗口里加一个页面 tab"],agent:["Agent 桥接","把 magpie 不认识的 Agent 接入网关，用了对应 Agent 才需要装"],provider:["供应商桥接","登录第三方服务变成供应商。用了这个服务才装，不用就是死重"]},
 toolsBadge:n=>`实测 ${n} 工具`,skillsBadge:n=>`${n} 技能`,installs:n=>`${n} 装`,official:"官方",hot:"热门：",docsLink:"官方文档 ↗",countUnit:" 个"
 },
@@ -279,20 +286,22 @@ countTpl:(n,rec,limit)=>`<b>${n}</b> ${n===1?"entry":"entries"}${rec?`, <b>${rec
 more:"Show 200 more",
 v:{recommended:"top pick",optional:"situational",caution:"caveat",skip:"avoid",uncurated:"unevaluated",duplicate:"duplicate"},
 scen:[["all","✨ All"],["general","🧰 Essentials"],["ios","🍎 iOS/macOS"],["frontend","🎨 Frontend"],["research","📚 Research"],["multi-provider","🔀 Multi-provider"],["reverse","🔓 Reversing/Sec"],["devops","⚙️ DevOps"],["database","🗄️ Database"],["writing","✍️ Writing"],["productivity","📅 Productivity"],["video","🎬 Video"],["marketing","📣 Marketing"]],
+size:[["all","📦 Any size"],["big","🏗 Bundle 20+"],["mid","🧩 Medium 5–19"],["single","🔹 Single"]],
 pkind:{middleware:["Middleware","Runs on every request — rename models, inject prompts, trim history, reject requests. The most power; only install what you understand"],tools:["Tools","Gives MCP tools to every agent, served at /mcp/magpie/tools"],page:["Pages","Adds a page to the magpie window"],agent:["Agent bridges","Connects agents magpie doesn't know — only useful if you use that agent"],provider:["Provider bridges","Signs in to a third-party service as a provider. Only install for services you use"]},
 toolsBadge:n=>`${n} tools verified`,skillsBadge:n=>`${n} skills`,installs:n=>`${n} installs`,official:"official",hot:"Top: ",docsLink:"official docs ↗",countUnit:""
 }};
-let state={tab:"onboarding",scen:"all",q:"",verdicts:new Set(),keyless:null,limit:200,kind:"all",
+let state={tab:"onboarding",scen:"all",size:"all",q:"",verdicts:new Set(),keyless:null,limit:200,kind:"all",
   lang:localStorage.getItem("omm_lang")||((navigator.language||"").toLowerCase().startsWith("zh")?"zh":"en")};
 const S=()=>STR[state.lang];
 const grid=document.getElementById("grid"),conflictSec=document.getElementById("conflictSec");
-const scenNav=document.getElementById("scenNav"),countline=document.getElementById("countline");
+const scenNav=document.getElementById("scenNav"),sizeNav=document.getElementById("sizeNav"),countline=document.getElementById("countline");
 // URL hash holds the view (tab/scenario/search/filters/lang) so any card list can be linked
 function syncHash(){
   const p=new URLSearchParams(), q=document.getElementById("search").value.trim();
   if(state.tab!=="onboarding")p.set("tab",state.tab);
-  if(state.scen!=="all")p.set("scen",state.scen);
+  if(state.scen!=="all"&&TAB_SCEN.includes(state.tab))p.set("scen",state.scen);
   if(state.kind!=="all")p.set("kind",state.kind);
+  if(state.size!=="all")p.set("sz",state.size);
   if(q)p.set("q",q);
   if(state.verdicts.size)p.set("v",[...state.verdicts].join(","));
   if(state.keyless!==null)p.set("k",state.keyless?"1":"0");
@@ -315,6 +324,8 @@ function applyHash(){
   state.keyless=p.get("k")===null?null:p.get("k")==="1";
   const kinds=["all"].concat(Object.keys(STR.zh.pkind)), kind=p.get("kind")||"all";
   state.kind=kinds.includes(kind)?kind:"all";
+  const sizes=STR.zh.size.map(x=>x[0]), sz=p.get("sz")||"all";
+  state.size=sizes.includes(sz)?sz:"all";
 }
 
 function applyStatic(){
@@ -355,11 +366,20 @@ function match(item,skip){
   if(skip!=="verdict"&&TAB_VERDICT.includes(state.tab)&&state.verdicts.size&&!state.verdicts.has(item.verdict))return false;
   if(skip!=="kind"&&state.tab==="plugins"&&state.kind!=="all"&&item.kind!==state.kind)return false;
   if(skip!=="scen"&&TAB_SCEN.includes(state.tab)&&state.scen!=="all"&&!(item.scenarios||[]).includes(state.scen))return false;
+  if(skip!=="size"&&state.tab==="skills"&&state.size!=="all"&&sizeOf(item)!==state.size)return false;
   if(skip!=="keyless"&&state.tab==="mcp"&&state.keyless!==null&&item.keyless!==state.keyless)return false;
   if(state.q&&!haystack(item).includes(state.q))return false;
   return true;
 }
 const pass=item=>match(item,null);
+const sizeOf=r=>r.count>=20?"big":r.count>=5?"mid":"single";
+function scenTags(e){
+  const s=S(), keys=e.scenarios||[];
+  if(!keys.length)return"";
+  const m=Object.fromEntries(s.scen);
+  return `<div class="stagrow">${keys.map(k=>`<span class="stag" title="${state.lang==="en"?"filter by this":"按此筛选"}" onclick="pickScen('${esc(k)}')">${esc(m[k]||k)}</span>`).join("")}</div>`;
+}
+window.pickScen=k=>{state.scen=k;render();window.scrollTo({top:0,behavior:"smooth"})};
 function mcpCard(e){
   const s=S();
   const badges=[`<span class="badge v-${e.verdict}">${s.v[e.verdict]||e.verdict}</span>`,
@@ -368,6 +388,7 @@ function mcpCard(e){
   return `<div class="card vl-${e.verdict} fadein">
   <div class="ctop"><span class="ctitle">${esc(e.title)}</span><span class="stars">★ ${fmtStars(e.stars)}</span></div>
   <div class="badges">${badges.join("")}</div>
+  ${scenTags(e)}
   <div class="zh">${esc(txt(e))}</div>
   ${e.zh&&e.desc&&state.lang==="zh"?`<div class="en">${esc(e.desc)}</div>`:""}
   ${wrn(e)?`<div class="warn">⚠ ${esc(wrn(e))}</div>`:""}
@@ -383,6 +404,7 @@ function skillCard(r){
   return `<div class="card vl-${r.verdict} fadein">
   <div class="ctop"><span class="ctitle">${esc(r.repo)}</span><span class="stars">${fmtStars(r.installs)} ${state.lang==="en"?"installs":"装"}</span></div>
   <div class="badges">${badges.join("")}</div>
+  ${scenTags(r)}
   <div class="zh">${esc(state.lang==="en"?(r.enz||r.zh):r.zh)}</div>
   ${wrn(r)?`<div class="warn">⚠ ${esc(wrn(r))}</div>`:""}
   <div class="en">${s.hot}${r.top.map(esc).join(" · ")}</div>
@@ -478,6 +500,21 @@ function buildChips(){
     scenNav.appendChild(d);
   });
 }
+// skills only: how big the bundle is, so "which of 97 repos" has a second axis besides scenario
+function buildSize(){
+  const s=S(), items=tabItems();
+  sizeNav.innerHTML="";
+  s.size.forEach(([k,n])=>{
+    const active=k===state.size;
+    const cnt=items.filter(x=>match(x,"size")&&(k==="all"||sizeOf(x)===k)).length;
+    const dead=!cnt&&!active;
+    const d=document.createElement("div");
+    d.className="scen"+(active?" active":"")+(dead?" dead":"");
+    d.textContent=n;d.dataset.count=cnt;
+    if(!dead)d.onclick=()=>{state.size=k;render()};
+    sizeNav.appendChild(d);
+  });
+}
 // verdicts absent from the tab are hidden; verdicts merely filtered out stay, dimmed
 function buildVerdicts(){
   const s=S(), vb=document.getElementById("verdictBtns"), items=tabItems();
@@ -498,10 +535,13 @@ function render(keep){
   let present=[];
   if(TAB_VERDICT.includes(state.tab)){present=[...new Set(tabItems().map(x=>x.verdict))];
     [...state.verdicts].forEach(v=>{if(!present.includes(v))state.verdicts.delete(v)})}
+  if(state.tab!=="skills"&&state.size!=="all")state.size="all";
   syncHash();
   const withScen=TAB_SCEN.includes(state.tab)||state.tab==="plugins";
   scenNav.style.display=withScen?"":"none";
   if(withScen)buildChips();
+  sizeNav.style.display=state.tab==="skills"?"":"none";
+  if(state.tab==="skills")buildSize();
   document.querySelector(".toolbar").style.display=TAB_VERDICT.includes(state.tab)?"":"none";
   if(TAB_VERDICT.includes(state.tab))buildVerdicts();
   document.getElementById("keylessBtns").style.display=TAB_KEYLESS.includes(state.tab)?"":"none";
