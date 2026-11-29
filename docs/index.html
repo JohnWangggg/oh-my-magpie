@@ -223,12 +223,12 @@ font-size:1.1em;z-index:60;transition:.15s}
 <nav class="scenarios" id="scenNav"></nav>
 <div class="toolbar">
 <div class="fbtns" id="verdictBtns"></div>
-<div class="fbtns">
+<div class="fbtns" id="keylessBtns">
 <button class="fbtn" data-keyless="true" data-i18n="keyless"></button>
 <button class="fbtn" data-keyless="false" data-i18n="needkey"></button>
 </div>
 </div>
-<div class="legend" data-i18n-html="legend"></div>
+<div class="legend" id="legend" data-i18n-html="legend"></div>
 <div class="countline" id="countline"></div>
 <div class="grid" id="grid"></div>
 <section class="conflicts" id="conflictSec" style="display:none">
@@ -279,7 +279,7 @@ scen:[["all","✨ All"],["general","🧰 Essentials"],["ios","🍎 iOS/macOS"],[
 pkind:{middleware:["Middleware","Runs on every request — rename models, inject prompts, trim history, reject requests. The most power; only install what you understand"],tools:["Tools","Gives MCP tools to every agent, served at /mcp/magpie/tools"],page:["Pages","Adds a page to the magpie window"],agent:["Agent bridges","Connects agents magpie doesn't know — only useful if you use that agent"],provider:["Provider bridges","Signs in to a third-party service as a provider. Only install for services you use"]},
 toolsBadge:n=>`${n} tools verified`,skillsBadge:n=>`${n} skills`,installs:n=>`${n} installs`,official:"official",hot:"Top: ",docsLink:"official docs ↗",countUnit:""
 }};
-let state={tab:"onboarding",scen:"all",q:"",verdicts:new Set(),keyless:null,limit:200,
+let state={tab:"onboarding",scen:"all",q:"",verdicts:new Set(),keyless:null,limit:200,kind:"all",
   lang:localStorage.getItem("omm_lang")||((navigator.language||"").toLowerCase().startsWith("zh")?"zh":"en")};
 const S=()=>STR[state.lang];
 const grid=document.getElementById("grid"),conflictSec=document.getElementById("conflictSec");
@@ -289,6 +289,7 @@ function syncHash(){
   const p=new URLSearchParams(), q=document.getElementById("search").value.trim();
   if(state.tab!=="onboarding")p.set("tab",state.tab);
   if(state.scen!=="all")p.set("scen",state.scen);
+  if(state.kind!=="all")p.set("kind",state.kind);
   if(q)p.set("q",q);
   if(state.verdicts.size)p.set("v",[...state.verdicts].join(","));
   if(state.keyless!==null)p.set("k",state.keyless?"1":"0");
@@ -301,7 +302,7 @@ function applyHash(){
   const lang=p.get("lang");
   if(lang==="zh"||lang==="en"){state.lang=lang;localStorage.setItem("omm_lang",lang)}
   const tabs=["onboarding","mcp","skills","plugins","guide","conflicts"],
-        scens=STR.zh.scen.map(x=>x[0]), vs=["recommended","optional","caution","skip"],
+        scens=STR.zh.scen.map(x=>x[0]), vs=["recommended","optional","caution","skip","duplicate"],
         tab=p.get("tab")||"onboarding", scen=p.get("scen")||"all";
   state.tab=tabs.includes(tab)?tab:"onboarding";
   state.scen=scens.includes(scen)?scen:"all";
@@ -309,6 +310,8 @@ function applyHash(){
   document.getElementById("search").value=q;state.q=q.toLowerCase();
   state.verdicts=new Set((p.get("v")||"").split(",").filter(v=>vs.includes(v)));
   state.keyless=p.get("k")===null?null:p.get("k")==="1";
+  const kinds=["all"].concat(Object.keys(STR.zh.pkind)), kind=p.get("kind")||"all";
+  state.kind=kinds.includes(kind)?kind:"all";
 }
 
 function applyStatic(){
@@ -320,22 +323,7 @@ function applyStatic(){
   document.querySelectorAll("[data-i18n-title]").forEach(el=>{const k=s[el.dataset.i18nTitle];if(typeof k==="string")el.title=k});
   document.getElementById("langZh").classList.toggle("active",state.lang==="zh");
   document.getElementById("langEn").classList.toggle("active",state.lang==="en");
-  // scenarios
-  scenNav.innerHTML="";
-  s.scen.forEach(([k,n])=>{
-    const d=document.createElement("div");d.className="scen"+(k===state.scen?" active":"");d.textContent=n;
-    d.onclick=()=>{state.scen=k;document.querySelectorAll(".scen").forEach(x=>x.classList.remove("active"));d.classList.add("active");render()};
-    scenNav.appendChild(d);
-  });
-  // verdict buttons
-  const vb=document.getElementById("verdictBtns");vb.innerHTML="";
-  ["recommended","optional","caution","skip"].forEach(v=>{
-    const b=document.createElement("button");b.className="fbtn v-"+v+(state.verdicts.has(v)?" active":"");
-    b.dataset.verdict=v;
-    b.textContent=s.v[v];
-    b.onclick=()=>{state.verdicts.has(v)?state.verdicts.delete(v):state.verdicts.add(v);b.classList.toggle("active");render()};
-    vb.appendChild(b);
-  });
+  // chips (scenarios on mcp/skills, plugin kinds on plugins) and verdict buttons are rebuilt on every render
 }
 window.setLang=l=>{state.lang=l;localStorage.setItem("omm_lang",l);applyStatic();render()};
 
@@ -358,12 +346,16 @@ function fmtStars(n){return n>=1e6?(n/1e6).toFixed(1)+"M":n>=1000?(n/1000).toFix
 const txt=e=>state.lang==="en"?(e.enz||e.desc||e.zh):(e.zh||e.desc||"");
 const wrn=e=>state.lang==="en"?(e.enw||e.warning):(e.warning||"");
 const skp=e=>state.lang==="en"?(e.ens||e.skipReason):(e.skipReason||"");
+function haystack(item){
+  return [item.title,item.id,item.repo,item.name,item.package,item.zh,item.enz,item.en,item.desc,
+    item.note,item.enNote,item.warning,item.enw,item.skipReason].filter(Boolean).join(" ").toLowerCase();
+}
 function pass(item){
-  if(state.verdicts.size&&!state.verdicts.has(item.verdict))return false;
-  if(state.keyless!==null&&item.keyless!==state.keyless)return false;
-  if(state.scen!=="all"&&!(item.scenarios||[]).includes(state.scen))return false;
-  if(state.q){const hay=(item.title+" "+item.id+" "+item.zh+" "+(item.enz||"")+" "+item.desc+" "+(item.repo||"")).toLowerCase();
-    if(!hay.includes(state.q))return false}
+  if(TAB_VERDICT.includes(state.tab)&&state.verdicts.size&&!state.verdicts.has(item.verdict))return false;
+  if(state.tab==="mcp"&&state.keyless!==null&&item.keyless!==state.keyless)return false;
+  if(TAB_SCEN.includes(state.tab)&&state.scen!=="all"&&!(item.scenarios||[]).includes(state.scen))return false;
+  if(state.tab==="plugins"&&state.kind!=="all"&&item.kind!==state.kind)return false;
+  if(state.q&&!haystack(item).includes(state.q))return false;
   return true;
 }
 function mcpCard(e){
@@ -401,12 +393,14 @@ window.copyCmd=btn=>{
 function pluginsHTML(){
   const s=S();
   const order=["middleware","tools","page","agent","provider"];
+  const shown=DATA.plugins.filter(pass);
+  const rec=shown.filter(p=>p.verdict==="recommended").length;
+  countline.innerHTML=s.countTpl(shown.length,rec,shown.length);
+  if(!shown.length)return `<div class="empty">${s.empty}</div>`;
   const groups={};
-  DATA.plugins.forEach(p=>{(groups[p.kind]=groups[p.kind]||[]).push(p)});
-  let q=state.q.toLowerCase();
+  shown.forEach(p=>{(groups[p.kind]=groups[p.kind]||[]).push(p)});
   return order.map(k=>{
-    let items=(groups[k]||[]).sort((a,b)=>(a.verdict==="recommended"?0:1)-(b.verdict==="recommended"?0:1)||a.name.localeCompare(b.name));
-    if(q)items=items.filter(p=>(p.name+p.zh+(p.en||"")+p.package+(p.note||"")).toLowerCase().includes(q));
+    const items=(groups[k]||[]).sort((a,b)=>(a.verdict==="recommended"?0:1)-(b.verdict==="recommended"?0:1)||a.name.localeCompare(b.name));
     if(!items.length)return"";
     const [kn,kd]=s.pkind[k]||[k,""];
     return `<div class="cgroup fadein" style="margin-bottom:18px">
@@ -461,12 +455,47 @@ window.filterRec=e=>{
   render();
   document.querySelector(".stickybar").scrollIntoView({behavior:"smooth"});
 };
+const TAB_SCEN=["mcp","skills"],TAB_KEYLESS=["mcp"],TAB_VERDICT=["mcp","skills","plugins"],
+  VERDICT_ORDER=["recommended","optional","caution","skip","duplicate"];
+const tabItems=()=>state.tab==="plugins"?DATA.plugins:state.tab==="skills"?DATA.skillRepos:DATA.mcps;
+function buildChips(){
+  const s=S(), plugin=state.tab==="plugins";
+  const cur=plugin?state.kind:state.scen;
+  const chips=plugin?[["all",s.scen[0][1]]].concat(Object.keys(s.pkind).map(k=>[k,s.pkind[k][0]])):s.scen;
+  scenNav.innerHTML="";
+  chips.forEach(([k,n])=>{
+    const d=document.createElement("div");d.className="scen"+(k===cur?" active":"");d.textContent=n;
+    d.onclick=()=>{if(plugin)state.kind=k;else state.scen=k;render()};
+    scenNav.appendChild(d);
+  });
+}
+// only verdicts that exist in the current tab get a button, so no filter can silently match nothing
+function buildVerdicts(){
+  const s=S(), vb=document.getElementById("verdictBtns");
+  const present=new Set(tabItems().map(x=>x.verdict));
+  vb.innerHTML="";
+  VERDICT_ORDER.filter(v=>present.has(v)).forEach(v=>{
+    const b=document.createElement("button");b.className="fbtn v-"+v+(state.verdicts.has(v)?" active":"");
+    b.dataset.verdict=v;b.textContent=s.v[v]||v;
+    b.onclick=()=>{state.verdicts.has(v)?state.verdicts.delete(v):state.verdicts.add(v);render()};
+    vb.appendChild(b);
+  });
+}
 function render(keep){
-  syncHash();
   const s=S();
+  let present=[];
+  if(TAB_VERDICT.includes(state.tab)){present=[...new Set(tabItems().map(x=>x.verdict))];
+    [...state.verdicts].forEach(v=>{if(!present.includes(v))state.verdicts.delete(v)})}
+  syncHash();
+  const withScen=TAB_SCEN.includes(state.tab)||state.tab==="plugins";
+  scenNav.style.display=withScen?"":"none";
+  if(withScen)buildChips();
+  document.querySelector(".toolbar").style.display=TAB_VERDICT.includes(state.tab)?"":"none";
+  if(TAB_VERDICT.includes(state.tab))buildVerdicts();
+  document.getElementById("keylessBtns").style.display=TAB_KEYLESS.includes(state.tab)?"":"none";
+  document.getElementById("legend").style.display=TAB_VERDICT.includes(state.tab)?"":"none";
+  document.getElementById("search").style.display=["guide","onboarding","conflicts"].includes(state.tab)?"none":"";
   document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x.dataset.tab===state.tab));
-  document.querySelectorAll(".scen").forEach((x,i)=>x.classList.toggle("active",STR.zh.scen[i]&&STR.zh.scen[i][0]===state.scen));
-  document.querySelectorAll("#verdictBtns .fbtn").forEach(b=>b.classList.toggle("active",state.verdicts.has(b.dataset.verdict)));
   document.querySelectorAll("[data-keyless]").forEach(b=>b.classList.toggle("active",state.keyless!==null&&(b.dataset.keyless==="true")===state.keyless));
   if(!keep)state.limit=200;
   const wideTabs=["conflicts","guide","plugins","onboarding"];
@@ -487,7 +516,6 @@ function render(keep){
   if(state.tab==="plugins"){
     document.querySelector("#conflictSec h2.sec").style.display="none";
     document.getElementById("conflictList").innerHTML=pluginsHTML();
-    countline.textContent="";
     return;
   }
   document.querySelector("#conflictSec h2.sec").style.display="";
@@ -520,7 +548,8 @@ function render(keep){
 window.moreCards=()=>{state.limit+=200;render(true)};
 document.addEventListener("keydown",e=>{
   const tag=(e.target.tagName||"").toLowerCase(), typing=tag==="input"||tag==="textarea";
-  if(e.key==="/"&&!typing&&!e.metaKey&&!e.ctrlKey){e.preventDefault();document.getElementById("search").focus()}
+  const sb=document.getElementById("search"), searchable=sb.style.display!=="none";
+  if(e.key==="/"&&!typing&&!e.metaKey&&!e.ctrlKey&&searchable){e.preventDefault();sb.focus()}
   else if(e.key==="Escape"&&tag==="input"){e.target.value="";state.q="";e.target.blur();render()}
 });
 window.addEventListener("hashchange",()=>{applyHash();applyStatic();render()});
