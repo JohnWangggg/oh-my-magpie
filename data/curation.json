@@ -4381,11 +4381,13 @@
  "skills": {
   "obra/superpowers": {
    "verdict": "recommended",
+   "scenarios": ["general"],
    "zh": "顶级工程方法论：brainstorming/systematic-debugging/TDD/verification-before-completion",
    "warning": "认准 obra！有 6 个同名 superpowers 营销镜像包（101-skills/magentosh/qu-skills/skills-shell/its-a-skill-issue/bankai-skills）勿装"
   },
   "mattpocock/skills": {
    "verdict": "recommended",
+   "scenarios": ["general"],
    "zh": "全库安装量第1。切忌全装54个，精选 grill-me/tdd/improve-codebase-architecture/handoff/triage",
    "warning": "按需勾选，别全开"
   },
@@ -4406,6 +4408,7 @@
   },
   "juliusbrussee/caveman": {
    "verdict": "recommended",
+   "scenarios": ["general"],
    "zh": "极简输出压缩套件，省 50%+ token，与 RTK 互补"
   },
   "vercel-labs/agent-skills": {
@@ -4417,6 +4420,7 @@
   },
   "addyosmani/agent-skills": {
    "verdict": "recommended",
+   "scenarios": ["general", "frontend"],
    "zh": "Google 工程大牛出品：规格驱动开发/性能/安全/ADR，按需挑 5-8 个"
   },
   "kepano/obsidian-skills": {
@@ -4428,6 +4432,7 @@
   },
   "dietrichgebert/ponytail": {
    "verdict": "optional",
+   "scenarios": ["general"],
    "zh": "懒惰资深架构师模式，专治 AI 过度设计"
   },
   "lllllllama/rigorpilot-skills": {
@@ -4439,14 +4444,17 @@
   },
   "liarjsdev/liarjs-skills": {
    "verdict": "optional",
+   "scenarios": ["reverse"],
    "zh": "浏览器指纹审计/stealth 验证，指纹自动化项目专用"
   },
   "larksuite/cli": {
    "verdict": "optional",
+   "scenarios": ["productivity"],
    "zh": "飞书文档/多维表/IM/日历 28 技能，国内协作场景"
   },
   "cloudflare/security-audit-skill": {
    "verdict": "optional",
+   "scenarios": ["reverse"],
    "zh": "Cloudflare 官方轻量安全审计，发布前扫鉴权与注入"
   },
   "heygen-com/hyperframes": {
@@ -4814,6 +4822,7 @@
   },
   "solana-foundation/solana-dev-skill": {
    "verdict": "optional",
+   "scenarios": ["general"],
    "zh": "教 Agent 开发 Solana 链上程序，适合区块链开发者"
   },
   "currents-dev/playwright-best-practices-skill": {
@@ -4985,6 +4994,7 @@
   },
   "binance/binance-skills-hub": {
    "verdict": "optional",
+   "scenarios": ["general"],
    "zh": "教 Agent 操作币安钱包与内容发布，适合加密生态开发者",
    "warning": "非官方认证仓库，注意核实来源"
   },

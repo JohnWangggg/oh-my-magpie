@@ -124,6 +124,9 @@ nav.scenarios{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 14px}
 transition:.15s;font-size:.85em;color:var(--dim)}
 .scen:hover{border-color:var(--accent);color:var(--text)}
 .scen.active{background:rgba(255,140,90,.12);border-color:var(--accent);color:var(--accent2);font-weight:600}
+.scen.dead,.fbtn.dead{opacity:.32;cursor:default}
+.scen.dead:hover{border-color:var(--border);color:var(--dim)}
+.fbtn.dead:hover{color:var(--dim);border-color:var(--border)}
 .toolbar{display:flex;gap:10px;margin:0 0 6px;flex-wrap:wrap;align-items:center}
 .fbtns{display:flex;gap:6px;flex-wrap:wrap}
 .fbtn{background:transparent;border:1px solid var(--border);border-radius:999px;padding:4px 13px;cursor:pointer;
@@ -381,9 +384,7 @@ function applyStatic(){
 window.setLang=l=>{state.lang=l;localStorage.setItem("omm_lang",l);applyStatic();render()};
 
 document.querySelectorAll("[data-keyless]").forEach(b=>{
-  b.onclick=()=>{const v=b.dataset.keyless==="true";state.keyless=state.keyless===v?null:v;
-    document.querySelectorAll("[data-keyless]").forEach(x=>x.classList.remove("active"));
-    if(state.keyless!==null)b.classList.add("active");render()};
+  b.onclick=()=>{if(b.classList.contains("dead"))return;const v=b.dataset.keyless==="true";state.keyless=state.keyless===v?null:v;render()};
 });
 document.querySelectorAll(".tab").forEach(t=>{
   t.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));t.classList.add("active");
@@ -403,14 +404,15 @@ function haystack(item){
   return [item.title,item.id,item.repo,item.name,item.package,item.zh,item.enz,item.en,item.desc,
     item.note,item.enNote,item.warning,item.enw,item.skipReason].filter(Boolean).join(" ").toLowerCase();
 }
-function pass(item){
-  if(TAB_VERDICT.includes(state.tab)&&state.verdicts.size&&!state.verdicts.has(item.verdict))return false;
-  if(state.tab==="mcp"&&state.keyless!==null&&item.keyless!==state.keyless)return false;
-  if(TAB_SCEN.includes(state.tab)&&state.scen!=="all"&&!(item.scenarios||[]).includes(state.scen))return false;
-  if(state.tab==="plugins"&&state.kind!=="all"&&item.kind!==state.kind)return false;
+function match(item,skip){
+  if(skip!=="verdict"&&TAB_VERDICT.includes(state.tab)&&state.verdicts.size&&!state.verdicts.has(item.verdict))return false;
+  if(skip!=="kind"&&state.tab==="plugins"&&state.kind!=="all"&&item.kind!==state.kind)return false;
+  if(skip!=="scen"&&TAB_SCEN.includes(state.tab)&&state.scen!=="all"&&!(item.scenarios||[]).includes(state.scen))return false;
+  if(skip!=="keyless"&&state.tab==="mcp"&&state.keyless!==null&&item.keyless!==state.keyless)return false;
   if(state.q&&!haystack(item).includes(state.q))return false;
   return true;
 }
+const pass=item=>match(item,null);
 function mcpCard(e){
   const s=S();
   const badges=[`<span class="badge v-${e.verdict}">${s.v[e.verdict]||e.verdict}</span>`,
@@ -512,25 +514,35 @@ const TAB_SCEN=["mcp","skills"],TAB_KEYLESS=["mcp"],TAB_VERDICT=["mcp","skills",
   VERDICT_ORDER=["recommended","optional","caution","skip","duplicate"];
 const tabItems=()=>state.tab==="plugins"?DATA.plugins:state.tab==="skills"?DATA.skillRepos:DATA.mcps;
 function buildChips(){
-  const s=S(), plugin=state.tab==="plugins";
+  const s=S(), plugin=state.tab==="plugins", items=tabItems();
   const cur=plugin?state.kind:state.scen;
   const chips=plugin?[["all",s.scen[0][1]]].concat(Object.keys(s.pkind).map(k=>[k,s.pkind[k][0]])):s.scen;
   scenNav.innerHTML="";
   chips.forEach(([k,n])=>{
-    const d=document.createElement("div");d.className="scen"+(k===cur?" active":"");d.textContent=n;
-    d.onclick=()=>{if(plugin)state.kind=k;else state.scen=k;render()};
+    const active=k===cur;
+    // count what this chip would show, ignoring its own facet, so impossible combos can't be clicked
+    const cnt=plugin?items.filter(x=>match(x,"kind")&&(k==="all"||x.kind===k)).length
+                   :items.filter(x=>match(x,"scen")&&(k==="all"||(x.scenarios||[]).includes(k))).length;
+    const dead=!cnt&&!active;
+    const d=document.createElement("div");
+    d.className="scen"+(active?" active":"")+(dead?" dead":"");
+    d.textContent=n;d.dataset.count=cnt;
+    if(!dead)d.onclick=()=>{if(plugin)state.kind=k;else state.scen=k;render()};
     scenNav.appendChild(d);
   });
 }
-// only verdicts that exist in the current tab get a button, so no filter can silently match nothing
+// verdicts absent from the tab are hidden; verdicts merely filtered out stay, dimmed
 function buildVerdicts(){
-  const s=S(), vb=document.getElementById("verdictBtns");
-  const present=new Set(tabItems().map(x=>x.verdict));
+  const s=S(), vb=document.getElementById("verdictBtns"), items=tabItems();
   vb.innerHTML="";
-  VERDICT_ORDER.filter(v=>present.has(v)).forEach(v=>{
-    const b=document.createElement("button");b.className="fbtn v-"+v+(state.verdicts.has(v)?" active":"");
-    b.dataset.verdict=v;b.textContent=s.v[v]||v;
-    b.onclick=()=>{state.verdicts.has(v)?state.verdicts.delete(v):state.verdicts.add(v);render()};
+  VERDICT_ORDER.forEach(v=>{
+    const active=state.verdicts.has(v);
+    if(!active&&!items.some(x=>x.verdict===v))return;
+    const cnt=items.filter(x=>match(x,"verdict")&&x.verdict===v).length, dead=!cnt&&!active;
+    const b=document.createElement("button");
+    b.className="fbtn v-"+v+(active?" active":"")+(dead?" dead":"");
+    b.dataset.verdict=v;b.textContent=s.v[v]||v;b.dataset.count=cnt;
+    if(!dead)b.onclick=()=>{active?state.verdicts.delete(v):state.verdicts.add(v);render()};
     vb.appendChild(b);
   });
 }
@@ -549,7 +561,13 @@ function render(keep){
   document.getElementById("legend").style.display=TAB_VERDICT.includes(state.tab)?"":"none";
   document.getElementById("search").style.display=["guide","onboarding","conflicts"].includes(state.tab)?"none":"";
   document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x.dataset.tab===state.tab));
-  document.querySelectorAll("[data-keyless]").forEach(b=>b.classList.toggle("active",state.keyless!==null&&(b.dataset.keyless==="true")===state.keyless));
+  const kitems=tabItems();
+  document.querySelectorAll("[data-keyless]").forEach(b=>{
+    const v=b.dataset.keyless==="true", on=state.keyless===v;
+    b.classList.toggle("active",state.keyless!==null&&on);
+    const cnt=kitems.filter(x=>match(x,"keyless")&&x.keyless===v).length;
+    b.dataset.count=cnt;b.classList.toggle("dead",!cnt&&!on);
+  });
   if(!keep)state.limit=200;
   const wideTabs=["conflicts","guide","plugins","onboarding"];
   conflictSec.style.display=wideTabs.includes(state.tab)?"":"none";
