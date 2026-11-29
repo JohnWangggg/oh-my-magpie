@@ -49,6 +49,8 @@ magpie 的商店很大，但官方目录只有一句话英文简介。**你真�
 ```
 scripts/extract_catalog.py   从 magpie 二进制提取全量目录 → data/raw/
 data/curation.json           策展层（核心资产，人工维护的唯一文件）
+data/i18n/i18n-out-*.json    英文点评（双语站的唯一数据源，随仓库走；in-*.json 是派生的批次输入，不入库）
+scripts/make_i18n_inputs.py  列出仍缺英文的条目，切成批次输入 data/i18n/in-D*.json
 data/batches/                多代理批次策展的输入输出
 scripts/merge_batches.py     批次合并进策展层（人工策展优先）
 data/guide.json              「设置与路由」讲解内容

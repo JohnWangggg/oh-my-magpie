@@ -1,0 +1,360 @@
+{
+ "guide": [
+  {
+   "id": "routing",
+   "title": "Routing Groups: Multi-Model Failover and Traffic Splitting",
+   "intro": "magpie's single most important capability. Most people just brute-force every task with one fixed model — that's burning money and time for nothing.",
+   "link": "https://usemagpie.ai/docs/intent",
+   "items": [
+    {
+     "title": "Routing groups: one goes down, the next takes over automatically",
+     "zh": "Stuff multiple providers/accounts for the same model into one group; when one runs out or dies, the next takes over automatically. smart routing prefers the subscription whose quota resets soonest, squeezing every last drop of free quota out of each provider. Failover inside a group covers the models, provider fallback covers the suppliers — you want both layers.",
+     "command": "magpie group add main-group models=providerA/model,providerB/model routing=smart\nmagpie claude group/main-group\nmagpie provider fallback main-provider backup-provider/model",
+     "warning": "group add with an existing name replaces the whole group — run magpie groups first to check"
+    },
+    {
+     "title": "Zero-config groups: template scans your existing models and generates them for you",
+     "zh": "Not sure what members to pick? template scans all the models you already have and generates three classic groups in one shot: smart (cheap for easy turns, strong for hard ones), thrifty (cheap first with upgrade as backup), steady (three providers backing each other up). Dry-run it first to see what it would create, then commit.",
+     "command": "magpie group template        # list what would be generated first\nmagpie group template smart   # then actually create it",
+     "warning": ""
+    },
+    {
+     "title": "effort=auto: stop wasting max reasoning on easy questions",
+     "zh": "Once enabled, a classifier model judges the difficulty of each turn and picks the reasoning level automatically — chit-chat runs on low effort to save money, hard tasks get cranked up. The classifier can be any cheap, fast small model; it doesn't need to be a group member.",
+     "command": "magpie group set main-group effort=auto classifier=some-provider/small-model",
+     "warning": "The classifier must be a model you actually have a key/subscription for"
+    },
+    {
+     "title": "Intent routing: pick the model based on what you're doing",
+     "zh": "The flagship feature in the official docs that most users don't even know about. Write a natural-language intent for each rule (e.g. \"writing or fixing tests\"); at the start of each turn the classifier reads your latest message, decides which intent it matches, and the matching model gets top priority. For example: quick Q&A → cheap Flash, writing tests → Pro, huge context → Kimi. Rules can also carry use-effort, so the same model runs at different reasoning levels per intent.",
+     "command": "magpie group rule add coder use=deepseek/deepseek-v4-flash intent=\"simple Q&A\" classifier=groq/llama-3.1-8b-instant\nmagpie group rule add coder use=deepseek/deepseek-v4-pro intent=\"writing or fixing tests\"\nmagpie group rule add coder use=deepseek/deepseek-v4-pro use-effort=low intent=\"simple edits\"",
+     "warning": "Intent detection happens once per turn (when you send a message); the classifier timeout defaults to 15s, tune it with classifyTimeout 1-60; classifier= only needs to be set on the first rule"
+    },
+    {
+     "title": "The full rules toolkit: auto-switch models by condition",
+     "zh": "Intent isn't the only condition: tokens (oversized context switches to a long-context model), images (image input switches to a vision model), reasoning (high effort turns go to a stronger model), agent (route by which Agent it is), compact (compaction turns go to a free model — summarizing doesn't need brainpower). Rules match top to bottom; the first hit wins.",
+     "command": "magpie group rule add main-group use=vision-model images\nmagpie group rule add main-group use=free-model use-effort=low compact\nmagpie group rule add main-group use=kimi/kimi-k2.5 tokens=128000\nmagpie group rule main-group            # list rule numbers\nmagpie group rule mv main-group 3 1     # reorder",
+     "warning": "The use= model must be a group member; rules override the Stays setting and are re-evaluated on every new turn"
+    }
+   ]
+  },
+  {
+   "id": "mcphub",
+   "title": "MCP Router and Library: Configure Once, Share Everywhere",
+   "intro": "Library is magpie's central repository: instructions, MCPs, skills, hooks, and subagents are maintained in one place and written into each checked Agent's own config file. The MCP Router is the truly game-changing piece.",
+   "link": "https://usemagpie.ai/docs/mcp-router",
+   "items": [
+    {
+     "title": "MCP Router: installing 30 services costs the same as 3",
+     "zh": "By default each MCP gets written into every Agent's config separately and spawns its own process per Agent. With the Router on, an Agent only attaches a single magpie entry point: command-based services run as one shared global instance (auto-sleeping after 10 idle minutes), and tools are discovered and loaded on demand — past 10 tools the Agent only sees the two meta-tools find_tools/call_tool. Context cost is decoupled from how many services you have. This is what makes installing MCPs freely a sane thing to do.",
+     "command": "magpie library mcp router on\nmagpie library          # see which Agents go through the Router, which keep standalone entries, and why",
+     "warning": "The Router is off by default; Claude Code/Codex/Pi/Droid/omp search tools themselves, so as an exception they get the full set; services run through the shared Hub don't have your project as cwd — pass absolute paths to path-dependent tools"
+    },
+    {
+     "title": "Library is the source of truth: sync fixes any manual drift",
+     "zh": "Every Library change is auto-backed up (last 30 copies kept, with a Backups button on each tab). If you hand-edited something or reinstalled an Agent and the config drifted, one sync writes the Library back into every Agent. Shared instructions live between marker lines; anything outside the markers is never touched.",
+     "command": "magpie library sync",
+     "warning": ""
+    },
+    {
+     "title": "Hooks and subagents can be centrally distributed too",
+     "zh": "Hooks (turn-finished notifications, format-on-edit, etc.) are written once using portable events, and magpie translates them into each Agent's own event names — supporting Claude Code/Codex/Gemini CLI/Cursor/Grok. Subagents work the same way: one prompt distributed to every Agent's subagent directory.",
+     "command": "",
+     "warning": "dsh, omp, Pi, etc. don't support hooks; a hook entry you've modified becomes \"your own\" and stops being managed by Library"
+    },
+    {
+     "title": "Compatibility trivia: not every Agent eats every service",
+     "zh": "Codex/Goose/dsh/Grok/Command Code/Zed don't support SSE-type MCPs; Claude Desktop doesn't support remote MCPs at all. ${VAR} variables in entries are translated into each Agent's own syntax — Agents with no variable syntax simply don't get that service. Some Agents even support per-tool toggles.",
+     "command": "",
+     "warning": ""
+    }
+   ]
+  },
+  {
+   "id": "switches",
+   "title": "Hidden Switches: Flip Once, Benefit Forever",
+   "intro": "settings hides a batch of switches that are off by default but impossible to give up once enabled. Everything below is verified on a real machine, and each can be flipped independently.",
+   "link": "https://usemagpie.ai/docs/masking",
+   "items": [
+    {
+     "title": "redact: privacy masking",
+     "zh": "Automatically masks keys, emails, phone numbers, and other sensitive info before requests go to third-party providers. A must when using relay stations or free channels — otherwise your API key plaintext may be visible to multiple parties.",
+     "command": "magpie settings set redact on",
+     "warning": ""
+    },
+    {
+     "title": "groupSink + groupFirstToken: slow nodes sink automatically",
+     "zh": "Slow-responding models in a group get automatically deprioritized; if the first token hasn't arrived in over 30 seconds, it switches to the next member. The days of staring at spinners are over.",
+     "command": "magpie settings set groupSink on\nmagpie settings set groupFirstToken 30",
+     "warning": ""
+    },
+    {
+     "title": "claudeLeanPrompt: slim down Claude Code's prompt",
+     "zh": "Trims the redundant parts of Claude Code's system prompt, saving tokens on every single turn — it adds up fast.",
+     "command": "magpie settings set claudeLeanPrompt on",
+     "warning": ""
+    },
+    {
+     "title": "usageAlert / turnDoneAlert: quota and completion alerts",
+     "zh": "Get warned early when subscription usage hits 85%, and notified 30 seconds after a long task finishes. No more screen-watching.",
+     "command": "magpie settings set usageAlert 85\nmagpie settings set turnDoneAlert 30",
+     "warning": ""
+    },
+    {
+     "title": "keepAwake + autoRestart: steady-state operation",
+     "zh": "Prevents sleep from killing the network, plus seamless auto-restart after updates. Infrastructure for running long tasks unattended.",
+     "command": "magpie settings set keepAwake on\nmagpie settings set autoRestart on",
+     "warning": ""
+    },
+    {
+     "title": "vision / imageGen / videoGen: multimodal backend binding",
+     "zh": "MCPs like magpie-vision / magpie-image are empty shells without a backend model bound. Bind models you already have and they spring to life: vision analysis, image generation, video generation.",
+     "command": "magpie settings set vision google/models/gemini-3.8-flash\nmagpie settings set imageGen your-image-model\nmagpie settings set videoGen your-video-model",
+     "warning": "Use model names that actually exist in magpie models — don't copy the examples verbatim"
+    }
+   ]
+  },
+  {
+   "id": "search",
+   "title": "The Key-Free Search Chain",
+   "intro": "When a model can't browse the web itself, magpie's search chain falls back in order. Everything below is key-free, with multiple layers of failover.",
+   "link": "",
+   "items": [
+    {
+     "title": "The four-layer key-free search chain",
+     "zh": "You.com (100 free queries/day) → AnySearch (supports Chinese-language sections) → Parallel (20 free results). The last two channels only exist after you install the @guotree/magpie-websearch plugin.",
+     "command": "magpie plugin add @guotree/magpie-websearch\nmagpie search add you\nmagpie search add magpie-websearch:anysearch\nmagpie search add magpie-websearch:parallel",
+     "warning": "The plugin only registers the channels — you have to magpie search add them manually for them to enter the chain"
+    }
+   ]
+  },
+  {
+   "id": "tokens",
+   "title": "Saving Tokens: RTK Compression",
+   "intro": "Context is money. RTK is the single biggest winner, saving a measured 35% of tokens on a real machine.",
+   "link": "https://usemagpie.ai/docs/library",
+   "items": [
+    {
+     "title": "RTK: shell output compression, measured 35% savings",
+     "zh": "Output from shell commands the Agent runs gets compressed by RTK before entering context. On this machine, 9,662 commands saved 952k tokens (35%). Enable it per-Agent in the Library › RTK tab; magpie can install the RTK binary for you, and things still work fine when RTK is absent or off.",
+     "command": "magpie library rtk install        # install the RTK binary\nmagpie library rtk on claude      # enable per-Agent\nmagpie library rtk                # check coverage",
+     "warning": "DeepSeek Harness and Grok's hook mechanisms aren't supported — enabling it does nothing there; if RTK already installed its own hook, don't declare the same hook in Library, or every command gets compressed twice"
+    }
+   ]
+  },
+  {
+   "id": "safety",
+   "title": "Backup and Rollback: The Confidence to Tinker",
+   "intro": "Every optimization should be undoable in one click. Use magpie's snapshot mechanism well and you can mess around freely.",
+   "link": "",
+   "items": [
+    {
+     "title": "profile snapshots: always save before changing things",
+     "zh": "Save a snapshot before touching any config — if it blows up, you're back in seconds. After finishing an optimization, save another one as a \"known good state\" paired with your baseline.",
+     "command": "magpie save before-changes\nmagpie use before-changes     # one-click rollback\nmagpie profiles               # list all snapshots",
+     "warning": ""
+    },
+    {
+     "title": "Off-disk backups: don't keep backups on the same disk as the data",
+     "zh": "Library's automatic backups (last 30 copies) sit on the same disk as the primary data — if the disk dies, the backups die with it. Move full-machine backups to an external drive/cloud storage, or sync them encrypted to a private GitHub repo.",
+     "command": "magpie backup ~/backup-dir/magpie-backup.zip    # manual full backup\nmagpie github on github://your-username/private-repo   # encrypted sync",
+     "warning": "Backups contain keys and login sessions — keep the storage location private"
+    }
+   ]
+  },
+  {
+   "id": "pitfalls",
+   "title": "Pitfall Guide: Learned the Hard Way",
+   "intro": "The official docs won't warn you about these. Every single one has cost real time.",
+   "link": "",
+   "items": [
+    {
+     "title": "Never hand-edit magpie's managed config files",
+     "zh": "providers.json / library.json / settings.json have locks and validation — hand-editing can lose config or corrupt state. Do everything through the CLI or GUI. If you already hand-edited an Agent-side file, don't panic: magpie library sync rewrites it.",
+     "command": "",
+     "warning": "The one exception: cleaning leftover environment variables in an Agent's own config file can be done by hand"
+    },
+    {
+     "title": "Correct MCP config ≠ the service actually runs",
+     "zh": "library.json being structurally correct doesn't mean the process can start. Real cases: xcodebuildmcp missing its mcp subcommand, scrapling missing the [ai] extra — empty shells installed that never worked once. How to verify: check whether the service lists any tools in the Hub.",
+     "command": "",
+     "warning": "Always pin versions for stdio MCPs: npx -y package@version, so you don't pull a supply-chain-poisoned release published that same day"
+    },
+    {
+     "title": "The CLI has no library instructions clear",
+     "zh": "To stop distributing shared instructions, use agents none. The clear subcommand circulating online doesn't exist.",
+     "command": "magpie library instructions agents none",
+     "warning": ""
+    },
+    {
+     "title": "omp doesn't accept Library's env",
+     "zh": "Environment variable distribution only supports claude/codex/pi and the like — omp needs its own config.yml. Force-feeding it throws errors.",
+     "command": "",
+     "warning": ""
+    },
+    {
+     "title": "Replacing an MCP is rm + add only",
+     "zh": "library mcp add flat-out refuses on a name conflict, and the set subcommand can't change the launch command. To swap a command you have to rm then add (same name, same agents); magpie automatically backs up the old state.",
+     "command": "magpie library mcp rm name\nmagpie library mcp add name new-command agents=claude,codex",
+     "warning": ""
+    },
+    {
+     "title": "Antigravity accounts risk a Google ban",
+     "zh": "The official docs explicitly warn: using Antigravity's Claude/Gemini models in other Agents can get your account banned by Google. If you must use it, use a burner account, not your main one.",
+     "command": "",
+     "warning": ""
+    },
+    {
+     "title": "Sharing the Router remotely means sharing command execution on your machine",
+     "zh": "When the MCP Router is exposed to the LAN, anyone holding an unrestricted gateway key can invoke your machine's command-based MCPs through it — that's executing programs with your privileges. Only give keys to people you trust, or put model/quota restrictions on keys (restricted keys only get URL-type services).",
+     "command": "",
+     "warning": ""
+    }
+   ]
+  }
+ ],
+ "onboarding": [
+  {
+   "id": "mental-model",
+   "title": "Understand This First: What magpie Actually Is",
+   "intro": "90% of \"I configured it but nothing happens\" comes down to not getting this mental model. Spend two minutes here and everything after goes smoothly.",
+   "link": "https://usemagpie.ai/docs/zh/start",
+   "items": [
+    {
+     "title": "In one sentence: magpie is the middleman between all your Agents and all your model providers",
+     "zh": "It runs a gateway on your machine (127.0.0.1:3425). Data flow: Agent → magpie gateway → provider. You log into subscriptions / enter keys in magpie, then tell each Agent \"your model lives at magpie\" — magpie writes the gateway address into the Agent's own config file. That's why any Agent can use any provider's model: Codex on a Claude subscription, Claude Code on a ChatGPT subscription — mix and match freely.",
+     "command": "",
+     "warning": ""
+    },
+    {
+     "title": "The most critical misconception: adding an account to providers ≠ your Agent is using it",
+     "zh": "This is where the most people on LinuxDo (a Chinese dev community) trip up. Adding a provider/account is just \"ingredients into the fridge.\" For an Agent to actually use it, one more step is required: go to the Agents page, click the model on that Agent's row, and pick a specific model or routing group. Lots of people finish provider setup and jump straight into the Agent, only to find it's still the old account and old model — because they never did step two.",
+     "command": "magpie agents          # see what each Agent currently points to\nmagpie claude claude/claude-opus-4-6    # example: pick a model for Claude Code",
+     "warning": ""
+    },
+    {
+     "title": "When changes take effect: new sessions",
+     "zh": "An Agent reads its config file exactly once, at startup. When magpie changes the config, a running session is completely oblivious — you must open a new session to get the new model. This is the second-biggest cause of \"my config does nothing.\"",
+     "command": "",
+     "warning": ""
+    },
+    {
+     "title": "Safe rollback: you can always restore the original state, so tinker away",
+     "zh": "Afraid of breaking your existing setup? magpie remembers the original state before writing anything into an Agent's config. On the Agents page, disconnect/disable that Agent and everything reverts to the original config, as if magpie was never there. So experiment boldly — one click takes you back.",
+     "command": "",
+     "warning": ""
+    }
+   ]
+  },
+  {
+   "id": "quickstart",
+   "title": "The Three-Minute Minimal Path",
+   "intro": "Don't get greedy — get this one path working end to end first, then talk about the advanced stuff.",
+   "link": "https://usemagpie.ai/docs/zh/start",
+   "items": [
+    {
+     "title": "Step 1: log into your subscription in magpie",
+     "zh": "Providers page → ＋ Add provider → click the Claude/ChatGPT/Copilot card → log into the vendor page in the browser. Note: you log in inside magpie, not inside the Agent. Agents you've already logged into also show up automatically as providers (displayed as \"logged in…\").",
+     "command": "magpie accounts add claude     # works from the command line too",
+     "warning": ""
+    },
+    {
+     "title": "Step 2: pick a model for the Agent",
+     "zh": "Agents page → click the model name on the Agent's row → pick from the popup list. The list is grouped: the Agent's own models, your routing groups, each provider's models. Once selected, magpie writes the config automatically.",
+     "command": "",
+     "warning": ""
+    },
+    {
+     "title": "Step 3: restart the Agent session and verify",
+     "zh": "Close the old session, open a new one, ask \"what model are you\" or just look at magpie's routing page — every request shows which provider and which account it went to, success or failure, all recorded. The routing page is your first troubleshooting tool.",
+     "command": "magpie usage today     # today's usage broken down by provider/model",
+     "warning": ""
+    }
+   ]
+  },
+  {
+   "id": "multi-account",
+   "title": "Multi-Account Done Right: Keep Your Main Logged In, Backup Kicks In Automatically",
+   "intro": "This is the exact scenario people on LinuxDo spent two weeks failing to solve and even got accounts banned over. The correct approach is actually simple — the mistake is not building a routing group.",
+   "link": "https://usemagpie.ai/docs/zh/subscriptions",
+   "items": [
+    {
+     "title": "Scenario: ChatGPT main account A stays in Codex; when quota runs out, backup account B takes over automatically",
+     "zh": "The wrong way: flipping the \"preferred account\" back and forth in providers — this kicks out the login session, forcing the main account to re-login or even re-verify by SMS. The right way is surprisingly simple: log both A and B into magpie (click the ChatGPT card twice on the providers page to add the second account), then do literally nothing — multiple accounts under the same provider get automatic failover built in: when A gets 429'd and paused, requests go to B automatically, and when A recovers it takes over again. The whole time, Codex's login state never flinches, because the sessions live in magpie and the Agent only talks to the magpie gateway. You only need a routing group when you want cross-provider fallback (e.g. ChatGPT exhausted → DeepSeek).",
+     "command": "magpie accounts                  # check each account's quota and pause status\nmagpie codex codex/gpt-5.5       # point Codex at it — multi-account failover is automatic",
+     "warning": "The \"preferred\" selector on the providers page is a manual single-choice — flipping it disturbs login sessions; with multiple accounts, just let magpie schedule them automatically"
+    },
+    {
+     "title": "Why the main account never gets kicked offline this way",
+     "zh": "Key insight: the Agent's config file contains the magpie gateway address plus a unified key — not any real account. All real account sessions live on the magpie side, and failover across multiple accounts of the same provider is built-in magpie behavior (official docs: \"magpie pauses rejected keys or accounts and hands the request to the next account\"). The Agent literally doesn't know which account it's using, so there's nothing to get kicked out of.",
+     "command": "",
+     "warning": ""
+    },
+    {
+     "title": "How to check quota and get early warnings",
+     "zh": "Provider rows show each account's quota window and reset time — \"paused · reason · recovery time\" at a glance. Combine with the usageAlert switch to get push notifications at 85% usage, so you never suddenly go silent.",
+     "command": "magpie accounts            # per-account quota usage\nmagpie settings set usageAlert 85",
+     "warning": ""
+    }
+   ]
+  },
+  {
+   "id": "ban-risk",
+   "title": "Ban Risk: The Honest Truth from Official Docs and Community Evidence",
+   "intro": "Community rumors are all over the place on this one. Here's the part that actually has evidence behind it.",
+   "link": "https://usemagpie.ai/docs/zh/subscriptions",
+   "items": [
+    {
+     "title": "Antigravity: bans are real, official direct login is already offline",
+     "zh": "If Google detects your Antigravity subscription being used outside of Antigravity, your account may be banned — the official docs explicitly warn to \"use an account you wouldn't mind losing.\" Direct login has been taken offline; the official path now is installing the agy CLI plugin — requests go through your own locally installed agy, and Google sees agy's normal traffic.",
+     "command": "magpie plugin add @magpie-community/opencode-agy-cli-auth",
+     "warning": "Don't play with this on your main Google account"
+    },
+    {
+     "title": "ChatGPT/Claude subscriptions across Agents: widely used, but not zero-risk",
+     "zh": "This is magpie's core selling point, and heavy users in the community (LinuxDo, a Chinese dev community) use it broadly. But let's be honest: there are individual community reports of \"getting risk-control emails from reverse-proxying,\" with no official endorsement. Consensus risk-reduction practices: don't over-parallelize, don't share one account across multiple people, don't use it for obviously ToS-violating scenarios. It's your account — assess it yourself.",
+     "command": "",
+     "warning": ""
+    },
+    {
+     "title": "Hard dependency of Claude subscriptions: keep Claude Code installed locally",
+     "zh": "Claude subscription requests are sent through the Claude Code installed on your machine — uninstall Claude Code and this path is dead.",
+     "command": "",
+     "warning": ""
+    }
+   ]
+  },
+  {
+   "id": "troubleshooting",
+   "title": "Error Cheat Sheet: 401/403/429/502",
+   "intro": "Check the routing page first! Every request's full trace is there, and the \"copy report\" button is exactly what you should paste when asking for help.",
+   "link": "https://usemagpie.ai/docs/zh/troubleshooting",
+   "items": [
+    {
+     "title": "401/403: login or key rejected",
+     "zh": "The provider rejected the credentials. magpie automatically pauses that account and tries the next one, so you only see an error when all of them fail. Fix: log in again (click the card once more in add provider) or swap in a new key. If the error says something like \"model disabled,\" that's you disabling the model yourself in magpie — just re-enable it.",
+     "command": "magpie accounts add claude     # log in again",
+     "warning": ""
+    },
+    {
+     "title": "429: quota exhausted or rate-limited — not necessarily bad news",
+     "zh": "magpie pauses rejected accounts (quota-exhausted ones pause until reset time; insufficient-balance ones pause in escalating steps from 30 minutes to 1 week) and moves to the next automatically. Don't panic at a 429: if other accounts or group members exist, the request never failed. What actually needs attention is \"all paused\" — meaning you don't have enough spares, and it's time to add accounts or configure fallback.",
+     "command": "magpie provider rest-cap 4h      # cap the maximum pause duration\nmagpie accounts                  # see who's paused and when they recover",
+     "warning": ""
+    },
+    {
+     "title": "502: the provider didn't respond properly",
+     "zh": "Two common causes: ① network issues (proxy off, unreachable domain); ② wrong Base URL — you got a webpage instead of API JSON, usually because the URL is missing a /v1 suffix. Relay station users, pay special attention.",
+     "command": "",
+     "warning": ""
+    },
+    {
+     "title": "\"Weird\" behavior with no errors: check the pause mechanism first",
+     "zh": "A model suddenly got slower/dumber/changed behavior? The original account may be paused, and requests are landing on the next group member or the fallback. That's not a bug — it's failover doing its job. Look at the \"paused\" status on the provider row and it'll all make sense.",
+     "command": "",
+     "warning": ""
+    }
+   ]
+  }
+ ]
+}

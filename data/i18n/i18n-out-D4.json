@@ -1,0 +1,207 @@
+{
+ "com.uibeats/mcp": {
+  "zh": "Search and install animated React components; for frontend devs who want motion on their pages",
+  "warning": "",
+  "skipReason": ""
+ },
+ "dev.emailmd/emailmd": {
+  "zh": "Renders Markdown into email-client-safe HTML and checks deliverability risks; for product email writers",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.BetterDB-inc/monitor": {
+  "zh": "Observability and diagnostics for Valkey; for Valkey users who want AI to inspect runtime state",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.CrowdStrike/falcon-mcp": {
+  "zh": "Wires AI into CrowdStrike Falcon for security analysis and response; for teams already running Falcon",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.Higangssh/homebutler": {
+  "zh": "Tells the agent what changed on a server since last check; covers Docker, backups and Proxmox",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.Ikalus1988/misakanet": {
+  "zh": "Failure memory for coding agents: retrieve evidence-rated lessons by error message to avoid repeat mistakes",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.JSONbored/heyclaude": {
+  "zh": "Searches the HeyClaude directory of Claude agents, MCP servers, skills and workflows; for tool hunters",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.Lyellr88/marm-mcp-server": {
+  "zh": "Universal memory MCP adding semantic-search long-term recall; for agents that should remember across sessions",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.Mibayy/token-savior": {
+  "zh": "Navigates codebases by symbol with cross-session memory; saves context tokens on large projects",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.Nutlope/inspo": {
+  "zh": "Serves real sites' palettes, fonts, above-the-fold breakdowns and JSX; design inspiration for frontend work",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.QVerisAI/mcp": {
+  "zh": "AI service discovery and call auditing platform; requires signup and API key; for teams governing agent tool calls",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.SikamikanikoBG/homelab-monitor": {
+  "zh": "Self-hosted homelab dashboard exposing hosts, Docker and GPU read-only; for homelab enthusiasts",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.VictoriaMetrics/mcp-victoriametrics": {
+  "zh": "",
+  "warning": "",
+  "skipReason": "Duplicate catalog entry; the canonical one is io.github.VictoriaMetrics-Community/mcp-victoriametrics"
+ },
+ "io.github.aplaceforallmystuff/mcp-arr": {
+  "zh": "Manages Sonarr, Radarr, Lidarr and other *arr media automation suites; for home media server owners",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.benbalter/word-to-markdown": {
+  "zh": "Small tool converting Word docx to Markdown; for writers who handle format conversion often",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.bytedance/mcp-server-search": {
+  "zh": "Adds web search capability for AI; for information retrieval tasks",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.codespar/mcp-z-api": {
+  "zh": "Sends and receives WhatsApp messages via the paid Z-API service; for Latin American users automating WhatsApp",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.comet-ml/opik-mcp": {
+  "zh": "Reads and scores Opik LLM traces, experiments and prompts; for teams evaluating LLMs with Comet",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.firecrawl/firecrawl-mcp-server": {
+  "zh": "Scraping service; overlaps scrapling and needs a key; if picking one prefer scrapling (keyless)",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.flohoeller/affectui": {
+  "zh": "Searches and installs agent-ready React components, screens and blocks; for fast frontend prototyping of AI products",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.formulahendry/spec-driven-development": {
+  "zh": "Spec-driven development workflow MCP: make AI write specs before code instead of pure vibe coding; for engineering-minded teams",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.indragiek/uniprof": {
+  "zh": "Profiles CPU performance in a unified way and formats results readable by humans and agents",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.levnikolaevich/hex-research-mcp": {
+  "zh": "Research graph managing hypotheses, goals, experiment runs and source quality; for systematic deep research",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.lewisdonovan/google-news": {
+  "zh": "Keyless Google News search, top stories and article reading; for quick news tracking",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.llmsresearch/paperbanana": {
+  "zh": "Generates academic diagrams and statistical plots from text descriptions; for researchers writing papers",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.lobu-ai/lobu": {
+  "zh": "Shared, permission-aware company context for team agents with audit; for enterprise knowledge management",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.mcpware/claude-code-organizer": {
+  "zh": "Organizes Claude Code memories, skills, MCP servers, commands and rules via drag-and-drop; for heavy configurations",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.melonelish/context-engine": {
+  "zh": "Compresses logs, retrieval chunks and code context into structured signals; saves model context",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.morluto/rea": {
+  "zh": "AI-assisted reverse engineering of app behavior and binaries; for security researchers",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.neuledge/context": {
+  "zh": "Local-first doc retrieval for AI agents: offline, instant, private; for offline development setups",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.nirholas/threews-3d-studio": {
+  "zh": "Turns text or images into riggable, animatable GLB 3D models; for 3D content creators",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.nirholas/threews-agent": {
+  "zh": "Gives agents an x402 wallet to pay for services in USDC or earn from their own; for crypto users exploring agent payments",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.node9-ai/node9": {
+  "zh": "Access control for AI agents and MCP tool calls: allow, hold for approval or block; for security-conscious teams",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.reticlehq/reticle": {
+  "zh": "Observes, acts and asserts inside a running web app; for frontend behavioral verification",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.robotmcp/ros-mcp-server": {
+  "zh": "Connects AI to ROS robot systems for control and interaction; for robot developers",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.sachitrafa/yourmemory": {
+  "zh": "Duplicate entry from the same author as cognitive-ai-memory",
+  "warning": "",
+  "skipReason": "Duplicate catalog entry; same author as cognitive-ai-memory"
+ },
+ "io.github.salemalem/npmscan": {
+  "zh": "Detects malicious or vulnerable npm packages: registry search plus OSV and GitHub advisory lookups; pre-install security checks",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.us/crw": {
+  "zh": "",
+  "warning": "",
+  "skipReason": "Duplicate catalog entry; the canonical one is io.github.fastcrw/crw"
+ },
+ "io.github.varun29ankuS/shodh-memory": {
+  "zh": "Semantic search, learning and knowledge-graph memory for agents; for experimenting with long-term memory",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.xang1234/stockscreen-mcp": {
+  "zh": "Keyless multi-market stock screens, relative strength and market breadth; for personal investors' daily reviews",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.zwldarren/akshare-one-mcp": {
+  "zh": "Fetches China A-share market data via akshare; for users doing domestic quant analysis",
+  "warning": "",
+  "skipReason": ""
+ }
+}

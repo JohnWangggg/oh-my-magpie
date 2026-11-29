@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Merge raw catalogs with the curation overlay into data/entries.json —
 the single database the static site will be generated from."""
-import json, os
+import json, os, datetime
 
 BASE = os.path.join(os.path.dirname(__file__), "..", "data")
 raw_mcps = json.load(open(os.path.join(BASE, "raw", "mcps.json")))
@@ -99,7 +99,7 @@ from collections import Counter as _C
 print("plugin verdicts:", dict(_C(x["verdict"] for x in plugin_entries)))
 
 out = {
-    "generated": "2026-11-28",
+    "generated": datetime.date.today().isoformat(),
     "stats": {
         "mcp_total": len(entries),
         "mcp_curated": sum(1 for e in entries if e["verdict"] != "uncurated"),

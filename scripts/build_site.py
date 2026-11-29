@@ -7,7 +7,7 @@ BASE = os.path.join(os.path.dirname(__file__), "..")
 data = json.load(open(os.path.join(BASE, "data", "entries.json")))
 
 def loadj(p, default=None):
-    full = os.path.join(BASE, "data", "batches", p)
+    full = os.path.join(BASE, "data", "i18n", p)
     return json.load(open(full)) if os.path.exists(full) else default
 
 # ---- translations (written by i18n subagents; tolerate absence) ----
@@ -15,6 +15,8 @@ trB = {}
 for f in ("i18n-out-B1.json", "i18n-out-B2.json"):
     d = loadj(f)
     if d: trB.update(d)
+for f in sorted(glob.glob(os.path.join(BASE, "data", "i18n", "i18n-out-D*.json"))):
+    trB.update(json.load(open(f)))
 trC = loadj("i18n-out-C.json") or {"skills": {}, "plugins": {}}
 trA = loadj("i18n-out-A.json") or {}
 
@@ -207,6 +209,7 @@ footer{border-top:1px solid var(--border);padding:28px 0;color:var(--dim2);font-
 footer a{color:var(--dim);text-decoration:none}
 footer a:hover{color:var(--accent2)}
 .empty{color:var(--dim);text-align:center;padding:48px;grid-column:1/-1;font-size:.95em}
+.morewrap{grid-column:1/-1;text-align:center;padding:18px 0}
 .fadein{animation:fadein .3s ease}
 @keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .backtop{position:fixed;right:22px;bottom:22px;width:40px;height:40px;border-radius:50%;background:var(--panel2);
@@ -294,7 +297,8 @@ legend:'徽章含义：<span class="lg g">推荐</span> 几乎人人都该装 ·
 conflictTitle:"冲突组：这些别同时开",
 footer:'数据生成于 __GEN2__ · 头部条目经实机验证（macOS · magpie 0.1.4987），长尾条目为经验判断 · 非官方社区项目，与 usemagpie.ai 无隶属关系<br>star 数为目录收录时 GitHub 数据 · 免Key 指无需 API Key/账号即可使用 · <a href="https://github.com/JohnWangggg/oh-my-magpie" target="_blank">GitHub 仓库</a>',
 backtop:"回到顶部",copy:"复制",copied:"✓ 已复制",empty:"没有匹配的条目",
-countTpl:(n,rec,trunc)=>`共 <b>${n}</b> 条${rec?`，其中推荐 <b>${rec}</b> 条`:""}${trunc?"，仅显示前 200":""}`,
+countTpl:(n,rec,limit)=>`共 <b>${n}</b> 条${rec?`，其中推荐 <b>${rec}</b> 条`:""}${n>limit?`，已显示 <b>${limit}</b> 条`:""}`,
+more:"再显示 200 条",
 v:{recommended:"推荐",optional:"按需",caution:"有坑",skip:"不推荐",uncurated:"未评估",duplicate:"重复"},
 scen:[["all","✨ 全部"],["general","🧰 通用必备"],["ios","🍎 iOS/macOS"],["frontend","🎨 前端"],["research","📚 论文/调研"],["multi-provider","🔀 多供应商"],["reverse","🔓 逆向/安全"],["devops","⚙️ 运维部署"],["database","🗄️ 数据库"],["writing","✍️ 写作"],["productivity","📅 效率办公"],["video","🎬 视频"],["marketing","📣 营销"]],
 pkind:{middleware:["中间件","在每个请求上运行——改模型名、注入提示词、裁历史、拒请求。权力最大，只装看得懂的"],tools:["工具","给所有 Agent 增加 MCP 工具，经 /mcp/magpie/tools 入口调用"],page:["页面","在 magpie 窗口里加一个页面 tab"],agent:["Agent 桥接","把 magpie 不认识的 Agent 接入网关，用了对应 Agent 才需要装"],provider:["供应商桥接","登录第三方服务变成供应商。用了这个服务才装，不用就是死重"]},
@@ -312,13 +316,14 @@ legend:'Badges: <span class="lg g">top pick</span> worth it for almost everyone 
 conflictTitle:"Conflict groups: don't run these together",
 footer:'Data generated __GEN2__ · top entries verified on real machines (macOS · magpie 0.1.4987), long-tail entries are informed judgment · unofficial community project, not affiliated with usemagpie.ai<br>star counts are GitHub data as of catalog ingestion · keyless means no API key or account needed · <a href="https://github.com/JohnWangggg/oh-my-magpie" target="_blank">GitHub repo</a>',
 backtop:"Back to top",copy:"copy",copied:"✓ copied",empty:"Nothing matches",
-countTpl:(n,rec,trunc)=>`<b>${n}</b> entries${rec?`, <b>${rec}</b> top picks`:""}${trunc?", showing first 200":""}`,
+countTpl:(n,rec,limit)=>`<b>${n}</b> entries${rec?`, <b>${rec}</b> top picks`:""}${n>limit?`, showing <b>${limit}</b>`:""}`,
+more:"Show 200 more",
 v:{recommended:"top pick",optional:"situational",caution:"caveat",skip:"avoid",uncurated:"unevaluated",duplicate:"duplicate"},
 scen:[["all","✨ All"],["general","🧰 Essentials"],["ios","🍎 iOS/macOS"],["frontend","🎨 Frontend"],["research","📚 Research"],["multi-provider","🔀 Multi-provider"],["reverse","🔓 Reversing/Sec"],["devops","⚙️ DevOps"],["database","🗄️ Database"],["writing","✍️ Writing"],["productivity","📅 Productivity"],["video","🎬 Video"],["marketing","📣 Marketing"]],
 pkind:{middleware:["Middleware","Runs on every request — rename models, inject prompts, trim history, reject requests. The most power; only install what you understand"],tools:["Tools","Gives MCP tools to every agent, served at /mcp/magpie/tools"],page:["Pages","Adds a page to the magpie window"],agent:["Agent bridges","Connects agents magpie doesn't know — only useful if you use that agent"],provider:["Provider bridges","Signs in to a third-party service as a provider. Only install for services you use"]},
 toolsBadge:n=>`${n} tools verified`,skillsBadge:n=>`${n} skills`,installs:n=>`${n} installs`,official:"official",hot:"Top: ",docsLink:"official docs ↗",countUnit:""
 }};
-let state={tab:"onboarding",scen:"all",q:"",verdicts:new Set(),keyless:null,
+let state={tab:"onboarding",scen:"all",q:"",verdicts:new Set(),keyless:null,limit:200,
   lang:localStorage.getItem("omm_lang")||((navigator.language||"").toLowerCase().startsWith("zh")?"zh":"en")};
 const S=()=>STR[state.lang];
 const grid=document.getElementById("grid"),conflictSec=document.getElementById("conflictSec");
@@ -482,8 +487,9 @@ window.filterRec=e=>{
   render();
   document.querySelector(".stickybar").scrollIntoView({behavior:"smooth"});
 };
-function render(){
+function render(keep){
   const s=S();
+  if(!keep)state.limit=200;
   const wideTabs=["conflicts","guide","plugins","onboarding"];
   conflictSec.style.display=wideTabs.includes(state.tab)?"":"none";
   grid.style.display=wideTabs.includes(state.tab)?"none":"grid";
@@ -508,7 +514,7 @@ function render(){
   document.querySelector("#conflictSec h2.sec").style.display="";
   if(state.tab==="conflicts"){
     document.getElementById("conflictList").innerHTML=DATA.conflictGroups.map(g=>
-     `<div class="cgroup fadein"><h3>${esc(g.name)}</h3><p>${esc(g.advice)}</p></div>`).join("");
+     `<div class="cgroup fadein"><h3>${esc(state.lang==="en"&&g.nameEn?g.nameEn:g.name)}</h3><p>${esc(state.lang==="en"&&g.adviceEn?g.adviceEn:g.advice)}</p></div>`).join("");
     countline.textContent="";
     return;
   }
@@ -516,10 +522,12 @@ function render(){
   if(state.tab==="mcp"){items=DATA.mcps;fn=mcpCard}else{items=DATA.skillRepos;fn=skillCard}
   const order={recommended:0,caution:1,optional:2,skip:3,uncurated:4,duplicate:5};
   const shown=items.filter(pass).sort((a,b)=>(order[a.verdict]-order[b.verdict])||((b.stars||b.installs)-(a.stars||a.installs)));
-  grid.innerHTML=shown.length?shown.slice(0,200).map(fn).join(""):`<div class="empty">${s.empty}</div>`;
   const rec=shown.filter(x=>x.verdict==="recommended").length;
-  countline.innerHTML=s.countTpl(shown.length,rec,shown.length>200);
+  const limit=Math.min(state.limit,shown.length);
+  grid.innerHTML=shown.length?shown.slice(0,limit).map(fn).join("")+(shown.length>limit?`<div class="morewrap"><button class="fbtn" onclick="moreCards()">${s.more}</button></div>`:""):`<div class="empty">${s.empty}</div>`;
+  countline.innerHTML=s.countTpl(shown.length,rec,limit);
 }
+window.moreCards=()=>{state.limit+=200;render(true)};
 applyStatic();
 render();
 </script>

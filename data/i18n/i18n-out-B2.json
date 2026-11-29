@@ -1,0 +1,807 @@
+{
+ "io.github.marckohlbrugge/sessy": {
+  "zh": "Read-only access to Amazon SES bounces, events, and delivery stats — handy for debugging transactional email delivery.",
+  "warning": "Requires AWS/SES authorization or a managed service account; real setup cost is high.",
+  "skipReason": ""
+ },
+ "io.github.openflowkit/openflowkit-mcp": {
+  "zh": "",
+  "warning": "",
+  "skipReason": "Duplicate directory entry; the canonical one is io.github.Vrun-design/openflowkit-mcp"
+ },
+ "io.github.TickDB/tickdb-market-data": {
+  "zh": "Query real-time and historical quotes for stocks, forex, crypto, and indices — good for financial data apps.",
+  "warning": "Hosted market data service; usually requires an account or subscription, and real-time data is license-restricted.",
+  "skipReason": ""
+ },
+ "io.github.ClickHouse/mcp-clickhouse": {
+  "zh": "Official ClickHouse query and exploration tool, also supports chDB — for users of analytical databases.",
+  "warning": "Requires ClickHouse connection details; overly broad query permissions may expose sensitive data.",
+  "skipReason": ""
+ },
+ "io.github.feder-cr/invisible-playwright-mcp": {
+  "zh": "Drive a real browser with natural language to click, type, and read pages — good for web automation and testing.",
+  "warning": "A browser agent can perform actions with side effects; be careful opening up logged-in sessions.",
+  "skipReason": ""
+ },
+ "io.github.kody-hq/kody": {
+  "zh": "Puts agents, tasks, packages, and credentials in a cloud control plane — for teams managing AI workflows centrally.",
+  "warning": "The hosted platform centrally stores tasks and credentials; evaluate the trust boundary.",
+  "skipReason": ""
+ },
+ "io.github.artokun/comfyui-mcp": {
+  "zh": "Lets AI invoke ComfyUI workflows, generate images, and manage models and VRAM — for local generative media enthusiasts.",
+  "warning": "Requires a running ComfyUI instance; model files and VRAM usage can both be large.",
+  "skipReason": ""
+ },
+ "io.github.karanb192/reddit-mcp-buddy": {
+  "zh": "Browse Reddit key-free — good for researching community discussions, competitor feedback, and content ideas.",
+  "warning": "Key-free browsing is subject to Reddit rate limits and rules; advanced analytics still need credentials.",
+  "skipReason": ""
+ },
+ "io.github.tufantunc/ssh-mcp": {
+  "zh": "SSH remote access with policies, approvals, and audit — for teams that must let agents manage servers.",
+  "warning": "Remote shell capability is highly destructive; you must restrict hosts, roles, and command allowlists.",
+  "skipReason": ""
+ },
+ "io.github.sbroenne/mcp-server-excel": {
+  "zh": "Lets AI operate Excel spreadsheets, Power Query, DAX, and VBA — for heavy Excel power users.",
+  "warning": "Windows-only and requires local Excel; VBA automation is relatively risky.",
+  "skipReason": ""
+ },
+ "io.github.Ark0N/codeman": {
+  "zh": "Uniformly start, prompt, and read coding agent sessions across Claude Code, Codex, Gemini CLI, and more.",
+  "warning": "Requires configuring a Codeman service address and may depend on its proprietary control plane.",
+  "skipReason": ""
+ },
+ "io.github.unbrowse-ai/unbrowse": {
+  "zh": "Turns websites into callable APIs, and can run site tasks using a cloud browser with saved login states.",
+  "warning": "Saved login states and cloud browsing amplify account leak risk and may violate site terms.",
+  "skipReason": ""
+ },
+ "io.github.cartesiancs/cartcut": {
+  "zh": "Lets AI control the CartCut desktop editor to cut video, add subtitles and effects — for video creators.",
+  "warning": "Depends on the CartCut desktop app; not a general-purpose video library.",
+  "skipReason": ""
+ },
+ "io.github.trypostit/trypost": {
+  "zh": "Connects to social platforms so agents can plan, write, and publish content — for social media operators.",
+  "warning": "Hosted service requiring connected social accounts; review posts manually before auto-publishing.",
+  "skipReason": ""
+ },
+ "io.github.tiliondev/fortress": {
+  "zh": "Uses a stealth browser to scrape pages behind Cloudflare, DataDome, or CAPTCHAs — for security research and anti-bot testing.",
+  "warning": "Explicitly designed to bypass protections and CAPTCHAs; may violate target site terms or legal boundaries.",
+  "skipReason": ""
+ },
+ "dev.farmjs/docs": {
+  "zh": "Search and read official Farm.js docs, examples, and configuration — for developers using Farm.js.",
+  "warning": "Only serves the Farm.js ecosystem; little value outside that framework.",
+  "skipReason": ""
+ },
+ "io.github.docling-project/docling-mcp": {
+  "zh": "Converts PDFs and various documents into structured content — for people who often have AI read papers, contracts, and materials.",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.alisaitteke/photoshop-mcp": {
+  "zh": "Lets AI control Photoshop's generative features and batch workflows — for professional visual design workflows.",
+  "warning": "128 tools can easily blow up your context; also requires a licensed Photoshop desktop environment.",
+  "skipReason": ""
+ },
+ "io.github.HelpCode-ai/anythingmcp": {
+  "zh": "Wraps enterprise systems like REST, SOAP, GraphQL, and SQL as MCP tools — for integrating legacy systems.",
+  "warning": "Claims 561 connectors; loading many would severely bloat context, and hosted integration involves credential security.",
+  "skipReason": ""
+ },
+ "io.github.AnxForever/stylekit-mcp": {
+  "zh": "Provides StyleKit styles, design tokens, recipes, lint, and fix capabilities — for frontend teams unifying visual standards.",
+  "warning": "Tied to the StyleKit ecosystem; less general-purpose than mainstream design system tools.",
+  "skipReason": ""
+ },
+ "io.github.RareSense/Nova3D": {
+  "zh": "Lets AI generate 3D models with named parts (GLB format), with preview links and Blender scripts — for developers building 3D content or game assets.",
+  "warning": "Generation depends on a cloud service and most likely requires an account",
+  "skipReason": ""
+ },
+ "io.github.Kentucky-ai/opentakeoff": {
+  "zh": "Construction quantity takeoff tool: load drawings, set scale, measure and count, export with citations — for cost estimation and construction professionals.",
+  "warning": "Extremely vertical industry tool, and appears to be commercial SaaS",
+  "skipReason": ""
+ },
+ "io.github.eat-pray-ai/yutu": {
+  "zh": "Automate YouTube operations with AI: upload and manage videos and channels — for YouTube creators and operators.",
+  "warning": "Requires Google/YouTube API credentials",
+  "skipReason": ""
+ },
+ "io.github.cyanheads/obsidian-mcp-server": {
+  "zh": "Lets AI read, write, and search your Obsidian notes, tags, and frontmatter — a must-have bridge for heavy Obsidian users.",
+  "warning": "Requires the Obsidian Local REST API plugin and a local key configured first",
+  "skipReason": ""
+ },
+ "io.github.Buoy-gg/mcp": {
+  "zh": "Lets AI directly inspect and manipulate running React Native or Flutter apps — for mobile dev debugging.",
+  "warning": "Depends on the Buoy devtools environment",
+  "skipReason": ""
+ },
+ "io.github.SonarSource/sonarqube-mcp-server": {
+  "zh": "Official SonarQube MCP — lets AI query code quality and security scan results directly, for teams already using SonarQube.",
+  "warning": "Requires an existing SonarQube Server/Cloud instance and a token",
+  "skipReason": ""
+ },
+ "com.decionis/mcp": {
+  "zh": "Adds human approval gates for high-risk AI agent operations — authorization before execution, for security-sensitive agent scenarios.",
+  "warning": "Hosted service relying on a third-party cloud approval chain",
+  "skipReason": ""
+ },
+ "com.neon/mcp": {
+  "zh": "Official Neon MCP — lets AI manage Neon serverless Postgres projects and databases; Neon users can install directly.",
+  "warning": "Requires a Neon cloud account",
+  "skipReason": ""
+ },
+ "io.github.samvallad33/vestige": {
+  "zh": "Leaves signed causal logs of AI agent operations so failures can be traced to root causes — for developers building auditable agent systems.",
+  "warning": "Novel concept; real-world value yet to be proven",
+  "skipReason": ""
+ },
+ "io.github.nirholas/xactions": {
+  "zh": "Operate X/Twitter without an API key: scrape, post, schedule, and analyze engagement — for people who want social automation without paying for the X API.",
+  "warning": "Scraping around the official API violates X's terms of service; accounts risk suspension",
+  "skipReason": ""
+ },
+ "io.github.sandbaseai/sandbase-harness": {
+  "zh": "A stdio bridge for the SandBase Harness agent platform, managing sessions, artifacts, and cancellations — only for users of that platform.",
+  "warning": "Tightly bound to the SandBase platform; meaningless standalone",
+  "skipReason": ""
+ },
+ "io.github.RekklesNA/proxmox-mcp-plus": {
+  "zh": "Manage Proxmox virtualization with AI: VMs, containers, snapshots, backups, cluster operations — for homelab builders and ops folks.",
+  "warning": "Requires a Proxmox API token",
+  "skipReason": ""
+ },
+ "io.github.StuMason/coolify": {
+  "zh": "Manage Coolify self-hosted infrastructure with AI, including diagnostics and docs search — for developers deploying apps with Coolify.",
+  "warning": "46 tools is on the high side; watch your context usage",
+  "skipReason": ""
+ },
+ "io.github.8beeeaaat/touchdesigner-mcp-server": {
+  "zh": "Lets AI control TouchDesigner for visual programming and real-time visual projects — for new media artists and visual creators.",
+  "warning": "Requires TouchDesigner installed",
+  "skipReason": ""
+ },
+ "io.github.emiliaprotocol/mcp-server": {
+  "zh": "A precise approval protocol for high-risk AI agent operations: request, track, and verify signed receipts — for people building auditable agents.",
+  "warning": "Overlaps functionally with approval-type MCPs like decionis",
+  "skipReason": ""
+ },
+ "io.github.levnikolaevich/hex-line-mcp": {
+  "zh": "Hash-verified file editing MCP focused on saving tokens — for heavy AI coding users sensitive to context cost.",
+  "warning": "Overlaps with editors' built-in file editing capabilities",
+  "skipReason": ""
+ },
+ "io.github.docsagent/docsagent": {
+  "zh": "Connects Zotero + Obsidian + Apple Notes. Without all three it's an empty shell",
+  "warning": "",
+  "skipReason": "Only valuable if you actually use Zotero/Obsidian"
+ },
+ "io.github.neiltron/apple-health-mcp": {
+  "zh": "Query your Apple Health data locally — sleep, exercise, heart rate — and let AI analyze your physical condition; for Apple ecosystem users.",
+  "warning": "macOS only; requires exporting health data first",
+  "skipReason": ""
+ },
+ "io.github.ooples/token-optimizer-mcp": {
+  "zh": "Claims to save 60–90% of tokens via cache compression and smart file tools — for heavy users sensitive to context cost.",
+  "warning": "The token-saving claims are exaggerated; measure actual gains yourself",
+  "skipReason": ""
+ },
+ "io.github.YichengYang-Ethan/oracle3": {
+  "zh": "Fetches Kalshi and Polymarket prediction market data for no-arbitrage checks and simulated trading — for quantitative trading researchers.",
+  "warning": "Extremely vertical; only for prediction market players",
+  "skipReason": ""
+ },
+ "io.github.avansaber/seo-monster": {
+  "zh": "Local-first SEO toolbox: AI citation tracking, Search Console, GA4, PageSpeed, and more — for site operators and SEO professionals.",
+  "warning": "Connecting Search Console/GA4 still requires the corresponding Google credentials",
+  "skipReason": ""
+ },
+ "io.github.oxbshw/watch-skill": {
+  "zh": "Lets agents watch videos and live sessions with timestamped evidence, to verify the agent's own work output.",
+  "warning": "Fairly experimental use case",
+  "skipReason": ""
+ },
+ "io.github.UI5/webcomponents-react-mcp-server": {
+  "zh": "Official docs and API assistant for UI5 Web Components for React — only for frontend devs using this component library.",
+  "warning": "Only useful for the UI5 stack",
+  "skipReason": ""
+ },
+ "ai.ankimcp/anki-mcp-server": {
+  "zh": "Lets AI manage Anki flashcards: adaptive review, notes, media, and deck management — for people who study with Anki.",
+  "warning": "Requires the AnkiConnect plugin installed first",
+  "skipReason": ""
+ },
+ "io.github.anyproto/anytype-mcp": {
+  "zh": "Official Anytype MCP — lets AI read and write your encrypted local-first knowledge base; for Anytype users.",
+  "warning": "Requires Anytype API credentials configured",
+  "skipReason": ""
+ },
+ "io.github.motherduckdb/mcp-server-motherduck": {
+  "zh": "Lets AI do SQL analysis and data engineering with DuckDB/MotherDuck; local DuckDB mode is key-free — for data analysts.",
+  "warning": "MotherDuck cloud features still require a token",
+  "skipReason": ""
+ },
+ "io.github.sv-number/mcp-server": {
+  "zh": "Rents real phone numbers to AI agents and reads SMS verification codes, for automating registration verification flows.",
+  "warning": "Using rented numbers to bypass platform verification is a gray-area use with compliance and account-ban risks",
+  "skipReason": ""
+ },
+ "io.github.mozilla/firefox-devtools-mcp": {
+  "zh": "Official Mozilla release: lets AI control and debug Firefox — navigate, fill forms, capture network requests, inspect the console. A frontend debugging gem.",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.chrisdoc/hevy-mcp": {
+  "zh": "Lets AI manage workouts, exercises, and plan data in the Hevy fitness app — for people who track training with Hevy.",
+  "warning": "Requires a Hevy API key",
+  "skipReason": ""
+ },
+ "io.github.pab1it0/prometheus-mcp-server": {
+  "zh": "Lets AI query Prometheus monitoring metrics and run PromQL — for ops and SRE folks using Prometheus.",
+  "warning": "Requires an accessible Prometheus instance",
+  "skipReason": ""
+ },
+ "io.github.partcad/partcad": {
+  "zh": "Inspect, render, test, and export PartCAD hardware part packages — for engineers doing open-source hardware design.",
+  "warning": "Extremely vertical hardware CAD tool",
+  "skipReason": ""
+ },
+ "io.github.ilyautov/humanizer-ru": {
+  "zh": "Detects and scrubs AI traces from Russian text, scoring text for 'human purity'.",
+  "warning": "",
+  "skipReason": "Core purpose is removing AI-generation traces to evade AI detection — a policy-violating use"
+ },
+ "io.github.tugcantopaloglu/godot-mcp": {
+  "zh": "Full control of the Godot 4.x engine for AI-driven game development — for Godot game developers.",
+  "warning": "165 tools will very easily blow up the context window",
+  "skipReason": ""
+ },
+ "io.github.r-huijts/strava-mcp": {
+  "zh": "Lets AI read your Strava cycling and running data — for athletes who use Strava.",
+  "warning": "Requires applying for three Strava API credentials yourself; tedious setup",
+  "skipReason": ""
+ },
+ "io.github.PV-Bhat/vibe-check-mcp-server": {
+  "zh": "Adds metacognitive oversight to AI agents: adaptive interrupts make it reflect and realign, preventing drift.",
+  "warning": "Highly experimental concept, requires your own API key, and actual benefit is unclear",
+  "skipReason": ""
+ },
+ "io.github.agent-next/polymarket-paper-trader": {
+  "zh": "Simulate trading on Polymarket's real order book with $10k virtual funds — for people testing prediction market strategies.",
+  "warning": "Extremely vertical",
+  "skipReason": ""
+ },
+ "io.github.cablate/google-map": {
+  "zh": "18 Google Maps tools: geocoding, search, routing, weather, and more — for app development needing location services.",
+  "warning": "Requires a Google Maps API key (billable)",
+  "skipReason": ""
+ },
+ "io.github.flytohub/flyto-core": {
+  "zh": "AI agent execution engine: browser, files, Docker, data, crypto — 412 modules in one package.",
+  "warning": "412 modules severely blow up context, violating the MCP minimalism principle",
+  "skipReason": ""
+ },
+ "io.github.juyterman1000/entroly": {
+  "zh": "AI context engineering assurance: optimize context, compress AI costs, verify outputs — for heavy AI coding users.",
+  "warning": "Feature descriptions lean marketing-flavored; test actual results yourself",
+  "skipReason": ""
+ },
+ "io.github.superserve-ai/mcp": {
+  "zh": "Lets AI create and manage Firecracker microVM sandboxes and execute commands inside them — for agent scenarios needing secure isolated execution.",
+  "warning": "Hosted SaaS requiring an API key",
+  "skipReason": ""
+ },
+ "io.github.openaccountants/openaccountants-mcp": {
+  "zh": "Open-source tax knowledge base covering 134 countries, verified by licensed accountants — for people dealing with cross-border tax issues.",
+  "warning": "Tax advice still needs review by professionals",
+  "skipReason": ""
+ },
+ "io.github.leancoderkavy/premiere-pro": {
+  "zh": "Control Adobe Premiere Pro locally to automate video editing workflows — for video editors and content creators.",
+  "warning": "Requires Premiere Pro installed; some features may be limited",
+  "skipReason": ""
+ },
+ "com.gitkraken/gk-cli": {
+  "zh": "Unified git management from GitKraken: manage repos, PRs, and issues across GitHub, GitLab, and Bitbucket.",
+  "warning": "Operating each platform still requires the corresponding account authorization",
+  "skipReason": ""
+ },
+ "io.github.domdomegg/airtable-mcp-server": {
+  "zh": "Lets AI read and write Airtable schemas, tables, and records — for teams managing data in Airtable.",
+  "warning": "Requires an Airtable API key",
+  "skipReason": ""
+ },
+ "com.zapier/mcp": {
+  "zh": "Zapier's hosted MCP — one gateway to 9,000+ apps and 40,000+ actions; ideal for anyone wanting to connect AI to various SaaS.",
+  "warning": "Requires a Zapier account; heavy usage is paid",
+  "skipReason": ""
+ },
+ "io.github.delorenj/mcp-server-trello": {
+  "zh": "Lets AI manage Trello boards with rate limiting and type safety — for people using Trello for project management.",
+  "warning": "Requires a Trello API key and token",
+  "skipReason": ""
+ },
+ "io.github.tomyud1/godot-mcp": {
+  "zh": "Lets AI control the Godot editor for game development — for Godot developers; a different implementation from the other godot-mcp.",
+  "warning": "Overlaps with tugcantopaloglu/godot-mcp; pick one of the two",
+  "skipReason": ""
+ },
+ "io.github.metadist/synaplan": {
+  "zh": "Self-hosted AI workspace: semantic document RAG search, long-term memory, and AI chat — for teams wanting private deployment.",
+  "warning": "Requires deploying the server yourself",
+  "skipReason": ""
+ },
+ "io.github.abelljs/abell": {
+  "zh": "Companion MCP for the Abell static site generator — only for developers using this niche framework.",
+  "warning": "Very sparse documentation; niche ecosystem",
+  "skipReason": ""
+ },
+ "io.github.zhuzhaoyun/molio": {
+  "zh": "Read-only access to your local Molio knowledge base: search, read, browse, and AI Q&A — for Molio users.",
+  "warning": "Tied to the Molio knowledge base software",
+  "skipReason": ""
+ },
+ "com.monday/monday.com": {
+  "zh": "Official monday.com MCP — lets AI manage project boards and tickets; for teams using monday.com.",
+  "warning": "Requires a monday.com account",
+  "skipReason": ""
+ },
+ "dev.classifier/classifier": {
+  "zh": "Classify up to 1,000 texts against your custom labels with calibrated confidence, no API key needed — good for data labeling and cleaning.",
+  "warning": "Remote service; data is uploaded to a third party",
+  "skipReason": ""
+ },
+ "io.github.tuanle96/mcp-odoo": {
+  "zh": "",
+  "warning": "",
+  "skipReason": "Duplicate directory entry; the canonical one is io.github.erpipe-org/mcp-odoo"
+ },
+ "io.github.erpipe-org/mcp-odoo": {
+  "zh": "Lets AI operate Odoo ERP, with write-access gating and multi-instance support — for companies using Odoo for business management.",
+  "warning": "Requires full account credentials for the Odoo instance",
+  "skipReason": ""
+ },
+ "io.github.koreal6803/finlab-ai": {
+  "zh": "Taiwan quantitative trading toolkit: 900+ data columns, backtesting, and 60+ strategy examples — for Taiwan stock quant traders.",
+  "warning": "Depends on a FinLab platform account; full data requires a paid subscription",
+  "skipReason": ""
+ },
+ "io.github.activeing123/mcptoon": {
+  "zh": "Converts MCP tools and skills into on-demand loaded indexes, saving lots of context — for agent users who install many tools.",
+  "warning": "Quickstart scans and writes to multiple agent configs; back up your configs before first use.",
+  "skipReason": ""
+ },
+ "io.github.ghost-in-the-droid/android-agent": {
+  "zh": "Lets agents control real Android or iPhone devices for mobile automation — for app testing and mobile dev teams.",
+  "warning": "62 tools noticeably consume context; you also need real devices or emulators, and misoperation risk is high.",
+  "skipReason": ""
+ },
+ "io.github.VectifyAI/pageindex-mcp": {
+  "zh": "Builds long PDFs into indexes retrievable by structural reasoning — for people who often read papers, contracts, and long reports.",
+  "warning": "Actually depends on the PageIndex cloud service, requiring an account, OAuth, or API key; free pages are limited.",
+  "skipReason": ""
+ },
+ "io.github.DeHor-Labs/mcp-fiscal-brasil": {
+  "zh": "Query Brazilian CNPJ, NF-e, tax rates, and tax rules — for people handling Brazilian invoicing and tax operations.",
+  "warning": "Brazil-tax-only; regulatory interpretations and update timeliness still need manual verification.",
+  "skipReason": ""
+ },
+ "io.github.AmrDab/clawdcursor": {
+  "zh": "Lets agents operate desktop apps directly via mouse and keyboard — for last-resort cross-system automation when no API exists.",
+  "warning": "Desktop control privileges are very high; misclicks or mistyping can cause real damage — best used in an isolated environment.",
+  "skipReason": ""
+ },
+ "io.github.zhongweili/nanobanana-mcp-server": {
+  "zh": "Calls Gemini for image generation and editing — for creators who want quick image generation and edits inside agents.",
+  "warning": "Requires GEMINI_API_KEY; usage incurs charges on Google's side.",
+  "skipReason": ""
+ },
+ "io.github.PlanExeOrg/planexe": {
+  "zh": "Expands a single natural-language requirement into a draft project plan — for people who need to break down tasks and estimate steps quickly.",
+  "warning": "The cloud service requires a PlanExe account, API key, and quota; self-hosting usually also requires an OpenRouter key.",
+  "skipReason": ""
+ },
+ "io.github.ai-dashboad/flutter-skill": {
+  "zh": "Lets AI directly see and operate running web, mobile, and desktop apps, doing end-to-end testing in natural language.",
+  "warning": "253 tools can very easily blow up context; multi-platform SDK integration and automation misoperations also need care.",
+  "skipReason": ""
+ },
+ "io.github.Arenukvern/flutter-mcp-toolkit": {
+  "zh": "Inspect and drive Flutter apps or games in debug sessions — for Flutter developers debugging UIs.",
+  "warning": "Requires attaching to a Flutter debug session; not suited for operating production apps.",
+  "skipReason": ""
+ },
+ "io.github.aahl/mcp-aktools": {
+  "zh": "Fetch stock and crypto market data via AkShare — good for quant beginners and market data queries.",
+  "warning": "Depends on public data sources and scraping interfaces; fields or availability may change upstream.",
+  "skipReason": ""
+ },
+ "io.github.domdomegg/computer-use-mcp": {
+  "zh": "Lets agents see the screen and control mouse and keyboard — for automating desktop software that has no API.",
+  "warning": "Equivalent to handing your computer to the model; risks of accidental deletion, accidental sending, or privacy leaks are high.",
+  "skipReason": ""
+ },
+ "io.github.BlockRunAI/blockrun-mcp": {
+  "zh": "Pay-per-use wallet access to search, research, on-chain data, and prediction markets — for crypto players.",
+  "warning": "Can really spend USDC and even place trades; 19 tools take up about 14.5K tokens of context.",
+  "skipReason": ""
+ },
+ "io.github.ruvnet/ruv-swarm": {
+  "zh": "Experimental neural network swarm orchestration and WASM inference tools — for people researching small-model scheduling.",
+  "warning": "Complex project boundaries and highly experimental; production readiness and long-term maintenance need verification first.",
+  "skipReason": ""
+ },
+ "io.github.stefanoamorelli/sec-edgar-mcp": {
+  "zh": "Search US SEC EDGAR filings and financial reports of public companies — for US stock research and due diligence.",
+  "warning": "SEC requires a configured User-Agent identifier; it's not an API key, but without it you'll get rate-limited.",
+  "skipReason": ""
+ },
+ "io.github.FunplayAI/funplay-cocos-mcp": {
+  "zh": "Connects your local Cocos Creator editor to agents — for Cocos game developers automating project work.",
+  "warning": "Requires a compatible version of Cocos Creator installed and running locally.",
+  "skipReason": ""
+ },
+ "ai.cotal/cotal": {
+  "zh": "Mainly a marketing entry point for querying the Cotal website, submitting feedback, joining the waitlist, and booking calls.",
+  "warning": "",
+  "skipReason": "Not a real tool for managing the Cotal agent space; core value is website info and marketing actions."
+ },
+ "io.github.bx33661/wireshark-mcp": {
+  "zh": "Packet capture analysis with tshark. Requires brew install wireshark first; install on demand",
+  "warning": "Depends on tshark installed locally",
+  "skipReason": ""
+ },
+ "io.github.mapbox/mcp-server": {
+  "zh": "Call Mapbox for geocoding, POI search, routing, and isochrones — for developers building map products.",
+  "warning": "Requires MAPBOX_ACCESS_TOKEN; usage is billed per Mapbox pricing rules.",
+  "skipReason": ""
+ },
+ "io.github.DMontgomery40/deepseek": {
+  "zh": "Exposes DeepSeek chat, completion, file, and balance APIs to agents — for DeepSeek users.",
+  "warning": "Third-party maintained, not an official DeepSeek implementation; requires DEEPSEEK_API_KEY.",
+  "skipReason": ""
+ },
+ "io.github.IMNMV/clauder": {
+  "zh": "Connects RStudio to AI assistants for interactive R programming and data analysis — for R users and researchers.",
+  "warning": "Requires a local RStudio/R environment; review code before execution.",
+  "skipReason": ""
+ },
+ "io.github.spences10/mcp-omnisearch": {
+  "zh": "Unifies multiple search providers — Tavily, Brave, Kagi, Exa — for agent use.",
+  "warning": "Requires at least one search provider API key; providers without keys are simply unavailable.",
+  "skipReason": ""
+ },
+ "io.github.OyadotAI/oya-browser": {
+  "zh": "Gives agents a real Chrome they can take over — good for web flow automation and record-replay.",
+  "warning": "Free desktop quota is limited; cloud and team features require login or a paid plan.",
+  "skipReason": ""
+ },
+ "io.github.ffroliva/gflow-cli": {
+  "zh": "Generate videos with Veo and images with Imagen through Google Flow — for visual creators.",
+  "warning": "Requires a working Google/Flow account and quota; relies on web automation, so sessions and UI changes break easily.",
+  "skipReason": ""
+ },
+ "io.github.andrea9293/mcp-documentation-server": {
+  "zh": "Manage documents locally with semantic search — good for building private knowledge bases for coding agents.",
+  "warning": "First use downloads a local embedding model; advanced AI search additionally requires a Gemini key.",
+  "skipReason": ""
+ },
+ "io.github.willyfh/visualtorch": {
+  "zh": "Renders PyTorch model architectures as diagrams or animations — for ML teaching and paper presentations.",
+  "warning": "Requires trustworthy PyTorch model source code; complex model graphs can become huge.",
+  "skipReason": ""
+ },
+ "io.github.airbytehq/airbyte": {
+  "zh": "Create, diagnose, and manage Airbyte data pipelines conversationally — for data engineering and analytics teams.",
+  "warning": "Requires an Airbyte account or existing deployment; capabilities like real-time queries are only on paid plans.",
+  "skipReason": ""
+ },
+ "io.github.aa0101181514/tw-legal-rag": {
+  "zh": "Search Taiwan court judgments, statutes, and administrative interpretations with citations — for Taiwan legal research.",
+  "warning": "Now login-based, requiring a legal-detective account authorization; covers only Taiwan legal materials.",
+  "skipReason": ""
+ },
+ "io.github.vfarcic/dot-ai": {
+  "zh": "Use AI to query Kubernetes clusters, recommend deployment approaches, and assist troubleshooting — for platform engineering teams.",
+  "warning": "Still beta; requires a Kubernetes environment and model provider credentials; the deployment stack is heavy.",
+  "skipReason": ""
+ },
+ "io.github.enuno/unifi-mcp-server": {
+  "zh": "View and manage network devices via the official UniFi API — for home or enterprise network admins using UniFi.",
+  "warning": "Requires the UniFi host address, username, and password; write operations can affect the entire network.",
+  "skipReason": ""
+ },
+ "io.github.no-human-ai/no_human": {
+  "zh": "Hands dev tickets to a local unattended pipeline that writes code, runs tests, and opens PRs automatically.",
+  "warning": "Requires your own model credentials; automatically modifies code and opens PRs, so repo permissions must be minimized.",
+  "skipReason": ""
+ },
+ "dev.emisar/emisar": {
+  "zh": "Lets agents operate servers and production systems through approvals and auditing — for teams with mature ops processes.",
+  "warning": "Requires an account and runner registration key; essentially high-privilege production access — misconfiguration has severe consequences.",
+  "skipReason": ""
+ },
+ "io.github.hypothesi/mcp-server-tauri": {
+  "zh": "Lets AI assistants inspect and operate Tauri v2 apps — for desktop app developers debugging UIs.",
+  "warning": "Only works with Tauri v2 apps integrated per the documentation.",
+  "skipReason": ""
+ },
+ "net.2anki/mcp": {
+  "zh": "Convert text, web pages, or photos into Anki card decks — for students and knowledge-review users.",
+  "warning": "Requires 2anki account OAuth login; free accounts have card and photo quotas.",
+  "skipReason": ""
+ },
+ "io.github.bibinprathap/veritasgraph": {
+  "zh": "Offline, citation-backed enterprise GraphRAG service — for teams whose data can't leave the network doing knowledge retrieval.",
+  "warning": "Enterprise-grade offline graph retrieval is costly to deploy and maintain; not cost-effective for small knowledge bases.",
+  "skipReason": ""
+ },
+ "com.postman/postman-mcp-server": {
+  "zh": "Lets agents operate collections, environments, and API workflows in Postman — for API development teams.",
+  "warning": "Requires a Postman API key and account; directory metadata lists the same key multiple times.",
+  "skipReason": ""
+ },
+ "io.github.AliAkhtari78/spotifyscraper": {
+  "zh": "Key-free reading of public Spotify tracks, lyrics, and podcast info — for music data lookup.",
+  "warning": "Relies on scraping public pages; Spotify page structure changes may break it.",
+  "skipReason": ""
+ },
+ "ai.packmind/mcp-server": {
+  "zh": "Centrally manage team engineering standards and sync them to Copilot, Claude, Cursor, and other agents.",
+  "warning": "Requires a Packmind Cloud account or self-hosted platform; build your playbook before team adoption.",
+  "skipReason": ""
+ },
+ "io.github.saurabhsharma2u/search-console-mcp": {
+  "zh": "Unified querying of Google Search Console, Bing, GA4, and AdSense — for SEO operations.",
+  "warning": "Requires completing OAuth or service account setup for Google/Bing etc. separately; setup is not light.",
+  "skipReason": ""
+ },
+ "io.github.apollographql/apollo-mcp-server": {
+  "zh": "Wraps selected GraphQL operations as agent tools — for teams with existing GraphQL APIs.",
+  "warning": "If exposing mutations, strict allowlists and permission controls are needed; the target API itself may require authentication.",
+  "skipReason": ""
+ },
+ "io.github.jordanburke/reddit-mcp-server": {
+  "zh": "Search and browse Reddit, and also post and comment — for community research, operations, and content analysis.",
+  "warning": "Key-free mode is read-only and depends on third-party archives; write operations need account credentials, and the Reddit API is tightening.",
+  "skipReason": ""
+ },
+ "io.github.cr7258/elasticsearch-mcp-server": {
+  "zh": "Lets agents query and manipulate Elasticsearch indexes and documents — for search and log platform maintainers.",
+  "warning": "Requires an existing Elasticsearch cluster; restrict index and write permissions on production clusters.",
+  "skipReason": ""
+ },
+ "io.github.workopia/workopia-mcp": {
+  "zh": "Search corporate career-site job postings and tailor resumes and cover letters — for job seekers.",
+  "warning": "All tools require Workopia OAuth login, and activity is linked to your personal account.",
+  "skipReason": ""
+ },
+ "io.github.ucsandman/dashclaw": {
+  "zh": "Adds policy checks, approval records, and controlled HTTP capability to unattended agents — for enterprise automation.",
+  "warning": "Requires a DashClaw service address and API key; you must deploy the governance backend first.",
+  "skipReason": ""
+ },
+ "io.github.wiresage/mikrotik-mcp": {
+  "zh": "Manage MikroTik router firewall, NAT, DHCP, DNS, and VPN over SSH.",
+  "warning": "Requires router credentials; wrong firewall or routing operations can directly take the network down.",
+  "skipReason": ""
+ },
+ "io.github.FavioVazquez/showtime": {
+  "zh": "Generate storyboards, voiceovers, music, and subtitles locally — good for letting coding agents whip up demo videos on the side.",
+  "warning": "Local video generation has many dependencies and may need large models, disk space, and compute.",
+  "skipReason": ""
+ },
+ "io.github.vishalsachdev/canvas-mcp": {
+  "zh": "Connect to Canvas LMS to query courses, assignments, grades, and discussions — for students, teachers, and instructional designers.",
+  "warning": "Requires a Canvas API token; up to 128 tools, and it touches student data, so privacy requirements are high.",
+  "skipReason": ""
+ },
+ "io.github.ohad6k/emulo": {
+  "zh": "Organizes local AI coding session logs into a timestamped-evidence you.md personal work profile.",
+  "warning": "Reads local coding session logs, which may contain code, paths, and private project information.",
+  "skipReason": ""
+ },
+ "com.squirrelscan/squirrelscan": {
+  "zh": "Audit websites for SEO, performance, security, and accessibility with fix suggestions — for site owners and frontend devs.",
+  "warning": "Local audits are free; cloud rendering, monitoring, and AI analysis require an account and quota.",
+  "skipReason": ""
+ },
+ "io.github.noskillish/bankmcp": {
+  "zh": "Self-hosted reading of your own bank account data — for people wanting to wire a ledger into their personal finance agent.",
+  "warning": "Requires Enable Banking and bank authorization; involves highly sensitive financial data and compliance responsibility.",
+  "skipReason": ""
+ },
+ "io.github.guaardvark/guaardvark": {
+  "zh": "Exposes image, video, music, speech, and RAG studios running on your local GPU to agents.",
+  "warning": "Requires the Guaardvark app installed first, plus sufficiently strong local GPU resources.",
+  "skipReason": ""
+ },
+ "io.github.burningion/video-editing-mcp": {
+  "zh": "Call Video Jungle to analyze, search, generate, and edit video — for video content teams.",
+  "warning": "Requires VJ_API_KEY; processing volume and generation capability depend on your Video Jungle account.",
+  "skipReason": ""
+ },
+ "io.github.Continuum-AI-Corp/orcareplay": {
+  "zh": "Read, replay, and fork recorded coding agent runs — for debugging automated workflows.",
+  "warning": "Only valuable if you already have agent run records in a compatible format.",
+  "skipReason": ""
+ },
+ "ai.tetrees.ex/mcp": {
+  "zh": "Buy, run, and trade so-called portable agent intelligence packs on the Tetrees marketplace.",
+  "warning": "Requires account token and Points/BYOK; 26 tools is on the high side, and marketplace trading with earnings promises warrants caution.",
+  "skipReason": ""
+ },
+ "io.github.HarimxChoi/google-surf-mcp": {
+  "zh": "Key-free web, paper, and code search using your local Chrome, settling results into a local knowledge graph.",
+  "warning": "Depends on Google page scraping — CAPTCHAs and anti-bot measures affect stability; local indexing is heavy.",
+  "skipReason": ""
+ },
+ "io.github.explorium-ai/vibeprospecting": {
+  "zh": "Query B2B company and contact data for lead lists, field enrichment, research, and outreach.",
+  "warning": "Requires OAuth login; using contact data for outreach requires attention to privacy, anti-spam, and GDPR compliance.",
+  "skipReason": ""
+ },
+ "io.github.geolens-io/geolens": {
+  "zh": "Read-only queries of a self-hosted GeoLens spatial data catalog: features, maps, and sandboxed SQL.",
+  "warning": "Requires deploying a GeoLens instance first; the platform itself has users, RBAC, and an API key system.",
+  "skipReason": ""
+ },
+ "io.github.SupercmoHQ/supercmo": {
+  "zh": "Gives agents marketing image, video, and voiceover generation pipelines — for growth and content teams.",
+  "warning": "Explicitly requires bringing your own generation service keys; actual cost and quality depend on the connected providers.",
+  "skipReason": ""
+ },
+ "io.github.jfarcand/mirroir-mcp": {
+  "zh": "Control a real iPhone via macOS iPhone Mirroring — screenshots, taps, swipes — for Mac users doing iOS automation testing",
+  "warning": "Only works in macOS + iPhone Mirroring environments",
+  "skipReason": ""
+ },
+ "io.github.HaD0Yun/gopeak": {
+  "zh": "All-in-one MCP for the Godot engine with LSP, debugging, and screenshots — for Godot game developers",
+  "warning": "95+ tools heavily consume the context window",
+  "skipReason": ""
+ },
+ "io.github.aartiq/servicenow-mcp": {
+  "zh": "Enterprise-grade MCP covering all ServiceNow modules — for heavy enterprise ServiceNow users",
+  "warning": "400+ tools will blow up context; requires a ServiceNow instance and account",
+  "skipReason": ""
+ },
+ "io.github.yuque/yuque-mcp": {
+  "zh": "Official Yuque MCP — exposes your Yuque knowledge base to AI; for teams in China using Yuque for documentation",
+  "warning": "The Yuque API requires an access token",
+  "skipReason": ""
+ },
+ "io.github.ykarapazar/word-mcp-live": {
+  "zh": "Live editing of Microsoft Word: track changes, comments, undo — for office workers who want AI to polish Word documents",
+  "warning": "Requires Microsoft Word installed locally",
+  "skipReason": ""
+ },
+ "io.github.ArtyMcLabin/Gmail-MCP-Server": {
+  "zh": "Streamlined Gmail MCP with automatic OAuth handling — for Gmail users who want AI to read and send email",
+  "warning": "Requires Google OAuth credentials configured",
+  "skipReason": ""
+ },
+ "io.github.GabrieleLozupone/kokon": {
+  "zh": "Run Qwen-Image offline on a local GPU to generate and edit images — for privacy-conscious users with a graphics card",
+  "warning": "Requires the Kokon desktop app and sufficient VRAM",
+  "skipReason": ""
+ },
+ "io.github.pyth-network/mcp": {
+  "zh": "Pyth real-time market data: crypto, stocks, forex, commodities — for quant and financial data players",
+  "warning": "Pro data services may require a subscription",
+  "skipReason": ""
+ },
+ "io.github.agenticmail/mcp": {
+  "zh": "Gives agents real mailboxes and phone numbers for sending/receiving SMS — can receive verification codes, for scenarios where agents need to register accounts",
+  "warning": "Hosted service requiring an account",
+  "skipReason": ""
+ },
+ "io.github.marianfoo/arc-1": {
+  "zh": "",
+  "warning": "",
+  "skipReason": "Duplicate directory entry; the canonical one is io.github.arc-mcp/arc-1"
+ },
+ "io.github.arc-mcp/arc-1": {
+  "zh": "MCP connecting to SAP ABAP systems — for SAP enterprise system developers",
+  "warning": "Requires SAP system credentials",
+  "skipReason": ""
+ },
+ "io.github.surendranb/google-analytics-mcp": {
+  "zh": "Lets AI query GA4 data for analysis — for marketers running website traffic operations",
+  "warning": "Requires GCP service account credentials",
+  "skipReason": ""
+ },
+ "io.github.cyanheads/git-mcp-server": {
+  "zh": "Full-featured Git operations MCP: clone, commit, worktree, and more — for users who want fine-grained AI control over git",
+  "warning": "Most coding agents already have built-in git capability; incremental value is limited",
+  "skipReason": ""
+ },
+ "io.github.nhadaututtheky/neural-memory": {
+  "zh": "Neural spreading-activation-style memory system — for experimental users who like tinkering with agent memory schemes",
+  "warning": "55 tools is on the high side and consumes context",
+  "skipReason": ""
+ },
+ "io.github.VictoriaMetrics/mcp-victoriametrics": {
+  "zh": "",
+  "warning": "",
+  "skipReason": "Duplicate directory entry; the canonical one is io.github.VictoriaMetrics-Community/mcp-victoriametrics"
+ },
+ "io.github.TinySuiteHQ/tinysearch": {
+  "zh": "",
+  "warning": "",
+  "skipReason": "Duplicate directory entry; the canonical one is io.github.MarcellM01/tinysearch"
+ },
+ "io.github.clearcotelabs/clearcote-mcp": {
+  "zh": "Drive the Clearcote browser to read pages, click, fill forms, and screenshot — for users needing browser automation",
+  "warning": "Depends on a specific Chromium browser",
+  "skipReason": ""
+ },
+ "io.github.aloth/olcli": {
+  "zh": "Operate Overleaf projects from MCP clients: compile PDFs, diff, annotate — for researchers writing papers in LaTeX",
+  "warning": "Authenticates via Overleaf session cookie, which expires easily",
+  "skipReason": ""
+ },
+ "io.github.KyaniteLabs/mcp-video": {
+  "zh": "",
+  "warning": "",
+  "skipReason": "Just a migration placeholder package; actual functionality moved to Kinocut, no standalone value"
+ },
+ "io.github.Jeomon/macos-mcp": {
+  "zh": "macOS desktop automation. Low maturity (230 stars) and overlaps with agent-device/computer-use",
+  "warning": "",
+  "skipReason": "Overlaps with agent-device and has low maturity"
+ },
+ "io.github.piotr-agier/google-drive-mcp": {
+  "zh": "Access Google Drive, Docs, Sheets, Slides, and Calendar — for office users deep in the Google suite",
+  "warning": "Requires Google OAuth credentials configured",
+  "skipReason": ""
+ },
+ "io.github.opendatalab/mineru-open-mcp": {
+  "zh": "Parsing complex-formula/two-column Chinese scanned papers; requires MINERU_API key — anymd is enough for ordinary documents",
+  "warning": "",
+  "skipReason": "Requires API key and partially overlaps with anymd"
+ },
+ "io.github.achiya-automation/safari-mcp": {
+  "zh": "Native Safari browser automation without Chrome overhead — for Mac users doing web automation",
+  "warning": "98 tools is on the high side for context; macOS only",
+  "skipReason": ""
+ },
+ "com.xquik/mcp": {
+  "zh": "Paid X/Twitter data API claiming to be fastest and cheapest — for users doing Twitter data analysis and scraping",
+  "warning": "Commercial paid API",
+  "skipReason": ""
+ },
+ "io.github.yusong652/itasca-mcp": {
+  "zh": "Operate ITASCA geotechnical simulation software (PFC/FLAC3D etc.) to look up docs and run simulations — for geotechnical engineering researchers",
+  "warning": "Requires expensive commercial ITASCA software installed",
+  "skipReason": ""
+ },
+ "io.github.alphavantage/alpha_vantage_mcp": {
+  "zh": "Official Alpha Vantage market data: stocks, forex, crypto, economic indicators — for users doing financial analysis",
+  "warning": "Requires an Alpha Vantage API key (free tier has strict rate limits)",
+  "skipReason": ""
+ },
+ "io.github.taisly/agent": {
+  "zh": "One-click video publishing to TikTok/Reels/Shorts/X/Facebook — for content creators doing multi-platform distribution",
+  "warning": "Hosted service requiring an account",
+  "skipReason": ""
+ },
+ "io.github.cafeTechne/antigravity-link": {
+  "zh": "Remotely control Antigravity IDE sessions from your phone — for users of this IDE who want to monitor agents remotely",
+  "warning": "Very niche; only for Antigravity IDE users",
+  "skipReason": ""
+ },
+ "io.github.RLabs-Inc/gemini-mcp": {
+  "zh": "Call 30+ Gemini 3 capabilities from any MCP client: image, video, TTS, code execution — for multi-model players",
+  "warning": "Requires a Gemini API key",
+  "skipReason": ""
+ }
+}

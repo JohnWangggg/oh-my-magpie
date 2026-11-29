@@ -4339,7 +4339,9 @@
     "nowledge-mem",
     "io.github.basicmachines-co/basic-memory"
    ],
-   "advice": "别同时全开。nowledge-mem 最全（76 工具），magpie-memory 轻量；商店里一堆 xxx-memory 基本都是同类，选一个就够"
+   "advice": "别同时全开。nowledge-mem 最全（76 工具），magpie-memory 轻量；商店里一堆 xxx-memory 基本都是同类，选一个就够",
+   "nameEn": "Memory servers",
+   "adviceEn": "Don't run them all at once. nowledge-mem is the most complete (76 tools), magpie-memory is lightweight; the store's many xxx-memory servers are mostly the same thing — one is enough"
   },
   {
    "name": "浏览器自动化",
@@ -4348,7 +4350,9 @@
     "chrome-devtools",
     "magpie-browser"
    ],
-   "advice": "日常用 magpie-browser（借真实登录态），前端调试开 chrome-devtools，playwright 留给 E2E 测试"
+   "advice": "日常用 magpie-browser（借真实登录态），前端调试开 chrome-devtools，playwright 留给 E2E 测试",
+   "nameEn": "Browser automation",
+   "adviceEn": "Day to day use magpie-browser (it borrows your real signed-in session); turn on chrome-devtools for frontend debugging; keep playwright for E2E tests"
   },
   {
    "name": "网页抓取",
@@ -4358,7 +4362,9 @@
     "fetch",
     "exa"
    ],
-   "advice": "免 Key 首选 scrapling（能过 Cloudflare），轻量抓取 fetch 即可"
+   "advice": "免 Key 首选 scrapling（能过 Cloudflare），轻量抓取 fetch 即可",
+   "nameEn": "Web scraping",
+   "adviceEn": "Keyless first choice is scrapling (it gets past Cloudflare); plain fetch is enough for lightweight scraping"
   },
   {
    "name": "代码智能",
@@ -4367,7 +4373,9 @@
     "io.github.oraios/serena",
     "io.github.Ataraxy-Labs/sem"
    ],
-   "advice": "codebase-memory（图谱查询）与 sem（变更影响面）互补，serena 与前两者重叠"
+   "advice": "codebase-memory（图谱查询）与 sem（变更影响面）互补，serena 与前两者重叠",
+   "nameEn": "Code intelligence",
+   "adviceEn": "codebase-memory (graph queries) and sem (change impact) complement each other; serena overlaps both"
   }
  ],
  "skills": {

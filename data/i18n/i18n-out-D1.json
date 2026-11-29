@@ -1,0 +1,202 @@
+{
+ "ai.exa/exa": {
+  "zh": "Web search and crawling; overlaps with magpie-web-search/scrapling, use as needed",
+  "warning": "",
+  "skipReason": ""
+ },
+ "dev.classifier/docs": {
+  "zh": "Documentation access for classifier.dev, same project as its other entry",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.Elnaril/uniswap-universal-router-decoder": {
+  "zh": "Encode and decode Uniswap on-chain calldata locally, read-only and never signs; for Web3 security and reverse-engineering users analyzing on-chain trades",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.Goldentrii/agent-recall": {
+  "zh": "Stores lessons from agent corrections locally and tracks whether they are followed; for long-term tuning of personal agents",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.JeanExtreme002/PyMemoryEditor": {
+  "zh": "Cheat Engine-style process memory read, write and scan library; for security researchers doing reverse engineering or game modding",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.Keesan12/martin-loop": {
+  "zh": "Wraps coding agents with run, verify, recover and handoff loops; for managing longer software tasks",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.MPP32/mpp32-mcp-server": {
+  "zh": "Payment layer for agents: one MCP spanning five payment protocols to call paid APIs; for experimental users playing with agent economies",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.SceneView/mcp": {
+  "zh": "SceneView 3D/AR SDK docs, samples, validation and code generation; for mobile AR developers",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.SepineTam/stata-mcp": {
+  "zh": "Runs Stata regression analysis through AI; for econometrics and social science researchers, requires a local Stata install",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.ShaftHQ/shaft-mcp": {
+  "zh": "Browser automation MCP for the SHAFT test framework with offline failure diagnosis; for QA doing web UI test automation",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.VibeTensor/attestix": {
+  "zh": "Issues identity credentials for AI agents, delegates authority and keeps governance evidence; for agent compliance auditing",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.arben-adm/mcp-sequential-thinking": {
+  "zh": "Saves reasoning notes, decisions and resumable sessions in local SQLite; for those needing long-term project memory",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.asdecided/core": {
+  "zh": "Read-only retrieval of team-approved engineering decisions from a repo; for constraining agent architecture behavior",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.audiojs/audio": {
+  "zh": "Edits, analyzes and converts audio locally: loudness, denoise, EQ, BPM and more",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.brekkylab/backlot": {
+  "zh": "Local simulated environment for Slack, Gmail, GitHub, Jira and other SaaS with permission control; for developers testing agent integrations",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.bvisible/mcp-ssh-manager": {
+  "zh": "SSH tool with approvals, credential vault and audit log so AI can operate servers safely remotely; for ops work",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.chunxiaoxx/nautilus-compass": {
+  "zh": "Local-first long-term memory service with verifiable receipts; for giving agents persistent memory",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.codespar/mcp-bcra": {
+  "zh": "Queries Argentina central bank public data such as exchange rates, inflation and reserves; for Latin American economics research",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.codespar/mcp-stark-bank": {
+  "zh": "Connects to Brazil's Stark Bank for transfers, Pix and invoices; only for Brazilian developers using that bank",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.duriantaco/skylos": {
+  "zh": "Scans Python, TypeScript and Go for dead code, secret leaks and security quality issues; for code health checks",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.estruyf/vscode-demo-time": {
+  "zh": "Lets AI build presentations and demos with the Demo Time extension; for developers who frequently give technical talks",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.ethanjyx/openbrand": {
+  "zh": "Extracts logos, brand colors, background images and brand names from websites; for assembling brand pages or marketing assets",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.fkiene/llmtrim": {
+  "zh": "Proxy layer that compresses prompts and tool output to cut token costs; for heavy AI users with high request volume",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.formulahendry/code-runner": {
+  "zh": "Runs code snippets in many languages directly through AI; for quickly verifying code",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.king-of-the-grackles/reddit-research-mcp": {
+  "zh": "Turns Reddit discussions into structured research findings with citations; for user research and sentiment analysis",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.krystonschwarze/coolicons": {
+  "zh": "Searches coolicons icons by meaning and returns SVG source and import statements directly; for front-end devs finding icons fast",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.l33tdawg/sage": {
+  "zh": "Locally run consensus-checked memory system for sharing long-term memory across multiple agents; for multi-agent setups",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.marianfoo/mcp-sap-docs": {
+  "zh": "Unified search over official SAP docs (SAPUI5/CAP/OpenUI5) with BM25 full-text retrieval; for SAP ecosystem developers",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.meysam81/parse-dmarc": {
+  "zh": "Fetches and parses DMARC email reports automatically and visualizes compliance; for ops managing email domain security",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.mnemox-ai/idea-reality-mcp": {
+  "zh": "Scans GitHub, HN, npm, PyPI and other platforms for similar products; a reality check for startup or tool ideas",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.morluto/flameox": {
+  "zh": "Local runtime evidence collection and analysis; description is vague, for experimental users interested in agent behavior auditing",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.morluto/jacobian": {
+  "zh": "Gives agents executable math with independent verification; for reducing calculation hallucinations",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.neo4j-contrib/mcp-neo4j-data-modeling": {
+  "zh": "Helps design Neo4j graph data models; for developers mapping entity relationships before building a graph database",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.nucliweb/webperf-snippets": {
+  "zh": "Runs 56 performance snippets in headless Chromium to check Core Web Vitals and page jank; for front-end performance tuning",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.omega-memory/core": {
+  "zh": "Local-first persistent memory for coding agents, claims top LongMemEval score; for developers wanting cross-session memory",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.openaccountants/openaccountants": {
+  "zh": "Another catalog entry for the same OpenAccountants project",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.sceneview/mcp": {
+  "zh": "",
+  "warning": "",
+  "skipReason": "Duplicate catalog entry; the canonical one is io.github.SceneView/mcp"
+ },
+ "io.github.sonpiaz/watch-cli": {
+  "zh": "Breaks social platform videos into frames plus subtitles for AI analysis; for video content research or derivative works",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.tuanle96/mcp-odoo": {
+  "zh": "",
+  "warning": "",
+  "skipReason": "Duplicate catalog entry; the canonical one is io.github.erpipe-org/mcp-odoo"
+ },
+ "io.github.winedarksea/AutoTS": {
+  "zh": "Automates time-series modeling, anomaly detection and forecasting; for handling business or experimental time-series data",
+  "warning": "",
+  "skipReason": ""
+ }
+}

@@ -1,0 +1,207 @@
+{
+ "ai.autonomous.harness/harness": {
+  "zh": "Launches and supervises Claude Code, Codex and similar agent sessions you can watch; for people orchestrating several coding agents at once",
+  "warning": "",
+  "skipReason": ""
+ },
+ "com.cloudflare.mcp/mcp": {
+  "zh": "Official Cloudflare docs MCP; note the entry lists 15 remotes and you only need the docs one",
+  "warning": "",
+  "skipReason": ""
+ },
+ "com.microsoft/microsoft-learn-mcp": {
+  "zh": "Official Microsoft docs; worth installing only if you develop for Azure, .NET or the Microsoft stack",
+  "warning": "",
+  "skipReason": ""
+ },
+ "com.speakeasy.ai/platform": {
+  "zh": "Speakeasy's MCP control-plane entry for centrally managing your other MCP servers; only if you already use their service",
+  "warning": "",
+  "skipReason": ""
+ },
+ "com.submitmap/directory": {
+  "zh": "A directory of product launch platforms showing where your product qualifies and how each form is filled; for indie developers doing cold-start promotion",
+  "warning": "",
+  "skipReason": ""
+ },
+ "dev.svelte/mcp": {
+  "zh": "Official Svelte docs lookup and autofix tools; for frontend developers writing Svelte or SvelteKit",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.54yyyu/zotero-mcp": {
+  "zh": "Direct access to your Zotero library; useful only if you use Zotero",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.Alfanous-team/alfanous": {
+  "zh": "Searches the Quran's Arabic text, transliteration and related content; for religious scholarship and writing citations",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.Community-Access/accessibility-agents": {
+  "zh": "WCAG 2.2 accessibility scanners covering web, Office, PDF, ePub and Markdown; for frontend and content teams working on compliance",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.HUANGCHIHHUNGLeo/claude-real-video": {
+  "zh": "Lets AI watch video locally and search back through what it saw; for video analysis scenarios",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.KyaniteLabs/mcp-video": {
+  "zh": "",
+  "warning": "",
+  "skipReason": "Just a migration placeholder; functionality has moved to Kinocut, so this entry has no standalone value"
+ },
+ "io.github.MobAI-App/mobai-mcp": {
+  "zh": "AI-driven automation of real Android/iOS devices and emulators; for developers doing mobile UI testing",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.Muvon/octocode": {
+  "zh": "AI-powered code indexer with semantic search and a knowledge graph; for finding code precisely in large codebases",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.OpenImageDebugger/oid-mcp": {
+  "zh": "Lets AI view image buffers inside live gdb/lldb sessions; for C++ developers doing image processing or low-level debugging",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.TeleAI-UAGI/telemem": {
+  "zh": "Long-term multimodal agent memory from China Telecom's research institute; mem0-compatible, fully local option, for building agents with memory",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.TranHoaiHung/figma-ui-mcp": {
+  "zh": "Bidirectional Figma integration: AI reads designs and draws UI directly on the canvas; for frontend work on design-to-code",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.brave/brave-search-mcp-server": {
+  "zh": "Search over Brave's independent index; needs an API key and differs from exa's corpus, good for cross-checking results",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.cdump/evmole": {
+  "zh": "Local structured analysis of Ethereum EVM contract bytecode; for developers doing on-chain contract reverse engineering and security research",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.chenxiachan/thoughtdag": {
+  "zh": "Searches your local history of AI conversations by file or phrase to recover past context; for people who code with AI and need to look back",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.colorjs/color-space": {
+  "zh": "Converts across 221 color spaces and checks gamuts; for frontend, design and imaging tool developers",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.dengyier/OpenWorkProof": {
+  "zh": "Provides verifiable contract proofs of agent work results; niche, for scenarios where agent output needs auditing",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.ggozad/haiku-rag": {
+  "zh": "Local-first RAG retrieval: hybrid search, reranking and cited document Q&A; for people who want private knowledge-base search",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.hashgraph-online/hol-guard": {
+  "zh": "Local-first security evidence and approval workflows for agent actions; for teams that need to govern what AI does",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.joaoh82/rustunnel": {
+  "zh": "Exposes local services as public HTTPS/TCP/UDP URLs; open source and self-hostable, for temporary demos and webhook debugging",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.kOlapsis/maintenant": {
+  "zh": "Docker monitoring eyes for AI: logs, history and alerts, read-only over containers; for ops troubleshooting",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.kvoltmer/audionaut": {
+  "zh": "Lets AI edit Audionaut multitrack audio projects: cut, fade and export; requires the Audionaut app",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.nirholas/three.ws": {
+  "zh": "A collection of 3D avatars, glTF tools and on-chain agent identity; niche, for experimental users playing with 3D and Web3",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.openflowkit/openflowkit-mcp": {
+  "zh": "",
+  "warning": "",
+  "skipReason": "Duplicate catalog entry; the canonical one is io.github.Vrun-design/openflowkit-mcp"
+ },
+ "io.github.oraios/serena": {
+  "zh": "IDE-grade symbol operations for agents; heavily overlaps with Codebase Memory, pick one of the two",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.plur-ai/plur": {
+  "zh": "Local-first long-term agent memory that can be read, corrected and deleted, shared over MCP",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.rhel-lightspeed/linux-mcp-server": {
+  "zh": "Read-only view of Linux system state, logs and diagnostics; for safe ops troubleshooting",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.riponcm/projectmem": {
+  "zh": "Keeps local coding memory per project and warns before repeating failed fixes; for people maintaining long-lived projects",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.s-stefanov/actual-mcp": {
+  "zh": "Lets AI read and write Actual Budget accounts, transactions and budgets; for personal-finance users of this open-source self-hosted app",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.sachitrafa/cognitive-ai-memory": {
+  "zh": "Persistent memory service built on the Ebbinghaus forgetting curve: memories decay and strengthen on recall; you must supply your own database",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.taybenlor/runno": {
+  "zh": "Runs code snippets in the Runno sandbox; for developers who want isolated execution of AI-generated code",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.tolenonetwork/toleno-mcp": {
+  "zh": "Manages your Toleno mining account in natural language; only for users of this very niche mining platform",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.usamahz/cpu-perf": {
+  "zh": "Feeds AI a vetted reading list, benchmarks and cited sources on CPU performance engineering; for learners of systems performance",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.vercel/next-devtools-mcp": {
+  "zh": "Official Next.js diagnostics and project context for development; for Next.js developers' daily debugging",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.vndee/llm-sandbox": {
+  "zh": "Runs LLM-generated code in isolated containers across multiple languages; for developers who care about execution safety",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.yonatangross/orchestkit": {
+  "zh": "Read-only search and fetch of the OrchestKit official docs; for users already on OrchestKit",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.yunshenwuchuxun/smart-drawio": {
+  "zh": "Generates, validates, repairs and styles editable draw.io diagrams; for people who frequently draw architecture and flow diagrams",
+  "warning": "",
+  "skipReason": ""
+ }
+}

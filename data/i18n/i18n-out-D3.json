@@ -1,0 +1,217 @@
+{
+ "com.arcadedb/mcp-server": {
+  "zh": "Built-in MCP interface for ArcadeDB, querying graph, document, and vector data; for ArcadeDB users",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.AVIDS2/memorix": {
+  "zh": "Local-first project memory service; lets coding agents remember long-term decisions and context",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.Atomic-Mail/mcp": {
+  "zh": "Programmable email inbox for agents that can send and receive real mail; for autonomous email workflows",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.Beever-AI/beever-atlas": {
+  "zh": "Turns team chat into a typed knowledge graph with an auto-generated wiki; for team knowledge management",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.DayuanJiang/next-ai-drawio": {
+  "zh": "Draws and edits diagrams on a live local browser canvas; zero-config remote at https://mcp.draw.io/mcp (verified working)",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.Get-Concord-AI/concord-mcp": {
+  "zh": "Shares work state and communication across multiple coding agents; for people running several harnesses at once",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.MarcellM01/tinysearch": {
+  "zh": "Self-hosted web research tool giving agents search; for users who don't want a commercial search API",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.MaxFreedomPollard/compartment": {
+  "zh": "Fully offline encrypted agent memory with no network, cloud, or API key; for privacy-sensitive local memory",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.PramodDutta/qaskills": {
+  "zh": "Searches and installs 400+ QA testing skill packs into MCP clients; for QA test engineers",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.SamMorrowDrums/remarkable": {
+  "zh": "Reads, searches, and manages documents on reMarkable e-ink tablets; for reMarkable users",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.TinySuiteHQ/tinysearch": {
+  "zh": "",
+  "warning": "",
+  "skipReason": "Duplicate catalog entry; the canonical one is io.github.MarcellM01/tinysearch"
+ },
+ "io.github.VictoriaMetrics-Community/mcp-victoriametrics": {
+  "zh": "Queries VictoriaMetrics monitoring data and docs; for ops teams monitoring with VM",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.Vrun-design/openflowkit-mcp": {
+  "zh": "Lets agents draw architecture diagrams on the OpenFlowKit canvas or edit diagram files; for visualizing systems",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.aartiq/nowaikit": {
+  "zh": "Duplicate entry from the same vendor as servicenow-mcp",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.aayoawoyemi/ori-memory": {
+  "zh": "Gives agents identity, a knowledge graph, and searchable long-term memory; for building persistent assistants",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.anousss007/blatui": {
+  "zh": "shadcn/ui helper for Laravel Blade; for PHP developers doing full-stack Laravel work",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.bergside/typeui": {
+  "zh": "Provides UI design systems and layout hints for AI coding tools; for frontend developers",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.codeofaxel/kiln": {
+  "zh": "Lets agents handle the full 3D printing flow: design, slicing, printing, monitoring; for makers with printers",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.drfccv/mcp-server-12306": {
+  "zh": "Queries 12306 train ticket availability so AI can check tickets for you; for frequent rail travelers in China",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.feimacode/open-design": {
+  "zh": "Gives AI design skills to generate landing pages, decks, prototypes, and posters; for indie devs needing quick visuals",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.imshaikot/browsentic": {
+  "zh": "Lets agents operate your real signed-in browser; for web automation that needs your login state",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.jumodada/drissionpage-mcp": {
+  "zh": "Local browser automation via DrissionPage, letting AI drive a real browser; for scraping and web automation",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.keploy/mcp": {
+  "zh": "Generates and runs API tests from OpenAPI, curl, or real traffic; for end-to-end API testing",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.levnikolaevich/hex-ssh-mcp": {
+  "zh": "Token-efficient SSH with hash-verified files and persistent tmux sessions; for AI remote server operations",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.ludo-technologies/pyscn": {
+  "zh": "Analyzes Python complexity, dead code, clones, and coupling; for maintaining large Python projects",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.mamertofabian/mcp-everything-search": {
+  "zh": "Millisecond file search via Spotlight mdfind on macOS with just one tool; lightweight",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.marianfoo/arc-1": {
+  "zh": "",
+  "warning": "",
+  "skipReason": "Duplicate catalog entry; the canonical one is io.github.arc-mcp/arc-1"
+ },
+ "io.github.maxanatsko/mcp-engine": {
+  "zh": "MCP interface to Power BI semantic models so AI can query BI data; for Power BI analysts",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.mldsveda/pyscrappy": {
+  "zh": "22 web scraping tools turning site data into JSON; for lightweight crawling without writing code",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.nrwl/nx-mcp": {
+  "zh": "Helps AI understand Nx monorepo projects, tasks, and dependencies; for frontend teams on Nx",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.oleksiijko/pmb-ai": {
+  "zh": "Local-first persistent memory for coding agents; for keeping project context across sessions",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.omega-memory/omega-memory": {
+  "zh": "Duplicate entry for the same project as omega-memory/core",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.pgEdge/postgres-mcp": {
+  "zh": "Enterprise PostgreSQL MCP with natural-language queries and hybrid vector+full-text search; for heavy Postgres users",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.qualixar/superlocalmemory": {
+  "zh": "Local-first AI memory with source tracing and governance; for power users wanting a private memory layer",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.razzant/claudexor": {
+  "zh": "Routes coding tasks across Claude Code, Codex, Cursor, and OpenCode with shared context; for multi-agent users",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.ronak-create/fablecut": {
+  "zh": "Drives a browser video editor via a JSON timeline and exports finished cuts; for lightweight automated editing",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.scarletkc/vexor": {
+  "zh": "Semantic search engine for local files and code; for semantic retrieval across large doc and code bases",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.shinpr/mcp-local-rag": {
+  "zh": "Minimal-config local RAG server letting AI retrieve your local docs; for quickly standing up a private knowledge base",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.tavily-ai/tavily-mcp": {
+  "zh": "Search plus extraction, needs a key; key-free alternative is magpie's built-in search chain (You.com/AnySearch/Parallel)",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.tldraw/tldraw": {
+  "zh": "Draws and visually collaborates with AI on the tldraw canvas",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.us/fastcrw": {
+  "zh": "Open-source Rust crawler and search, self-hostable; for adding web collection to agents",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.vshulcz/deja-vu": {
+  "zh": "Locally indexes session histories of 40+ coding agents; for switching tools often but wanting context back",
+  "warning": "",
+  "skipReason": ""
+ },
+ "io.github.zhuyansen/new-term-radar": {
+  "zh": "Tracks newly emerging AI models, products, and search terms; for watching industry moves",
+  "warning": "",
+  "skipReason": ""
+ }
+}

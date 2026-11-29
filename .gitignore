@@ -1,3 +1,4 @@
 data/batches/
+data/i18n/in-*.json
 __pycache__/
 .DS_Store

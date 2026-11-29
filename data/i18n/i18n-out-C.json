@@ -1,0 +1,814 @@
+{
+ "skills": {
+  "mattpocock/skills": {
+   "zh": "#1 by total installs. Never install all 54 — cherry-pick grill-me/tdd/improve-codebase-architecture/handoff/triage",
+   "warning": "Pick what you need; don't enable everything"
+  },
+  "heygen-com/hyperframes": {
+   "zh": "Teaches agents to author videos in HTML and render MP4s — for people who do video editing and motion graphics with code",
+   "warning": "32 skills; installing them all wastes context — install just the core few"
+  },
+  "microsoft/azure-skills": {
+   "zh": "Microsoft's official Azure deployment, diagnostics and compliance skills, for developers on Azure",
+   "warning": "All 32 skills are bulky; pick what you need"
+  },
+  "larksuite/cli": {
+   "zh": "28 skills for Lark/Feishu docs, Base, IM and calendar — for collaboration workflows in China",
+   "warning": ""
+  },
+  "prime-skills/runcomfy-agent-skills": {
+   "zh": "Teaches agents to call various image/video generation models, for AI visual content creators",
+   "warning": "Many skills are pinned to specific model versions and go stale quickly; depends on the paid RunComfy service"
+  },
+  "leonxlnx/taste-skill": {
+   "zh": "Teaches agents to escape generic AI-looking pages and produce tasteful, high-end frontend design",
+   "warning": "Contains duplicate versioned skills (e.g. design-taste-frontend-v1); don't install everything"
+  },
+  "coreyhaines31/marketingskills": {
+   "zh": "A collection of marketing methodology: SEO, copywriting, conversion optimization — for indie hackers and growth teams",
+   "warning": "48 skills is a lot; installing all wastes context — pick selectively"
+  },
+  "juliusbrussee/caveman": {
+   "zh": "Minimalist output-compression suite, saves 50%+ tokens, complements RTK",
+   "warning": ""
+  },
+  "101-skills/superpowers": {
+   "zh": "A chart-farming marketing package cloned from superpowers, no original value",
+   "warning": "Mutually plagiarized with several same-named repos; the original is obra/superpowers"
+  },
+  "lllllllama/rigorpilot-skills": {
+   "zh": "Paper parsing, repo surveying, reproduction audits — research-oriented",
+   "warning": ""
+  },
+  "vercel-labs/skills": {
+   "zh": "The official find-skills skill, teaching agents to discover and install other skills on demand",
+   "warning": ""
+  },
+  "magentosh/superpowers": {
+   "zh": "A chart-farming marketing package cloned from superpowers, no original value",
+   "warning": "Mutually plagiarized with several same-named repos; the original is obra/superpowers"
+  },
+  "google/agents-cli": {
+   "zh": "Teaches agents to build, evaluate and deploy AI agents with Google ADK — for Google Cloud users",
+   "warning": ""
+  },
+  "obra/superpowers": {
+   "zh": "Top-tier engineering methodology: brainstorming/systematic-debugging/TDD/verification-before-completion",
+   "warning": "Get the real obra one! There are 6 same-named superpowers marketing mirror packages (101-skills/magentosh/qu-skills/skills-shell/its-a-skill-issue/bankai-skills) — do not install them"
+  },
+  "anthropics/skills": {
+   "zh": "Anthropic's official skill set: document processing, frontend design, skill authoring and other general methodology",
+   "warning": "Quite a few skills; install on demand rather than all at once"
+  },
+  "prisma/skills": {
+   "zh": "Official Prisma ORM and Postgres usage skills, for full-stack developers using Prisma",
+   "warning": "Some skills promote their own Prisma Postgres service"
+  },
+  "remotion-dev/skills": {
+   "zh": "Official Remotion skills, teaching agents to create and render videos with React code",
+   "warning": ""
+  },
+  "vercel-labs/agent-skills": {
+   "zh": "Official React best practices and Web Design Guidelines",
+   "warning": ""
+  },
+  "qu-skills/superpowers": {
+   "zh": "A chart-farming marketing package cloned from superpowers, no original value",
+   "warning": "Mutually plagiarized with several same-named repos; the original is obra/superpowers"
+  },
+  "emilkowalski/skills": {
+   "zh": "Top-tier interaction/motion design, including apple-design and write-swift — covers both the Apple ecosystem and frontend",
+   "warning": ""
+  },
+  "skills-shell/superpowers": {
+   "zh": "A chart-farming marketing package cloned from superpowers, no original value",
+   "warning": "Mutually plagiarized with several same-named repos; the original is obra/superpowers"
+  },
+  "its-a-skill-issue/superpowers": {
+   "zh": "A chart-farming marketing package cloned from superpowers, no original value",
+   "warning": "Mutually plagiarized with several same-named repos; the original is obra/superpowers"
+  },
+  "gencraft-labs/skills": {
+   "zh": "Teaches agents to call Gencraft to generate images, video and music — for AI content creators",
+   "warning": "Tied to their own paid API"
+  },
+  "bankai-skills/superpowers": {
+   "zh": "A chart-farming marketing package cloned from superpowers, no original value",
+   "warning": "Mutually plagiarized with several same-named repos; the original is obra/superpowers"
+  },
+  "firebase/agent-skills": {
+   "zh": "Official Firebase development skills including security-rules auditing, for Firebase developers",
+   "warning": ""
+  },
+  "pbakaus/impeccable": {
+   "zh": "Finishing-polish suite: polish/critique/audit/delight — the AI acts as your design director",
+   "warning": ""
+  },
+  "cloudflare/skills": {
+   "zh": "Official Cloudflare Workers development and performance-optimization skills, for edge-computing developers",
+   "warning": "Install the 19 skills on demand"
+  },
+  "vercel-labs/agent-browser": {
+   "zh": "Teaches agents to operate browsers efficiently via the agent-browser CLI — a versatile automation tool",
+   "warning": ""
+  },
+  "higgsfield-ai/skills": {
+   "zh": "Teaches agents to generate product images, videos and thumbnails with Higgsfield — for e-commerce content creation",
+   "warning": "Tied to their own paid API"
+  },
+  "addyosmani/agent-skills": {
+   "zh": "From a Google engineering heavyweight: spec-driven development/performance/security/ADR — pick 5-8 as needed",
+   "warning": ""
+  },
+  "flowkit-labs/skills": {
+   "zh": "Automated Reddit posting/marketing tool — gray-area engagement farming",
+   "warning": "Automating Reddit manipulation risks bans; it's for marketing traffic"
+  },
+  "designed-by-ai/skills": {
+   "zh": "Teaches agents to design mobile app interfaces, for indie app developers",
+   "warning": ""
+  },
+  "stablyai/orca": {
+   "zh": "Teaches agents to use Orca for desktop orchestration and computer-use automation",
+   "warning": ""
+  },
+  "supabase/agent-skills": {
+   "zh": "Official Supabase and Postgres best practices, for developers using Supabase",
+   "warning": ""
+  },
+  "autonnel/autonnel-skills": {
+   "zh": "Teaches agents to build sales funnels and run landing-page conversion audits, for e-commerce operators",
+   "warning": "Doubles as promotion for their own funnel platform"
+  },
+  "firecrawl/cli": {
+   "zh": "Official Firecrawl skills, teaching agents to scrape, search and interact with web data",
+   "warning": ""
+  },
+  "convex/agent-skills": {
+   "zh": "Teaches agents to build realtime backends with Convex and run performance audits — for Convex users",
+   "warning": ""
+  },
+  "greensock/gsap-skills": {
+   "zh": "Official GSAP animation skills, teaching agents to write high-performance web animations — for frontend developers",
+   "warning": ""
+  },
+  "neondatabase/agent-skills": {
+   "zh": "Official Neon Serverless Postgres skills, for developers using Neon",
+   "warning": ""
+  },
+  "liarjsdev/liarjs-skills": {
+   "zh": "Browser fingerprint auditing and stealth verification — purpose-built for fingerprint automation projects",
+   "warning": ""
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+   "zh": "UI/UX design-system skill pack, teaching agents interface and brand design",
+   "warning": "Overlaps with design skills like taste-skill; pick one"
+  },
+  "kepano/obsidian-skills": {
+   "zh": "From the Obsidian CEO, includes the defuddle web-cleaning skill — pairs great with memory tools",
+   "warning": ""
+  },
+  "antibrow/anti-detect-browser-skills": {
+   "zh": "Anti-detect browser multi-instance skills, mainly for gray-area evasion of platform risk control",
+   "warning": "Multi-account spoofing is a gray-area tool with high compliance risk"
+  },
+  "uizze/uizze": {
+   "zh": "Teaches agents to convert images into UI code, for quickly recreating design mockups in frontend",
+   "warning": ""
+  },
+  "googleworkspace/cli": {
+   "zh": "Official Google Workspace skills, teaching agents to operate Gmail and Drive",
+   "warning": ""
+  },
+  "shadcn/ui": {
+   "zh": "Teaches agents to correctly build interfaces with the shadcn component library — for React frontend",
+   "warning": "Duplicates the shadcn-ui/ui repo; install just one"
+  },
+  "stripe/ai": {
+   "zh": "Official Stripe integration best practices and upgrade guides, for developers building payment features",
+   "warning": ""
+  },
+  "scrapegraphai/just-scrape": {
+   "zh": "Teaches agents to scrape web data with ScrapeGraph, for people doing data collection",
+   "warning": ""
+  },
+  "wind-alice/alicemarket": {
+   "zh": "A traffic-driving skill of unclear content, suspected of funneling users to its own marketplace",
+   "warning": "Skill content cannot be verified; suspected marketing funnel"
+  },
+  "microsoft/playwright-cli": {
+   "zh": "Official Playwright CLI skills, teaching agents browser automation and end-to-end testing",
+   "warning": ""
+  },
+  "browser-act/skills": {
+   "zh": "Teaches agents browser automation with browser-act; functionality overlaps with similar tools",
+   "warning": "Overlaps with browser-automation skills like vercel-labs/agent-browser"
+  },
+  "tt-a1i/archify": {
+   "zh": "Teaches agents to generate and maintain project architecture docs, for maintainers of medium-to-large projects",
+   "warning": ""
+  },
+  "sentry/dev": {
+   "zh": "Teaches agents to manage error monitoring and releases with the Sentry CLI, for teams using Sentry",
+   "warning": ""
+  },
+  "wshobson/agents": {
+   "zh": "Advanced TypeScript types and Tailwind design-system methodology, for advancing frontend developers",
+   "warning": ""
+  },
+  "momentic-ai/skills": {
+   "zh": "Teaches agents to write and classify automated test results with Momentic, for QA scenarios",
+   "warning": "Tied to their own testing platform"
+  },
+  "shadcn-ui/ui": {
+   "zh": "shadcn component-library skill, duplicates the shadcn/ui repo",
+   "warning": "Duplicates shadcn/ui; keep just one"
+  },
+  "arvindrk/extract-design-system": {
+   "zh": "Teaches agents to extract design systems from existing websites, for frontend devs doing design migration",
+   "warning": ""
+  },
+  "better-auth/skills": {
+   "zh": "Official better-auth integration best practices, for TypeScript full-stack developers",
+   "warning": ""
+  },
+  "dietrichgebert/ponytail": {
+   "zh": "Lazy senior-architect mode, a cure for AI over-engineering",
+   "warning": ""
+  },
+  "2dmurali/review-loop-skill": {
+   "zh": "Teaches agents to build an iterative self-review loop, improving code output quality",
+   "warning": ""
+  },
+  "solana-foundation/solana-dev-skill": {
+   "zh": "Teaches agents to develop Solana on-chain programs, for blockchain developers",
+   "warning": ""
+  },
+  "currents-dev/playwright-best-practices-skill": {
+   "zh": "Playwright testing best-practice methodology, for teams writing end-to-end tests",
+   "warning": "Overlaps with microsoft/playwright-cli; pick one"
+  },
+  "browser-use/browser-use": {
+   "zh": "Official browser-use skill, teaching agents to drive browsers through automation tasks",
+   "warning": "Overlaps with vercel-labs/agent-browser; pick one as needed"
+  },
+  "typesafe-ai/skills": {
+   "zh": "Teaches agents to write end-to-end type-safe TypeScript code",
+   "warning": ""
+  },
+  "intellectronica/agent-skills": {
+   "zh": "Teaches agents to manage docs and databases via the Notion API",
+   "warning": ""
+  },
+  "mastra-ai/skills": {
+   "zh": "Official Mastra framework skills, teaching agents to build AI agents in TypeScript",
+   "warning": ""
+  },
+  "mcollina/skills": {
+   "zh": "Best practices from a Fastify core author, for Node.js backend developers",
+   "warning": ""
+  },
+  "vercel/turborepo": {
+   "zh": "Official Turborepo skills, teaching agents to manage monorepo builds and caching",
+   "warning": ""
+  },
+  "spillwavesolutions/design-doc-mermaid": {
+   "zh": "Teaches agents to write design docs with Mermaid diagrams, for writing technical proposals",
+   "warning": ""
+  },
+  "nutlope/hallmark": {
+   "zh": "Teaches agents to generate content with a personal signature style, for authors building a recognizable voice",
+   "warning": "Positioning is vague; review the content before installing"
+  },
+  "nrwl/nx-ai-agents-config": {
+   "zh": "Teaches agents to configure and use Nx monorepo workspaces, for large project teams",
+   "warning": ""
+  },
+  "nexscope-ai/amazon-skills": {
+   "zh": "Teaches agents to do Amazon product research, for cross-border e-commerce sellers",
+   "warning": ""
+  },
+  "herdrdev/herdr": {
+   "zh": "Teaches agents to orchestrate and manage multiple sub-agents working together, for multi-agent enthusiasts",
+   "warning": ""
+  },
+  "agentix-cloud/skills": {
+   "zh": "So-called 'AI CEO' concept marketing packaging, lacking substantive engineering value",
+   "warning": "Heavy marketing flavor with hollow content"
+  },
+  "squirrelscan/skills": {
+   "zh": "Teaches agents to audit websites for SEO, performance and quality issues",
+   "warning": ""
+  },
+  "degausai/wonda": {
+   "zh": "A CLI skill of unclear content; actual value cannot be confirmed",
+   "warning": "Skill content cannot be verified"
+  },
+  "jakubkrehel/make-interfaces-feel-better": {
+   "zh": "Teaches agents to polish interface details and texture, freeing UI from a cheap look",
+   "warning": "Close in theme to design skills like taste-skill"
+  },
+  "expo/skills": {
+   "zh": "Official Expo skills, teaching agents to configure dev clients for React Native development",
+   "warning": ""
+  },
+  "cloudflare/security-audit-skill": {
+   "zh": "Cloudflare's official lightweight security audit — scan for auth and injection issues before release",
+   "warning": ""
+  },
+  "vercel/ai": {
+   "zh": "Official AI SDK skills, teaching agents to build AI apps with unified access to multiple model providers",
+   "warning": ""
+  },
+  "addyosmani/web-quality-skills": {
+   "zh": "Accessibility methodology from Addy Osmani — required reading for frontend quality assurance",
+   "warning": ""
+  },
+  "google-labs-code/stitch-skills": {
+   "zh": "The official design-md skill, teaching agents to drive UI generation with design docs",
+   "warning": ""
+  },
+  "msmps/opentui-skill": {
+   "zh": "Teaches agents to build terminal UI apps with OpenTUI, for CLI tool developers",
+   "warning": ""
+  },
+  "anthropics/claude-code": {
+   "zh": "The official frontend-design skill, teaching agents to write well-designed frontend pages",
+   "warning": "Content already included in the anthropics/skills repo; no need to install twice"
+  },
+  "nexscope-ai/ecommerce-skills": {
+   "zh": "Teaches agents cross-border e-commerce operations analysis, for sellers going global",
+   "warning": ""
+  },
+  "binance/binance-skills-hub": {
+   "zh": "Teaches agents to operate Binance wallets and content publishing, for crypto-ecosystem developers",
+   "warning": "Not an officially certified repo; verify the source"
+  },
+  "benjitaylor/skills": {
+   "zh": "Teaches agents to create presentations and demos, for creators who present externally",
+   "warning": ""
+  },
+  "iannuttall/seo": {
+   "zh": "Teaches agents to do SEO optimization, for content sites and indie developers",
+   "warning": "Overlaps with the SEO skills in marketingskills"
+  },
+  "mbfinotti/sales-skills": {
+   "zh": "Sales methodology knowledge pack: ICP definition, outreach scripts, pipeline management, etc.",
+   "warning": "27 skills look batch-generated with uneven quality; pick the core few"
+  },
+  "wheresryan22/anatomy": {
+   "zh": "A single-skill repo of unclear content; actual use cannot be confirmed",
+   "warning": "Skill content cannot be verified"
+  },
+  "mbfinotti/revops-skills": {
+   "zh": "RevOps knowledge pack: revenue funnels, data governance, forecasting diagnostics and other methodology",
+   "warning": "Same author's batch-generated style with homogeneous content; pick selectively"
+  },
+  "mbfinotti/advertising-skills": {
+   "zh": "Advertising knowledge pack: budget allocation, audience targeting, creative testing and other methodology",
+   "warning": "31 skills — large and homogeneous; pick selectively"
+  },
+  "vercel-labs/agent-desktop": {
+   "zh": "The official agent-desktop skill, teaching agents to operate the desktop for computer-use tasks",
+   "warning": ""
+  },
+  "hypit-ai/hypit": {
+   "zh": "A single-skill repo of unclear content; actual value cannot be confirmed",
+   "warning": "Skill content cannot be verified"
+  },
+  "mvanhorn/last30days-skill": {
+   "zh": "Teaches agents to research the latest information from the last 30 days, for time-sensitive research scenarios",
+   "warning": ""
+  },
+  "jakubkrehel/skills": {
+   "zh": "Teaches agents to optimize UI visual effects, for frontend devs who care about interface quality",
+   "warning": "Overlaps in theme with the author's other repo make-interfaces-feel-better"
+  },
+  "riekelt/multi-agent-review": {
+   "zh": "Teaches agents to cross-review code with multiple agents, improving review coverage",
+   "warning": ""
+  }
+ },
+ "plugins": {
+  "@magpie-community/opencode-v0-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-gumloop-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-agnes-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-atomcode-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/gateway-powercontext": {
+   "note": "Requires self-hosting a PowerContext service; skip if you haven't deployed one"
+  },
+  "@magpie-community/gateway-nowledge-mem": {
+   "note": "A must for Nowledge Mem users — auto-recalls memories every turn; useless if you don't use Nowledge"
+  },
+  "@magpie-community/gateway-aelios": {
+   "note": "Requires self-hosting Aelios on Cloudflare — high barrier to entry"
+  },
+  "@magpie-community/gateway-respire-memory": {
+   "note": "Experimental self-evolving memory, requires a local runtime; for early adopters"
+  },
+  "@openviking/magpie-plugin": {
+   "note": "For OpenViking users only"
+  },
+  "@vshulcz/magpie-deja": {
+   "note": "Memory recall across 47 coding agents; worth a try for heavy multi-agent users"
+  },
+  "@magpie-community/opencode-copilot-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-joycode-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-doubao-work-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-gemini-web-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-kimi-work-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-zen-free-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-zcode-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-qoder-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-devin-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-zed-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-factory-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-grok-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-commandcode-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-mimo-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-cursor-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-kiro-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-minimax-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-minimax-design-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-warp-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-workbuddy-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-cline-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-trae-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-opendesign-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-catpaw-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-loomy-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-nous-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-raccoon-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-sensenova-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-inkstone-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-autoclaw-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-codearts-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-gcp-ai-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "magpie-review-rules": {
+   "note": "The review model for Claude Desktop's auto mode is fixed — a niche scenario"
+  },
+  "@magpie-community/middleware-param-override": {
+   "note": "Seamless migration for New API users; rewrites request fields per model — a power-user tool"
+  },
+  "@magpie-community/middleware-model-map": {
+   "note": "Maps aliases like 'fast' to real models, so agent configs don't have to change"
+  },
+  "@magpie-community/middleware-system-prompt": {
+   "note": "Injects a unified system prompt into all requests — more forceful than configuring instructions per agent"
+  },
+  "@magpie-community/middleware-output-strategy": {
+   "note": "Seven composable output styles; note they're all off by default and must be enabled manually"
+  },
+  "@magpie-community/middleware-word-guard": {
+   "note": "Sensitive-word filtering, useful when sharing a gateway across a team"
+  },
+  "@magpie-community/middleware-company-guard": {
+   "note": "Redacts and restores company names — for enterprise compliance scenarios"
+  },
+  "@magpie-community/middleware-think-tags": {
+   "note": "Fixes models that leak <think> blocks into the main text"
+  },
+  "@magpie-community/middleware-empty-reply": {
+   "note": "Fixes empty turns with 'thinking but no reply' — Claude Code/Codex users have all hit this; it auto-retries instead of going silent"
+  },
+  "@magpie-community/agent-nowledge-mem": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "@magpie-community/agent-kilo": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "@magpie-community/middleware-antigravity-cloak": {
+   "note": "Bypasses Antigravity's detection of Claude Code prompts — the official docs warn Google may ban accounts; use a burner account"
+  },
+  "@magpie-community/middleware-fovea": {
+   "note": "More aggressive context thinning that keeps the recent window. Noticeable effect for long-session agents, but old details get dropped"
+  },
+  "@magpie-community/middleware-codex-history": {
+   "note": "A lifeline when Codex history ciphertext becomes incompatible after switching upstreams"
+  },
+  "@magpie-community/middleware-history-trim": {
+   "note": "Collapses repeated system prompts and truncates oversized tool output — a token-saving layer that complements RTK"
+  },
+  "@magpie-community/agent-agy": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "@magpie-community/agent-aider": {
+   "note": "Install only if you use Aider"
+  },
+  "@magpie-community/agent-nanobot": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "@magpie-community/agent-reasonix-desktop": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "@magpie-community/agent-deepzora": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "@magpie-community/agent-pig": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "@magpie-community/agent-bub": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "@magpie-community/agent-type4me": {
+   "note": "For macOS voice-input users"
+  },
+  "@magpie-community/agent-cowork": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "@magpie-community/agent-opencodereview": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "@magpie-community/agent-pi-desktop": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "@magpie-community/agent-junie": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "@magpie-community/middleware-reserve": {
+   "note": "Auto-switches to the next account when quota hits the cap, or prioritizes subscriptions over API keys — the money-saving core for multi-subscription users"
+  },
+  "@magpie-community/tools-search1api": {
+   "note": "Requires a Search1API key"
+  },
+  "@guotree/magpie-websearch": {
+   "note": "The core plugin of the keyless search chain — register once for 19 search sources. The search chain in this site's 'Settings & Routing' relies on it"
+  },
+  "magpie-search-mix": {
+   "note": "Cross-validates across two search engines; worth trying if you chase accuracy"
+  },
+  "magpie-comfyui-link": {
+   "note": "A bridge dedicated to local ComfyUI users"
+  },
+  "@magpie-community/tools-specstream": {
+   "note": "Requires a SpecStream key"
+  },
+  "@magpie-community/tools-calc": {
+   "note": "Precise calculation/unit conversion/date math — no network, no key needed; no downside to installing"
+  },
+  "@magpie-community/tools-layerfs": {
+   "note": "Experimental workspace filesystem; for early adopters"
+  },
+  "@magpie-community/page-usage": {
+   "note": "A quick-look supplement to the official usage page — today/7 days/30 days at a glance"
+  },
+  "@magpie-community/page-amp-usage": {
+   "note": "For Amp users only"
+  },
+  "@magpie-community/page-day-card": {
+   "note": "A daily usage receipt — just for fun"
+  },
+  "@magpie-community/page-fingerprint": {
+   "note": "Detects whether a relay station is secretly swapping models; only needed if you use relays"
+  },
+  "@magpie-community/page-feishu-sidebar": {
+   "note": "Embeds Magpie Web in the Feishu desktop client"
+  },
+  "@magpie-community/page-chat": {
+   "note": "Chat with models directly inside the magpie window — for debugging"
+  },
+  "@magpie-community/page-agent-office": {
+   "note": "A status overview of all your agents"
+  },
+  "@magpie-community/page-usage-tree": {
+   "note": "View usage across three levels: provider → account → model"
+  },
+  "@magpie-community/agent-kimi-desktop": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "@magpie-community/agent-minimax-design": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "@magpie-community/gateway-notify": {
+   "note": "Push notifications to your phone when long tasks finish: ntfy/Bark/ServerChan/Feishu/DingTalk/WeCom all supported. More reliable than system notifications"
+  },
+  "@magpie-community/hooks-mail-watch": {
+   "note": "Sends email alerts when a provider goes down; worth configuring if you leave things running unattended"
+  },
+  "@magpie-community/opencode-cloudflare-workers-ai-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-openai-decisions-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/magpie-magnific-api": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-river-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-sap-aicore-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "magpie-plugin-pink": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "@hoptoper/magpie-agent-wispterm": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "@hoptoper/magpie-agent-citebox": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "@hoptoper/magpie-agent-wisp-science": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "magpie-agent-kaku": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "magpie-vetta": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "@magpie-community/agent-eta": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "@magpie-community/agent-rhino9-ai": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "@magpie-community/tools-goanyapi": {
+   "note": "For SEO/competitor research; requires a key"
+  },
+  "@magpie-community/opencode-orcaterm-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "magpie-aws-bedrock-sso": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "magpie-aws-quick": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "magpie-providers-hub": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/page-agent-console": {
+   "note": "Brings terminal agents into the window; spawns a background service on your machine"
+  },
+  "@magpie-community/page-window-warmup": {
+   "note": "Periodically sends 'hi' to pre-open a subscription's 5-hour quota window — effectively keeps the quota alive. Anyone on check-in-style subscriptions knows the drill"
+  },
+  "@magpie-community/opencode-astudio-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/page-free-tokens": {
+   "note": "A graphical version of the AIHOT freebie radar — another win for freebie hunters"
+  },
+  "@magpie-community/opencode-agnes-code-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-tabbit-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "magpie-plugin-codar": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/gateway-agentcompass": {
+   "note": "A smart-routing plugin that picks models based on four capability profiles per task; overlaps with rule-based group routing — pick one"
+  },
+  "@magpie-community/opencode-mclaw-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/middleware-privacy-gate": {
+   "note": "A dedicated exit gate for the DeepSeek Harness privacy workflow"
+  },
+  "magpie-deepaicode": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/opencode-agy-cli-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "opencode-teleagent-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "opencode-xfyun-maas-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/page-usage-board": {
+   "note": "Quota-expiry card wall plus cache-hit-rate curves — a must for unattended runners"
+  },
+  "magpie-muse-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/page-model-quota": {
+   "note": "How many tokens each model has left across all accounts — a quota dashboard for multi-subscription users"
+  },
+  "@magpie-community/page-harnessweight": {
+   "note": "Compare token consumption and tool payload across agents — a reference for optimization"
+  },
+  "@magpie-community/agent-wave": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "@magpie-community/agent-zycode": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "@magpie-community/agent-meowcode": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "@magpie-community/agent-lorca": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "magpie-dafeiyu": {
+   "note": "An info page for the blue Dafeiyu desktop pet — requires downloading the pet itself; strictly for fans"
+  },
+  "@magpie-community/agent-chatcut": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "@magpie-community/agent-pine": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "magpie-junie-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "@magpie-community/agent-uebox": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "magpie-context": {
+   "note": "Visualizes context growth across agents — study where your tokens go"
+  },
+  "@magpie-community/middleware-required-array": {
+   "note": "Some relay stations require schemas to carry a required key; install when you get rejected"
+  },
+  "@magpie-community/opencode-bailucode-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "magpie-lobsterai-auth": {
+   "note": "Provider bridge: install only if you use this service"
+  },
+  "magpie-agent-tianshu-harness": {
+   "note": "Install only if you use the corresponding agent; dead weight otherwise"
+  },
+  "magpie-translate": {
+   "note": "An in-window translation page that translates using your own models"
+  }
+ }
+}
