@@ -72,7 +72,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add rea-agents agents=claude,codex -- npx -y rea-agents",
+   "envs": [],
+   "launch": "npm · rea-agents",
+   "remote": ""
   },
   {
    "id": "com.browser-use/browser-use",
@@ -94,7 +98,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · browser-use",
+   "remote": "https://api.browser-use.com/v3/mcp"
   },
   {
    "id": "io.github.D4Vinci/Scrapling",
@@ -117,7 +125,11 @@
     "pinned": "scrapling[ai]==0.5.1",
     "install": "magpie library mcp add scrapling agents=claude,codex -- uvx --from \"scrapling[ai]==0.5.1\" scrapling mcp"
    },
-   "install": "magpie library mcp add scrapling agents=claude,codex -- uvx --from \"scrapling[ai]==0.5.1\" scrapling mcp"
+   "install": "magpie library mcp add scrapling agents=claude,codex -- uvx --from \"scrapling[ai]==0.5.1\" scrapling mcp",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · scrapling",
+   "remote": ""
   },
   {
    "id": "io.github.netdata/mcp-server",
@@ -135,7 +147,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://app.netdata.cloud/api/v1/mcp"
   },
   {
    "id": "io.github.ruvnet/claude-flow",
@@ -153,7 +169,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.thedaviddias/front-end-checklist",
@@ -171,7 +191,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.frontendchecklist.io"
   },
   {
    "id": "io.github.upstash/context7",
@@ -194,7 +218,11 @@
     "remote": "https://mcp.context7.com/mcp",
     "install": "magpie library mcp add context7 https://mcp.context7.com/mcp agents=claude,codex"
    },
-   "install": "magpie library mcp add context7 https://mcp.context7.com/mcp agents=claude,codex"
+   "install": "magpie library mcp add context7 https://mcp.context7.com/mcp agents=claude,codex",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.context7.com/mcp"
   },
   {
    "id": "io.github.ChromeDevTools/chrome-devtools-mcp",
@@ -212,7 +240,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.tldraw/tldraw",
@@ -230,7 +262,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://tldraw-mcp-app.tldraw.workers.dev/mcp"
   },
   {
    "id": "io.github.DeusData/codebase-memory-mcp",
@@ -254,7 +290,11 @@
     "pinned": "codebase-memory-mcp@0.12.1",
     "install": "magpie library mcp add codebase-memory agents=claude,codex -- npx -y codebase-memory-mcp@0.12.1"
    },
-   "install": "magpie library mcp add codebase-memory agents=claude,codex -- npx -y codebase-memory-mcp@0.12.1"
+   "install": "magpie library mcp add codebase-memory agents=claude,codex -- npx -y codebase-memory-mcp@0.12.1",
+   "cmd": "magpie library mcp add codebase-memory-mcp agents=claude,codex -- npx -y codebase-memory-mcp",
+   "envs": [],
+   "launch": "npm · codebase-memory-mcp",
+   "remote": ""
   },
   {
    "id": "io.github.ccxt/ccxt-mcp",
@@ -270,7 +310,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "com.puter/mcp-server",
@@ -288,7 +332,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.puter.com/"
   },
   {
    "id": "io.github.PostHog/mcp",
@@ -306,7 +354,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.posthog.com/mcp"
   },
   {
    "id": "io.github.bytedance/mcp-server-browser",
@@ -327,7 +379,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add mcp-server-browser agents=claude,codex -- npx -y @agent-infra/mcp-server-browser",
+   "envs": [],
+   "launch": "npm · @agent-infra/mcp-server-browser",
+   "remote": ""
   },
   {
    "id": "io.github.bytedance/mcp-server-commands",
@@ -347,7 +403,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add mcp-server-commands agents=claude,codex -- npx -y @agent-infra/mcp-server-commands",
+   "envs": [],
+   "launch": "npm · @agent-infra/mcp-server-commands",
+   "remote": ""
   },
   {
    "id": "io.github.bytedance/mcp-server-search",
@@ -365,7 +425,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add mcp-server-search agents=claude,codex -- npx -y @agent-infra/mcp-server-search",
+   "envs": [],
+   "launch": "npm · @agent-infra/mcp-server-search",
+   "remote": ""
   },
   {
    "id": "io.github.microsoft/playwright-mcp",
@@ -386,7 +450,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.DayuanJiang/next-ai-drawio",
@@ -409,7 +477,11 @@
     "remote": "https://mcp.draw.io/mcp",
     "install": "magpie library mcp add drawio https://mcp.draw.io/mcp agents=claude,codex"
    },
-   "install": "magpie library mcp add drawio https://mcp.draw.io/mcp agents=claude,codex"
+   "install": "magpie library mcp add drawio https://mcp.draw.io/mcp agents=claude,codex",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.github/github-mcp-server",
@@ -427,7 +499,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://api.githubcopilot.com/mcp/"
   },
   {
    "id": "io.github.feder-cr/aihawk",
@@ -448,7 +524,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · aihawk",
+   "remote": ""
   },
   {
    "id": "io.github.oraios/serena",
@@ -468,7 +548,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · serena-agent",
+   "remote": ""
   },
   {
    "id": "io.github.yamadashy/repomix",
@@ -491,7 +575,11 @@
     "pinned": "repomix@1.19.0",
     "install": "magpie library mcp add repomix agents=claude,codex -- npx -y repomix@1.19.0 --mcp"
    },
-   "install": "magpie library mcp add repomix agents=claude,codex -- npx -y repomix@1.19.0 --mcp"
+   "install": "magpie library mcp add repomix agents=claude,codex -- npx -y repomix@1.19.0 --mcp",
+   "cmd": "magpie library mcp add repomix agents=claude,codex -- npx -y repomix",
+   "envs": [],
+   "launch": "npm · repomix",
+   "remote": ""
   },
   {
    "id": "io.github.t8y2/dbx",
@@ -509,7 +597,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "dev.ohmyposh/validator",
@@ -525,7 +617,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://ohmyposh.dev/api/mcp"
   },
   {
    "id": "io.github.Skyvern-AI/skyvern",
@@ -546,7 +642,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://api.skyvern.com/mcp/"
   },
   {
    "id": "io.github.screenpipe/screenpipe-mcp",
@@ -564,7 +664,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.modelscope/funasr-mcp",
@@ -582,7 +686,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.compiler-explorer/compiler-explorer",
@@ -605,7 +713,11 @@
     "remote": "https://godbolt.org/mcp",
     "install": "magpie library mcp add compiler-explorer https://godbolt.org/mcp agents=claude,codex"
    },
-   "install": "magpie library mcp add compiler-explorer https://godbolt.org/mcp agents=claude,codex"
+   "install": "magpie library mcp add compiler-explorer https://godbolt.org/mcp agents=claude,codex",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://godbolt.org/mcp"
   },
   {
    "id": "io.github.keploy/mcp",
@@ -623,7 +735,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://api.keploy.io/client/v1/mcp"
   },
   {
    "id": "com.gitdiagram/gitdiagram",
@@ -641,7 +757,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://gitdiagram.com/mcp"
   },
   {
    "id": "io.github.GLips/Figma-Context-MCP",
@@ -659,7 +779,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "FIGMA_API_KEY"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.spree/ecommerce-docs",
@@ -677,7 +803,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://spreecommerce.org/docs/mcp"
   },
   {
    "id": "com.apify/apify-mcp-server",
@@ -695,7 +825,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.apify.com/"
   },
   {
    "id": "io.github.seleniumbase/seleniumbase",
@@ -716,7 +850,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · seleniumbase",
+   "remote": ""
   },
   {
    "id": "io.github.elie222/inbox-zero",
@@ -734,7 +872,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://www.getinboxzero.com/mcp"
   },
   {
    "id": "io.github.tester-army/e2e",
@@ -752,7 +894,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add e2e agents=claude,codex -- npx -y e2e",
+   "envs": [],
+   "launch": "npm · e2e",
+   "remote": ""
   },
   {
    "id": "io.github.CursorTouch/Windows-MCP",
@@ -770,7 +916,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · windows-mcp",
+   "remote": ""
   },
   {
    "id": "io.github.wonderwhy-er/desktop-commander",
@@ -790,7 +940,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.mobile-next/mobile-mcp",
@@ -810,7 +964,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.zhouxiaoka/autoclip-mcp",
@@ -828,7 +986,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · autoclip-mcp",
+   "remote": ""
   },
   {
    "id": "io.github.usekaneo/kaneo",
@@ -846,7 +1008,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.MervinPraison/praisonai",
@@ -864,7 +1030,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "dev.openstatus/mcp",
@@ -884,7 +1054,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://api.openstatus.dev/mcp"
   },
   {
    "id": "io.github.KKKKhazix/aihot",
@@ -907,7 +1081,11 @@
     "remote": "https://aihot.news/api/mcp",
     "install": "magpie library mcp add aihot https://aihot.news/api/mcp agents=claude,codex"
    },
-   "install": "magpie library mcp add aihot https://aihot.news/api/mcp agents=claude,codex"
+   "install": "magpie library mcp add aihot https://aihot.news/api/mcp agents=claude,codex",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://aihot.news/api/mcp"
   },
   {
    "id": "dev.repowise/repowise",
@@ -925,7 +1103,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.plastic-labs/honcho",
@@ -943,7 +1125,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.honcho.dev"
   },
   {
    "id": "io.github.apurvsinghgautam/robin",
@@ -961,7 +1147,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "com.oneuptime/mcp",
@@ -981,7 +1171,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://oneuptime.com/mcp"
   },
   {
    "id": "io.github.firecrawl/firecrawl-mcp-server",
@@ -1001,7 +1195,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.firecrawl.dev/v2/mcp"
   },
   {
    "id": "io.github.BuilderIO/agent-native-analytics",
@@ -1019,7 +1217,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://analytics.agent-native.com/mcp"
   },
   {
    "id": "io.github.BuilderIO/agent-native-assets",
@@ -1037,7 +1239,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://assets.agent-native.com/mcp"
   },
   {
    "id": "io.github.BuilderIO/agent-native-brain",
@@ -1055,7 +1261,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://brain.agent-native.com/mcp"
   },
   {
    "id": "io.github.mutonby/openshorts",
@@ -1073,7 +1283,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.openshorts.app/mcp"
   },
   {
    "id": "io.github.superdesigndev/treg",
@@ -1094,7 +1308,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://treg.to/mcp"
   },
   {
    "id": "io.github.irinabuht12-oss/google-meta-ads-ga4-mcp",
@@ -1112,7 +1330,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://connector.get-ryze.ai/mcp"
   },
   {
    "id": "io.github.cameroncooke/XcodeBuildMCP",
@@ -1134,7 +1356,11 @@
     "pinned": "xcodebuildmcp@2.7.0",
     "install": "magpie library mcp add xcodebuild agents=claude,codex -- npx -y xcodebuildmcp@2.7.0 mcp"
    },
-   "install": "magpie library mcp add xcodebuild agents=claude,codex -- npx -y xcodebuildmcp@2.7.0 mcp"
+   "install": "magpie library mcp add xcodebuild agents=claude,codex -- npx -y xcodebuildmcp@2.7.0 mcp",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "com.xcodebuildmcp/XcodeBuildMCP",
@@ -1152,7 +1378,11 @@
    "conflicts": [],
    "skipReason": "目录重复条目，正主是 io.github.cameroncooke/XcodeBuildMCP",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add xcodebuildmcp agents=claude,codex -- npx -y xcodebuildmcp",
+   "envs": [],
+   "launch": "npm · xcodebuildmcp",
+   "remote": ""
   },
   {
    "id": "io.github.FlorianBruniaux/claude-code-guide",
@@ -1170,7 +1400,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.Q00/ouroboros",
@@ -1188,7 +1422,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · ouroboros-ai",
+   "remote": ""
   },
   {
    "id": "io.github.nirholas/claude-code-explorer-mcp",
@@ -1204,7 +1442,11 @@
    "conflicts": [],
    "skipReason": "用途狭窄的新奇工具，直接读源码或用官方文档更直接，实用价值低",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.wiltodelta/remove-ai-watermarks",
@@ -1220,7 +1462,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · remove-ai-watermarks",
+   "remote": ""
   },
   {
    "id": "ai.klavis/strata",
@@ -1240,7 +1486,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://strata.klavis.ai/mcp/"
   },
   {
    "id": "io.github.54yyyu/zotero-mcp",
@@ -1258,7 +1508,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · zotero-mcp-server",
+   "remote": ""
   },
   {
    "id": "io.github.KnockOutEZ/wigolo",
@@ -1276,7 +1530,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "YOUR_API_KEY"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.JerBouma/financetoolkit",
@@ -1294,7 +1554,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "FINANCIAL_MODELING_PREP_API_KEY"
+   ],
+   "launch": "",
+   "remote": "https://financetoolkit.jeroenbouma.com/mcp"
   },
   {
    "id": "io.github.homeassistant-ai/ha-mcp",
@@ -1312,7 +1578,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.pollinations/ask-jev",
@@ -1328,7 +1598,11 @@
    "conflicts": [],
    "skipReason": "描述空洞、价值不明，本质是给模型包一层提问接口，无实际增益",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://gen.pollinations.ai/mcp/ask-jev"
   },
   {
    "id": "io.github.pollinations/composio",
@@ -1349,7 +1623,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://gen.pollinations.ai/mcp/composio"
   },
   {
    "id": "io.github.pollinations/computer",
@@ -1365,7 +1643,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://gen.pollinations.ai/mcp/computer"
   },
   {
    "id": "io.github.callstackincubator/agent-device",
@@ -1388,7 +1670,11 @@
     "pinned": "agent-device@0.21.41",
     "install": "magpie library mcp add agent-device agents=claude,codex -- npx -y agent-device@0.21.41 mcp"
    },
-   "install": "magpie library mcp add agent-device agents=claude,codex -- npx -y agent-device@0.21.41 mcp"
+   "install": "magpie library mcp add agent-device agents=claude,codex -- npx -y agent-device@0.21.41 mcp",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.callstack/agent-device",
@@ -1408,7 +1694,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "ai.exa/exa",
@@ -1429,7 +1719,11 @@
     "tools": 2,
     "remote": "https://mcp.exa.ai/mcp"
    },
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.exa.ai/mcp"
   },
   {
    "id": "io.github.atilaahmettaner/tradingview-mcp",
@@ -1447,7 +1741,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.tradingmcp.ai/mcp"
   },
   {
    "id": "com.jitsu/mcp",
@@ -1465,7 +1763,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://use.jitsu.com/mcp"
   },
   {
    "id": "io.github.speedyapply/jobspy",
@@ -1484,7 +1786,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · mcp-jobspy",
+   "remote": ""
   },
   {
    "id": "io.github.IvanMurzak/Unity-MCP",
@@ -1500,7 +1806,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.firebase/firebase-mcp",
@@ -1519,7 +1829,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add firebase-tools agents=claude,codex -- npx -y firebase-tools mcp",
+   "envs": [],
+   "launch": "npm · firebase-tools",
+   "remote": ""
   },
   {
    "id": "com.cloudflare.mcp/mcp",
@@ -1541,7 +1855,11 @@
     "remote": "https://docs.mcp.cloudflare.com/mcp",
     "install": "magpie library mcp add cloudflare-docs https://docs.mcp.cloudflare.com/mcp agents=claude,codex"
    },
-   "install": "magpie library mcp add cloudflare-docs https://docs.mcp.cloudflare.com/mcp agents=claude,codex"
+   "install": "magpie library mcp add cloudflare-docs https://docs.mcp.cloudflare.com/mcp agents=claude,codex",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://docs.mcp.cloudflare.com/mcp"
   },
   {
    "id": "io.github.basicmachines-co/basic-memory",
@@ -1561,7 +1879,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · basic-memory",
+   "remote": ""
   },
   {
    "id": "io.github.antvis/mcp-server-chart",
@@ -1580,7 +1902,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.haris-musa/excel-mcp-server",
@@ -1599,7 +1925,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · excel-mcp-server",
+   "remote": ""
   },
   {
    "id": "io.github.tolgee/tolgee",
@@ -1617,7 +1947,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://app.tolgee.io/mcp/developer"
   },
   {
    "id": "io.github.nowork-studio/notfair",
@@ -1635,7 +1969,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://notfair.co/api/mcp/notfair"
   },
   {
    "id": "io.github.dembrandt/dembrandt",
@@ -1657,7 +1995,11 @@
     "pinned": "dembrandt@0.41.0",
     "install": "magpie library mcp add dembrandt agents=claude,codex -- npx -y dembrandt@0.41.0 mcp"
    },
-   "install": "magpie library mcp add dembrandt agents=claude,codex -- npx -y dembrandt@0.41.0 mcp"
+   "install": "magpie library mcp add dembrandt agents=claude,codex -- npx -y dembrandt@0.41.0 mcp",
+   "cmd": "magpie library mcp add dembrandt agents=claude,codex -- npx -y dembrandt",
+   "envs": [],
+   "launch": "npm · dembrandt",
+   "remote": ""
   },
   {
    "id": "com.microsoft/template-server-name",
@@ -1673,7 +2015,11 @@
    "conflicts": [],
    "skipReason": "空壳模板，非实际可用的服务器",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "com.microsoft/microsoft-fabric",
@@ -1694,7 +2040,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "com.microsoft/azure",
@@ -1714,7 +2064,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.bytebase/dbhub",
@@ -1730,7 +2084,11 @@
    "conflicts": [],
    "skipReason": "需要 DSN 配置，非免配置",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.grafana/mcp-grafana",
@@ -1748,7 +2106,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "GRAFANA_URL"
+   ],
+   "launch": "",
+   "remote": "https://mcp.grafana.com/mcp"
   },
   {
    "id": "io.github.revolist/revogrid-mcp-pro",
@@ -1768,7 +2132,11 @@
    ],
    "skipReason": "仅服务单一商业组件库的文档查询，与免费版重叠且适用面极窄",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.rv-grid.com/pro"
   },
   {
    "id": "io.github.revolist/revogrid-mcp",
@@ -1788,7 +2156,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.rv-grid.com"
   },
   {
    "id": "io.github.Ataraxy-Labs/sem",
@@ -1810,7 +2182,11 @@
     "pinned": "@ataraxy-labs/sem@0.30.1",
     "install": "magpie library mcp add sem agents=claude,codex -- npx -y @ataraxy-labs/sem@0.30.1 mcp"
    },
-   "install": "magpie library mcp add sem agents=claude,codex -- npx -y @ataraxy-labs/sem@0.30.1 mcp"
+   "install": "magpie library mcp add sem agents=claude,codex -- npx -y @ataraxy-labs/sem@0.30.1 mcp",
+   "cmd": "magpie library mcp add sem agents=claude,codex -- npx -y @ataraxy-labs/sem",
+   "envs": [],
+   "launch": "npm · @ataraxy-labs/sem",
+   "remote": ""
   },
   {
    "id": "io.github.giancarloerra/socraticode",
@@ -1830,7 +2206,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "com.omnara/omnara",
@@ -1848,7 +2228,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://app.omnara.com/mcp"
   },
   {
    "id": "io.github.signerlabs/shipswift",
@@ -1870,7 +2254,11 @@
     "remote": "https://api.shipswift.app/mcp",
     "install": "magpie library mcp add shipswift https://api.shipswift.app/mcp agents=claude,codex"
    },
-   "install": "magpie library mcp add shipswift https://api.shipswift.app/mcp agents=claude,codex"
+   "install": "magpie library mcp add shipswift https://api.shipswift.app/mcp agents=claude,codex",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://api.shipswift.app/mcp"
   },
   {
    "id": "io.github.blazickjp/arxiv-mcp-server",
@@ -1892,7 +2280,11 @@
     "pinned": "arxiv-mcp-server==0.8.2",
     "install": "magpie library mcp add arxiv agents=claude,codex -- uvx arxiv-mcp-server==0.8.2"
    },
-   "install": "magpie library mcp add arxiv agents=claude,codex -- uvx arxiv-mcp-server==0.8.2"
+   "install": "magpie library mcp add arxiv agents=claude,codex -- uvx arxiv-mcp-server==0.8.2",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · arxiv-mcp-server",
+   "remote": ""
   },
   {
    "id": "io.github.software-mansion/argent",
@@ -1911,7 +2303,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add argent agents=claude,codex -- npx -y @swmansion/argent",
+   "envs": [],
+   "launch": "npm · @swmansion/argent",
+   "remote": ""
   },
   {
    "id": "io.github.butterbase-ai/mcp",
@@ -1932,7 +2328,13 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "BUTTERBASE_API_KEY"
+   ],
+   "launch": "",
+   "remote": "https://api.butterbase.ai/mcp"
   },
   {
    "id": "com.supabase/mcp",
@@ -1952,7 +2354,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "SUPABASE_ACCESS_TOKEN"
+   ],
+   "launch": "npm · @supabase/mcp-server-supabase",
+   "remote": "https://mcp.supabase.com/mcp"
   },
   {
    "id": "ai.vexa/vexa",
@@ -1970,7 +2378,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://api.cloud.vexa.ai/mcp"
   },
   {
    "id": "io.github.chrisryugj/kordoc",
@@ -1989,7 +2401,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.dgunning/edgartools",
@@ -2007,7 +2423,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "EDGAR_IDENTITY"
+   ],
+   "launch": "pypi · edgartools",
+   "remote": ""
   },
   {
    "id": "io.github.jgravelle/jcodemunch-mcp",
@@ -2027,7 +2449,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · jcodemunch-mcp",
+   "remote": ""
   },
   {
    "id": "io.github.chrisryugj/korean-law-mcp",
@@ -2045,7 +2471,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.gomdori.app/law"
   },
   {
    "id": "com.medplum/mcp",
@@ -2063,7 +2493,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://api.medplum.com/mcp/stream"
   },
   {
    "id": "io.github.nteract/semiotic",
@@ -2083,7 +2517,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://semiotic-mcp-server-481507046413.us-west1.run.app/mcp"
   },
   {
    "id": "io.github.brightdata/brightdata-mcp",
@@ -2101,7 +2539,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "API_TOKEN"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.tavily-ai/tavily-mcp",
@@ -2119,7 +2563,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "TAVILY_API_KEY"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.llmsresearch/paperbanana",
@@ -2138,7 +2588,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.dongdongbh/mindwtr",
@@ -2156,7 +2610,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.moorcheh-ai/memanto",
@@ -2176,7 +2634,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · memanto-mcp",
+   "remote": ""
   },
   {
    "id": "io.github.usertour/mcp",
@@ -2192,7 +2654,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.usertour.io/mcp"
   },
   {
    "id": "io.github.HUANGCHIHHUNGLeo/claude-real-video",
@@ -2208,7 +2674,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "com.boostedchat/travel",
@@ -2226,7 +2696,13 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "BOOSTEDTRAVEL_API_KEY"
+   ],
+   "launch": "",
+   "remote": "https://api.boostedchat.com/mcp"
   },
   {
    "id": "io.github.LetsFG/letsfg",
@@ -2244,7 +2720,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://letsfg.co/developers/api/mcp"
   },
   {
    "id": "io.github.containers/kubernetes-mcp-server",
@@ -2262,7 +2742,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · kubernetes-mcp-server",
+   "remote": ""
   },
   {
    "id": "io.github.vybenetwork/vybe-solana-api",
@@ -2280,7 +2764,11 @@
    ],
    "skipReason": "目录重复条目，正主是 io.github.vybenetwork/solana-mcp-vybe",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://docs.vybenetwork.com/mcp"
   },
   {
    "id": "io.github.vybenetwork/solana-mcp-vybe",
@@ -2298,7 +2786,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.vybenetwork.xyz"
   },
   {
    "id": "io.github.bergside/typeui",
@@ -2316,7 +2808,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.typeui.sh/mcp"
   },
   {
    "id": "com.figma.mcp/mcp",
@@ -2334,7 +2830,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.figma.com/mcp"
   },
   {
    "id": "io.github.A9T9/uivision-mcp",
@@ -2352,7 +2852,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add uivision-mcp-bridge agents=claude,codex -- npx -y uivision-mcp-bridge",
+   "envs": [],
+   "launch": "npm · uivision-mcp-bridge",
+   "remote": ""
   },
   {
    "id": "io.github.vmoranv/jshookmcp",
@@ -2370,7 +2874,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.zereight/gitlab-mcp",
@@ -2388,7 +2896,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "com.stripe/mcp",
@@ -2404,7 +2916,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.stripe.com"
   },
   {
    "id": "io.github.zhuyansen/new-term-radar",
@@ -2422,7 +2938,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "AISA_API_KEY"
+   ],
+   "launch": "pypi · new-term-radar",
+   "remote": ""
   },
   {
    "id": "com.microsoft/microsoft-learn-mcp",
@@ -2440,7 +2962,11 @@
    "verified": {
     "remote": "https://learn.microsoft.com/api/mcp"
    },
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://learn.microsoft.com/api/mcp"
   },
   {
    "id": "io.github.timescale/pg-aiguide",
@@ -2458,7 +2984,18 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "OPENAI_API_KEY",
+    "PGDATABASE",
+    "PGHOST",
+    "PGPASSWORD",
+    "PGPORT",
+    "PGUSER"
+   ],
+   "launch": "",
+   "remote": "https://mcp.tigerdata.com/docs"
   },
   {
    "id": "io.github.OpenOSINT/openosint",
@@ -2476,7 +3013,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "ANTHROPIC_API_KEY"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.iwe-org/iwe",
@@ -2495,7 +3038,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add iwe-org agents=claude,codex -- npx -y @iwe-org/mcp",
+   "envs": [],
+   "launch": "npm · @iwe-org/mcp",
+   "remote": ""
   },
   {
    "id": "com.relaticle/crm",
@@ -2513,7 +3060,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.relaticle.com"
   },
   {
    "id": "io.github.mims-harvard/tooluniverse",
@@ -2531,7 +3082,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · tooluniverse",
+   "remote": ""
   },
   {
    "id": "io.github.blitzdotdev/blitz",
@@ -2549,7 +3104,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.theopenco/llmgateway",
@@ -2567,7 +3126,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://api.llmgateway.io/mcp"
   },
   {
    "id": "io.github.kubeshop/testkube-mcp",
@@ -2585,7 +3148,15 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "TK_ACCESS_TOKEN",
+    "TK_ENV_ID",
+    "TK_ORG_ID"
+   ],
+   "launch": "",
+   "remote": "https://api.testkube.io/organizations/{organization_id}/environments/{environment_id}/mcp"
   },
   {
    "id": "io.github.patrickchugh/terravision",
@@ -2603,7 +3174,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · terravision",
+   "remote": ""
   },
   {
    "id": "io.github.svnscha/mcp-windbg",
@@ -2619,7 +3194,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · mcp-windbg",
+   "remote": ""
   },
   {
    "id": "io.github.silverstein/minutes",
@@ -2637,7 +3216,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add minutes-mcp agents=claude,codex -- npx -y minutes-mcp",
+   "envs": [],
+   "launch": "npm · minutes-mcp",
+   "remote": ""
   },
   {
    "id": "io.github.hashicorp/terraform-mcp-server",
@@ -2655,7 +3238,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.brave/brave-search-mcp-server",
@@ -2673,7 +3260,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "BRAVE_API_KEY"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.robotmcp/ros-mcp-server",
@@ -2689,7 +3282,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.mohitagw15856/pm-claude-skills",
@@ -2708,7 +3305,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add pm-claude-skills agents=claude,codex -- npx -y pm-claude-skills -p pm-claude-skills pm-claude-skills-mcp",
+   "envs": [],
+   "launch": "npm · pm-claude-skills",
+   "remote": ""
   },
   {
    "id": "io.github.akfamily/aktools",
@@ -2727,7 +3328,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · aktools",
+   "remote": ""
   },
   {
    "id": "com.empryo/docs",
@@ -2743,7 +3348,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://empryo.com/mcp"
   },
   {
    "id": "io.github.nucliweb/webperf-snippets",
@@ -2761,7 +3370,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.obsei/obsei",
@@ -2780,7 +3393,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · obsei",
+   "remote": ""
   },
   {
    "id": "io.github.mnemox-ai/tradememory-protocol",
@@ -2796,7 +3413,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.winedarksea/AutoTS",
@@ -2812,7 +3433,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "dev.voicemode/voicemode",
@@ -2830,7 +3455,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.ridafkih/keeper-sh",
@@ -2848,7 +3477,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://www.keeper.sh/mcp"
   },
   {
    "id": "io.github.RyanAlberts/agent-harnesses",
@@ -2866,7 +3499,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.nrwl/nx-console",
@@ -2886,7 +3523,11 @@
    ],
    "skipReason": "与 nx-mcp 指向同一项目和同一描述，保留更明确的 nx-mcp。",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.nrwl/nx-mcp",
@@ -2906,7 +3547,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "ai.autonomous.harness/harness",
@@ -2924,7 +3569,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "ai.thetahealth/mirobody",
@@ -2942,7 +3591,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · mirobody",
+   "remote": ""
   },
   {
    "id": "dev.emailmd/emailmd",
@@ -2961,7 +3614,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://www.emailmd.dev/api/mcp"
   },
   {
    "id": "io.github.Team-Commonly/commonly",
@@ -2980,7 +3637,14 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "COMMONLY_AGENT_TOKEN",
+    "COMMONLY_API_URL"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.SceneView/mcp",
@@ -2999,7 +3663,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.sceneview/mcp",
@@ -3015,7 +3683,11 @@
    "conflicts": [],
    "skipReason": "目录重复条目，正主是 io.github.SceneView/mcp",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.sipyourdrink-ltd/bernstein",
@@ -3033,7 +3705,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.ihor-sokoliuk/mcp-searxng",
@@ -3052,7 +3728,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "SEARXNG_URL"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.vshulcz/deja-vu",
@@ -3071,7 +3753,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add deja-vu agents=claude,codex -- npx -y @vshulcz/deja-vu",
+   "envs": [],
+   "launch": "npm · @vshulcz/deja-vu",
+   "remote": ""
   },
   {
    "id": "io.github.Intuition-Lab/personal-model",
@@ -3089,7 +3775,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.BetterDB-inc/monitor",
@@ -3108,7 +3798,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.reticlehq/reticle",
@@ -3126,7 +3820,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add reticlehq agents=claude,codex -- npx -y @reticlehq/server",
+   "envs": [],
+   "launch": "npm · @reticlehq/server",
+   "remote": ""
   },
   {
    "id": "co.firecms/mcp",
@@ -3145,7 +3843,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://api.firecms.co/mcp"
   },
   {
    "id": "io.github.chunxiaoxx/nautilus-compass",
@@ -3163,7 +3865,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://compass.nautilus.social/mcp/"
   },
   {
    "id": "com.arcadedb/mcp-server",
@@ -3181,7 +3887,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.us/fastcrw",
@@ -3202,7 +3912,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://fastcrw.com/mcp"
   },
   {
    "id": "io.github.us/crw",
@@ -3218,7 +3932,11 @@
    "conflicts": [],
    "skipReason": "目录重复条目，正主是 io.github.fastcrw/crw",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.fastcrw/crw",
@@ -3238,7 +3956,11 @@
    ],
    "skipReason": "与 fastCRW 同项目同星级，功能描述是其子集，保留信息更完整的条目。",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.Mibayy/token-savior",
@@ -3256,7 +3978,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "WORKSPACE_ROOTS"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.usamahz/cpu-perf",
@@ -3274,7 +4002,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · cpu-perf",
+   "remote": ""
   },
   {
    "id": "io.github.ref-tools/ref-tools-mcp",
@@ -3293,7 +4025,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "REF_API_KEY"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.agentrq/agentrq",
@@ -3312,7 +4050,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.agentrq.com/mcp"
   },
   {
    "id": "io.github.TencentCloudBase/cloudbase-mcp",
@@ -3331,7 +4073,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add cloudbase-mcp agents=claude,codex -- npx -y @cloudbase/cloudbase-mcp",
+   "envs": [],
+   "launch": "npm · @cloudbase/cloudbase-mcp",
+   "remote": "https://tcb-api.cloud.tencent.com/mcp/v1?env_id={env_id}"
   },
   {
    "id": "io.github.vndee/llm-sandbox",
@@ -3352,7 +4098,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · llm-sandbox",
+   "remote": ""
   },
   {
    "id": "com.atlassian/atlassian-mcp-server",
@@ -3371,7 +4121,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.atlassian.com/v2/mcp"
   },
   {
    "id": "io.github.safedep/vet-mcp",
@@ -3389,7 +4143,11 @@
    "conflicts": [],
    "skipReason": "仅 docker 形式，无 docker 环境勿装",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.asklokesh/loki-mode",
@@ -3407,7 +4165,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add loki-mode agents=claude,codex -- npx -y loki-mode",
+   "envs": [],
+   "launch": "npm · loki-mode",
+   "remote": ""
   },
   {
    "id": "io.github.Softeria/ms-365-mcp-server",
@@ -3425,7 +4187,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.ludo-technologies/pyscn",
@@ -3443,7 +4209,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.stackql/stackql-mcp",
@@ -3461,7 +4231,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.SylphxAI/anymd",
@@ -3484,7 +4258,11 @@
     "pinned": "@sylphx/anymd@8.5.14",
     "install": "magpie library mcp add anymd agents=claude,codex -- npx -y @sylphx/anymd@8.5.14"
    },
-   "install": "magpie library mcp add anymd agents=claude,codex -- npx -y @sylphx/anymd@8.5.14"
+   "install": "magpie library mcp add anymd agents=claude,codex -- npx -y @sylphx/anymd@8.5.14",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.hashgraph-online/hol-guard",
@@ -3502,7 +4280,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · hol-guard",
+   "remote": ""
   },
   {
    "id": "io.github.hanzohanzhe/grandet",
@@ -3523,7 +4305,11 @@
     "remote": "https://grandet.ai/mcp",
     "install": "magpie library mcp add grandet https://grandet.ai/mcp agents=claude,codex"
    },
-   "install": "magpie library mcp add grandet https://grandet.ai/mcp agents=claude,codex"
+   "install": "magpie library mcp add grandet https://grandet.ai/mcp agents=claude,codex",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://grandet.ai/mcp"
   },
   {
    "id": "io.github.scaleway/scaleway-mcp",
@@ -3541,7 +4327,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.ChiR24/unreal-engine-mcp",
@@ -3557,7 +4347,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "UE_PROJECT_PATH"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.neo4j-contrib/mcp-neo4j-data-modeling",
@@ -3575,7 +4371,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.neo4j-contrib/mcp-neo4j-cypher",
@@ -3593,7 +4393,15 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "NEO4J_PASSWORD",
+    "NEO4J_URI",
+    "NEO4J_USERNAME"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.neo4j-contrib/mcp-neo4j-aura-manager",
@@ -3612,7 +4420,14 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "NEO4J_AURA_CLIENT_ID",
+    "NEO4J_AURA_CLIENT_SECRET"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "co.solidinvoice/mcp",
@@ -3630,7 +4445,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://solidinvoice.app/_mcp"
   },
   {
    "id": "io.github.sirkirby/unifi-network-mcp",
@@ -3648,7 +4467,15 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "UNIFI_HOST",
+    "UNIFI_PASSWORD",
+    "UNIFI_USERNAME"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.sirkirby/unifi-access-mcp",
@@ -3666,7 +4493,15 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "UNIFI_HOST",
+    "UNIFI_PASSWORD",
+    "UNIFI_USERNAME"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.sirkirby/unifi-protect-mcp",
@@ -3684,7 +4519,15 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "UNIFI_HOST",
+    "UNIFI_PASSWORD",
+    "UNIFI_USERNAME"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.arben-adm/mcp-sequential-thinking",
@@ -3702,7 +4545,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.bgauryy/octocode-mcp",
@@ -3721,7 +4568,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.Nutlope/inspo",
@@ -3739,7 +4590,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://inspomcp.dev/api/mcp"
   },
   {
    "id": "io.github.getsentry/sentry-mcp",
@@ -3757,7 +4612,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "SENTRY_ACCESS_TOKEN"
+   ],
+   "launch": "",
+   "remote": "https://mcp.sentry.dev/mcp"
   },
   {
    "id": "io.github.marckohlbrugge/sessy",
@@ -3776,7 +4637,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://api.sessy.do/mcp"
   },
   {
    "id": "io.github.Vrun-design/openflowkit-mcp",
@@ -3795,7 +4660,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.openflowkit/openflowkit-mcp",
@@ -3811,7 +4680,11 @@
    "conflicts": [],
    "skipReason": "目录重复条目，正主是 io.github.Vrun-design/openflowkit-mcp",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.TickDB/tickdb-market-data",
@@ -3827,7 +4700,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.tickdb.ai/"
   },
   {
    "id": "io.github.ClickHouse/mcp-clickhouse",
@@ -3845,7 +4722,14 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "CLICKHOUSE_HOST",
+    "CLICKHOUSE_USER"
+   ],
+   "launch": "pypi · mcp-clickhouse",
+   "remote": ""
   },
   {
    "id": "io.github.AVIDS2/memorix",
@@ -3863,7 +4747,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add memorix agents=claude,codex -- npx -y memorix",
+   "envs": [],
+   "launch": "npm · memorix",
+   "remote": ""
   },
   {
    "id": "io.github.feder-cr/invisible-playwright-mcp",
@@ -3882,7 +4770,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · invisible-playwright-mcp",
+   "remote": ""
   },
   {
    "id": "io.github.kody-hq/kody",
@@ -3901,7 +4793,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://kody.codes/mcp"
   },
   {
    "id": "io.github.artokun/comfyui-mcp",
@@ -3919,7 +4815,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.riponcm/projectmem",
@@ -3937,7 +4837,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.karanb192/reddit-mcp-buddy",
@@ -3956,7 +4860,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.duriantaco/skylos",
@@ -3974,7 +4882,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.tufantunc/ssh-mcp",
@@ -3992,7 +4904,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.VibeTensor/attestix",
@@ -4010,7 +4926,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.sbroenne/mcp-server-excel",
@@ -4028,7 +4948,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.vercel/next-devtools-mcp",
@@ -4046,7 +4970,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.mnemox-ai/idea-reality-mcp",
@@ -4065,7 +4993,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.Ark0N/codeman",
@@ -4083,7 +5015,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "CODEMAN_API_URL"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.unbrowse-ai/unbrowse",
@@ -4102,7 +5040,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://unbrowse.ai/mcp"
   },
   {
    "id": "io.github.cartesiancs/cartcut",
@@ -4120,7 +5062,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add cartcut-mcp agents=claude,codex -- npx -y @cartesiancs/cartcut-mcp",
+   "envs": [],
+   "launch": "npm · @cartesiancs/cartcut-mcp",
+   "remote": ""
   },
   {
    "id": "io.github.Get-Concord-AI/concord-mcp",
@@ -4138,7 +5084,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.ethanjyx/openbrand",
@@ -4157,7 +5107,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.trypostit/trypost",
@@ -4175,7 +5129,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://app.trypost.it/mcp/trypost"
   },
   {
    "id": "io.github.tiliondev/fortress",
@@ -4194,7 +5152,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · tilion",
+   "remote": ""
   },
   {
    "id": "dev.farmjs/docs",
@@ -4212,7 +5174,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.farmjs.dev/mcp"
   },
   {
    "id": "io.github.docling-project/docling-mcp",
@@ -4232,7 +5198,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · docling-mcp",
+   "remote": ""
   },
   {
    "id": "io.github.alisaitteke/photoshop-mcp",
@@ -4250,7 +5220,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.taybenlor/runno",
@@ -4270,7 +5244,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.ronak-create/fablecut",
@@ -4288,7 +5266,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.HelpCode-ai/anythingmcp",
@@ -4307,7 +5289,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://cloud.anythingmcp.com/mcp"
   },
   {
    "id": "io.github.AnxForever/stylekit-mcp",
@@ -4325,7 +5311,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add stylekit-mcp agents=claude,codex -- npx -y stylekit-mcp",
+   "envs": [],
+   "launch": "npm · stylekit-mcp",
+   "remote": "https://www.stylekit.top/mcp"
   },
   {
    "id": "io.github.RareSense/Nova3D",
@@ -4341,7 +5331,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · nova3d-mcp",
+   "remote": ""
   },
   {
    "id": "io.github.Kentucky-ai/opentakeoff",
@@ -4357,7 +5351,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.chenxiachan/thoughtdag",
@@ -4375,7 +5373,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add thoughtdag agents=claude,codex -- npx -y thoughtdag",
+   "envs": [],
+   "launch": "npm · thoughtdag",
+   "remote": ""
   },
   {
    "id": "io.github.eat-pray-ai/yutu",
@@ -4394,7 +5396,14 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "YUTU_CACHE_TOKEN",
+    "YUTU_CREDENTIAL"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.cyanheads/obsidian-mcp-server",
@@ -4413,7 +5422,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "OBSIDIAN_API_KEY"
+   ],
+   "launch": "npm · obsidian-mcp-server",
+   "remote": ""
   },
   {
    "id": "io.github.Buoy-gg/mcp",
@@ -4432,7 +5447,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.feimacode/open-design",
@@ -4451,7 +5470,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add open-design-agent-kit-mcp agents=claude,codex -- npx -y @feimacode/open-design-agent-kit-mcp",
+   "envs": [],
+   "launch": "npm · @feimacode/open-design-agent-kit-mcp",
+   "remote": ""
   },
   {
    "id": "io.github.SonarSource/sonarqube-mcp-server",
@@ -4469,7 +5492,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "SONARQUBE_TOKEN"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "com.decionis/mcp",
@@ -4487,7 +5516,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://protocol.decionis.com/mcp"
   },
   {
    "id": "io.github.joaoh82/rustunnel",
@@ -4505,7 +5538,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "com.neon/mcp",
@@ -4523,7 +5560,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.neon.tech/mcp"
   },
   {
    "id": "io.github.samvallad33/vestige",
@@ -4539,7 +5580,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.ggozad/haiku-rag",
@@ -4559,7 +5604,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · haiku-rag",
+   "remote": ""
   },
   {
    "id": "io.github.nirholas/xactions",
@@ -4577,7 +5626,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add xactions agents=claude,codex -- npx -y xactions",
+   "envs": [],
+   "launch": "npm · xactions",
+   "remote": ""
   },
   {
    "id": "io.github.sandbaseai/sandbase-harness",
@@ -4593,7 +5646,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "MANAGED_AGENTS_URL"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.RekklesNA/proxmox-mcp-plus",
@@ -4611,7 +5670,16 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "PROXMOX_HOST",
+    "PROXMOX_TOKEN_NAME",
+    "PROXMOX_TOKEN_VALUE",
+    "PROXMOX_USER"
+   ],
+   "launch": "pypi · proxmox-mcp-plus",
+   "remote": ""
   },
   {
    "id": "io.github.StuMason/coolify",
@@ -4629,7 +5697,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "COOLIFY_ACCESS_TOKEN"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.8beeeaaat/touchdesigner-mcp-server",
@@ -4647,7 +5721,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add touchdesigner-mcp-server agents=claude,codex -- npx -y touchdesigner-mcp-server",
+   "envs": [],
+   "launch": "npm · touchdesigner-mcp-server",
+   "remote": ""
   },
   {
    "id": "io.github.emiliaprotocol/mcp-server",
@@ -4665,7 +5743,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add emilia-protocol agents=claude,codex -- npx -y @emilia-protocol/mcp-server",
+   "envs": [],
+   "launch": "npm · @emilia-protocol/mcp-server",
+   "remote": ""
   },
   {
    "id": "io.github.levnikolaevich/hex-research-mcp",
@@ -4683,7 +5765,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.levnikolaevich/hex-ssh-mcp",
@@ -4703,7 +5789,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.levnikolaevich/hex-line-mcp",
@@ -4719,7 +5809,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.docsagent/docsagent",
@@ -4735,7 +5829,11 @@
    "conflicts": [],
    "skipReason": "需实际使用 Zotero/Obsidian 才有价值",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add docsagent agents=claude,codex -- npx -y @docsagent/docsagent",
+   "envs": [],
+   "launch": "npm · @docsagent/docsagent",
+   "remote": ""
   },
   {
    "id": "io.github.MaxFreedomPollard/compartment",
@@ -4756,7 +5854,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · compartment",
+   "remote": ""
   },
   {
    "id": "io.github.neiltron/apple-health-mcp",
@@ -4775,7 +5877,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "HEALTH_DATA_DIR"
+   ],
+   "launch": "npm · @neiltron/apple-health-mcp",
+   "remote": ""
   },
   {
    "id": "io.github.ooples/token-optimizer-mcp",
@@ -4791,7 +5899,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.YichengYang-Ethan/oracle3",
@@ -4809,7 +5921,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · oracle3",
+   "remote": ""
   },
   {
    "id": "io.github.avansaber/seo-monster",
@@ -4827,7 +5943,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.Ikalus1988/misakanet",
@@ -4843,7 +5963,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.oxbshw/watch-skill",
@@ -4859,7 +5983,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · watch-skill",
+   "remote": ""
   },
   {
    "id": "io.github.UI5/webcomponents-react-mcp-server",
@@ -4877,7 +6005,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "npm · @ui5/webcomponents-react-mcp",
+   "remote": ""
   },
   {
    "id": "ai.ankimcp/anki-mcp-server",
@@ -4895,7 +6027,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.anyproto/anytype-mcp",
@@ -4914,7 +6050,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "OPENAPI_MCP_HEADERS"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.motherduckdb/mcp-server-motherduck",
@@ -4932,7 +6074,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.sv-number/mcp-server",
@@ -4948,7 +6094,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "SVN_API_KEY"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.mozilla/firefox-devtools-mcp",
@@ -4969,7 +6121,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.kOlapsis/maintenant",
@@ -4987,7 +6143,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://{maintenant_host}/mcp"
   },
   {
    "id": "io.github.bvisible/mcp-ssh-manager",
@@ -5007,7 +6167,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.chrisdoc/hevy-mcp",
@@ -5025,7 +6189,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "HEVY_API_KEY"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.pab1it0/prometheus-mcp-server",
@@ -5043,7 +6213,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "PROMETHEUS_URL"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.razzant/claudexor",
@@ -5061,7 +6237,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.Muvon/octocode",
@@ -5077,7 +6257,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add octocode agents=claude,codex -- npx -y @muvon/octocode",
+   "envs": [],
+   "launch": "npm · @muvon/octocode",
+   "remote": ""
   },
   {
    "id": "io.github.partcad/partcad",
@@ -5093,7 +6277,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · partcad",
+   "remote": ""
   },
   {
    "id": "io.github.ilyautov/humanizer-ru",
@@ -5111,7 +6299,11 @@
    "conflicts": [],
    "skipReason": "核心用途是去除 AI 生成痕迹、规避 AI 检测，属违规用途",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · ru-humanizer",
+   "remote": ""
   },
   {
    "id": "io.github.tugcantopaloglu/godot-mcp",
@@ -5129,7 +6321,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.salemalem/npmscan",
@@ -5148,7 +6344,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://npmscan.com/api/mcp"
   },
   {
    "id": "io.github.r-huijts/strava-mcp",
@@ -5166,7 +6366,15 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "STRAVA_ACCESS_TOKEN",
+    "STRAVA_CLIENT_ID",
+    "STRAVA_CLIENT_SECRET"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.PV-Bhat/vibe-check-mcp-server",
@@ -5182,7 +6390,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "YOUR_API_KEY"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.agent-next/polymarket-paper-trader",
@@ -5200,7 +6414,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.TeleAI-UAGI/telemem",
@@ -5221,7 +6439,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · telemem",
+   "remote": ""
   },
   {
    "id": "io.github.cablate/google-map",
@@ -5239,7 +6461,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "GOOGLE_MAPS_API_KEY"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.krystonschwarze/coolicons",
@@ -5257,7 +6485,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.flytohub/flyto-core",
@@ -5273,7 +6505,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.jumodada/drissionpage-mcp",
@@ -5294,7 +6530,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.juyterman1000/entroly",
@@ -5312,7 +6552,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add entroly-mcp agents=claude,codex -- npx -y entroly-mcp",
+   "envs": [],
+   "launch": "pypi · entroly",
+   "remote": ""
   },
   {
    "id": "io.github.superserve-ai/mcp",
@@ -5330,7 +6574,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "SUPERSERVE_API_KEY"
+   ],
+   "launch": "npm · @superserve/mcp",
+   "remote": "https://mcp.superserve.ai"
   },
   {
    "id": "io.github.cdump/evmole",
@@ -5348,7 +6598,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.openaccountants/openaccountants-mcp",
@@ -5364,7 +6618,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.openaccountants/openaccountants",
@@ -5382,7 +6640,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://www.openaccountants.com/api/mcp"
   },
   {
    "id": "io.github.leancoderkavy/premiere-pro",
@@ -5400,7 +6662,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "com.gitkraken/gk-cli",
@@ -5419,7 +6685,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.domdomegg/airtable-mcp-server",
@@ -5438,7 +6708,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "AIRTABLE_API_KEY"
+   ],
+   "launch": "npm · airtable-mcp-server",
+   "remote": ""
   },
   {
    "id": "com.zapier/mcp",
@@ -5457,7 +6733,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.zapier.com/api/v1/connect"
   },
   {
    "id": "io.github.Beever-AI/beever-atlas",
@@ -5475,7 +6755,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.delorenj/mcp-server-trello",
@@ -5493,7 +6777,14 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "TRELLO_API_KEY",
+    "TRELLO_TOKEN"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.tomyud1/godot-mcp",
@@ -5511,7 +6802,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.metadist/synaplan",
@@ -5530,7 +6825,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://web.synaplan.com/mcp"
   },
   {
    "id": "io.github.abelljs/abell",
@@ -5548,7 +6847,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.zhuzhaoyun/molio",
@@ -5567,7 +6870,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add molio agents=claude,codex -- npx -y @molio/cli",
+   "envs": [],
+   "launch": "npm · @molio/cli",
+   "remote": ""
   },
   {
    "id": "io.github.formulahendry/spec-driven-development",
@@ -5585,7 +6892,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "com.monday/monday.com",
@@ -5603,7 +6914,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.monday.com/mcp"
   },
   {
    "id": "dev.classifier/classifier",
@@ -5619,7 +6934,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://classifier.dev/mcp"
   },
   {
    "id": "dev.classifier/docs",
@@ -5637,7 +6956,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://classifier.dev/mcp/docs"
   },
   {
    "id": "io.github.neuledge/context",
@@ -5653,7 +6976,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.Community-Access/accessibility-agents",
@@ -5671,7 +6998,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.Lyellr88/marm-mcp-server",
@@ -5692,7 +7023,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · marm-mcp-server",
+   "remote": ""
   },
   {
    "id": "io.github.shinpr/mcp-local-rag",
@@ -5712,7 +7047,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.tuanle96/mcp-odoo",
@@ -5728,7 +7067,16 @@
    "conflicts": [],
    "skipReason": "目录重复条目，正主是 io.github.erpipe-org/mcp-odoo",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "ODOO_DB",
+    "ODOO_PASSWORD",
+    "ODOO_URL",
+    "ODOO_USERNAME"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.erpipe-org/mcp-odoo",
@@ -5744,7 +7092,16 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "ODOO_DB",
+    "ODOO_PASSWORD",
+    "ODOO_URL",
+    "ODOO_USERNAME"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.koreal6803/finlab-ai",
@@ -5760,7 +7117,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.finlab.finance/mcp"
   },
   {
    "id": "io.github.ShaftHQ/shaft-mcp",
@@ -5779,7 +7140,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.drfccv/mcp-server-12306",
@@ -5797,7 +7162,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.flohoeller/affectui",
@@ -5815,7 +7184,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://www.affectui.com/api/mcp"
   },
   {
    "id": "io.github.activeing123/mcptoon",
@@ -5834,7 +7207,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.indragiek/uniprof",
@@ -5852,7 +7229,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.ghost-in-the-droid/android-agent",
@@ -5873,7 +7254,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.VectifyAI/pageindex-mcp",
@@ -5892,7 +7277,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.DeHor-Labs/mcp-fiscal-brasil",
@@ -5910,7 +7299,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · mcp-fiscal-brasil",
+   "remote": ""
   },
   {
    "id": "io.github.AmrDab/clawdcursor",
@@ -5931,7 +7324,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.xang1234/stockscreen-mcp",
@@ -5951,7 +7348,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.zhongweili/nanobanana-mcp-server",
@@ -5970,7 +7371,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "GEMINI_API_KEY"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.PlanExeOrg/planexe",
@@ -5988,7 +7395,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.planexe.org/mcp"
   },
   {
    "id": "io.github.ai-dashboad/flutter-skill",
@@ -6010,7 +7421,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.Arenukvern/flutter-mcp-toolkit",
@@ -6031,7 +7446,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.Keesan12/martin-loop",
@@ -6050,7 +7469,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.aahl/mcp-aktools",
@@ -6070,7 +7493,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.domdomegg/computer-use-mcp",
@@ -6092,7 +7519,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add computer-use-mcp agents=claude,codex -- npx -y computer-use-mcp",
+   "envs": [],
+   "launch": "npm · computer-use-mcp",
+   "remote": ""
   },
   {
    "id": "io.github.colorjs/color-space",
@@ -6110,7 +7541,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add color-space agents=claude,codex -- npx -y color-space",
+   "envs": [],
+   "launch": "npm · color-space",
+   "remote": ""
   },
   {
    "id": "io.github.BlockRunAI/blockrun-mcp",
@@ -6129,7 +7564,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.ruvnet/ruv-swarm",
@@ -6147,7 +7586,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.mcpware/claude-code-organizer",
@@ -6165,7 +7608,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.lewisdonovan/google-news",
@@ -6184,7 +7631,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.stefanoamorelli/sec-edgar-mcp",
@@ -6202,7 +7653,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "SEC_EDGAR_USER_AGENT"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.FunplayAI/funplay-cocos-mcp",
@@ -6220,7 +7677,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "ai.cotal/cotal",
@@ -6236,7 +7697,11 @@
    "conflicts": [],
    "skipReason": "不是真正管理 Cotal agent 空间的工具，核心价值是官网信息和营销动作。",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://cotal.ai/mcp"
   },
   {
    "id": "io.github.Goldentrii/agent-recall",
@@ -6260,7 +7725,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.yunshenwuchuxun/smart-drawio",
@@ -6280,7 +7749,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.mamertofabian/mcp-everything-search",
@@ -6302,7 +7775,11 @@
     "pinned": "mcp-server-everything-search==0.3.3",
     "install": "magpie library mcp add everything-search agents=claude,codex -- uvx mcp-server-everything-search==0.3.3"
    },
-   "install": "magpie library mcp add everything-search agents=claude,codex -- uvx mcp-server-everything-search==0.3.3"
+   "install": "magpie library mcp add everything-search agents=claude,codex -- uvx mcp-server-everything-search==0.3.3",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.bx33661/wireshark-mcp",
@@ -6320,7 +7797,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · wireshark-mcp",
+   "remote": ""
   },
   {
    "id": "io.github.mapbox/mcp-server",
@@ -6338,7 +7819,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "MAPBOX_ACCESS_TOKEN"
+   ],
+   "launch": "npm · @mapbox/mcp-server",
+   "remote": "https://mcp.mapbox.com/mcp"
   },
   {
    "id": "io.github.DMontgomery40/deepseek",
@@ -6356,7 +7843,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "DEEPSEEK_API_KEY"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.IMNMV/clauder",
@@ -6375,7 +7868,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.spences10/mcp-omnisearch",
@@ -6394,7 +7891,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.OyadotAI/oya-browser",
@@ -6413,7 +7914,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://oyabrowser.com/mcp/pool"
   },
   {
    "id": "io.github.ffroliva/gflow-cli",
@@ -6432,7 +7937,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · gflow-cli",
+   "remote": ""
   },
   {
    "id": "io.github.morluto/jacobian",
@@ -6451,7 +7960,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add jacobian agents=claude,codex -- npx -y jacobian",
+   "envs": [],
+   "launch": "npm · jacobian",
+   "remote": ""
   },
   {
    "id": "io.github.andrea9293/mcp-documentation-server",
@@ -6473,7 +7986,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.willyfh/visualtorch",
@@ -6491,7 +8008,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · visualtorch",
+   "remote": ""
   },
   {
    "id": "io.github.airbytehq/airbyte",
@@ -6510,7 +8031,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.airbyte.com/mcp"
   },
   {
    "id": "io.github.aa0101181514/tw-legal-rag",
@@ -6528,7 +8053,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://tlr.dr-legal.com.tw/mcp"
   },
   {
    "id": "io.github.vfarcic/dot-ai",
@@ -6546,7 +8075,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "dev.svelte/mcp",
@@ -6564,7 +8097,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add sveltejs agents=claude,codex -- npx -y @sveltejs/mcp",
+   "envs": [],
+   "launch": "npm · @sveltejs/mcp",
+   "remote": "https://mcp.svelte.dev/mcp"
   },
   {
    "id": "io.github.aayoawoyemi/ori-memory",
@@ -6588,7 +8125,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.enuno/unifi-mcp-server",
@@ -6606,7 +8147,15 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "UNIFI_HOST",
+    "UNIFI_PASSWORD",
+    "UNIFI_USERNAME"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.no-human-ai/no_human",
@@ -6625,7 +8174,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · no-human",
+   "remote": ""
   },
   {
    "id": "dev.emisar/emisar",
@@ -6643,7 +8196,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://emisar.dev/api/mcp/rpc"
   },
   {
    "id": "io.github.audiojs/audio",
@@ -6662,7 +8219,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.hypothesi/mcp-server-tauri",
@@ -6680,7 +8241,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "net.2anki/mcp",
@@ -6700,7 +8265,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://2anki.net/mcp"
   },
   {
    "id": "io.github.bibinprathap/veritasgraph",
@@ -6722,7 +8291,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.melonelish/context-engine",
@@ -6741,7 +8314,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "com.postman/postman-mcp-server",
@@ -6759,7 +8336,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "POSTMAN_API_KEY"
+   ],
+   "launch": "",
+   "remote": "https://mcp.postman.com/mcp"
   },
   {
    "id": "io.github.AliAkhtari78/spotifyscraper",
@@ -6778,7 +8361,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "ai.packmind/mcp-server",
@@ -6798,7 +8385,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://app.packmind.ai/mcp"
   },
   {
    "id": "io.github.saurabhsharma2u/search-console-mcp",
@@ -6817,7 +8408,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.apollographql/apollo-mcp-server",
@@ -6837,7 +8432,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.varun29ankuS/shodh-memory",
@@ -6861,7 +8460,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.rhel-lightspeed/linux-mcp-server",
@@ -6879,7 +8482,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.jordanburke/reddit-mcp-server",
@@ -6898,7 +8505,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.Higangssh/homebutler",
@@ -6916,7 +8527,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.cr7258/elasticsearch-mcp-server",
@@ -6935,7 +8550,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.workopia/workopia-mcp",
@@ -6954,7 +8573,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://workopia.io/api/mcp-jobs"
   },
   {
    "id": "io.github.ucsandman/dashclaw",
@@ -6972,7 +8595,14 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "DASHCLAW_API_KEY",
+    "DASHCLAW_URL"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.wiresage/mikrotik-mcp",
@@ -6990,7 +8620,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.plur-ai/plur",
@@ -7014,7 +8648,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.FavioVazquez/showtime",
@@ -7033,7 +8671,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add showtime-mcp agents=claude,codex -- npx -y @faviovazquez/showtime-mcp",
+   "envs": [],
+   "launch": "npm · @faviovazquez/showtime-mcp",
+   "remote": ""
   },
   {
    "id": "io.github.vishalsachdev/canvas-mcp",
@@ -7052,7 +8694,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.JSONbored/heyclaude",
@@ -7071,7 +8717,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add heyclaude agents=claude,codex -- npx -y @heyclaude/mcp",
+   "envs": [],
+   "launch": "npm · @heyclaude/mcp",
+   "remote": "https://heyclau.de/api/mcp"
   },
   {
    "id": "io.github.ohad6k/emulo",
@@ -7089,7 +8739,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · emulo",
+   "remote": ""
   },
   {
    "id": "com.squirrelscan/squirrelscan",
@@ -7109,7 +8763,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.squirrelscan.com/mcp"
   },
   {
    "id": "io.github.asdecided/core",
@@ -7128,7 +8786,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.yonatangross/orchestkit",
@@ -7147,7 +8809,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://orchestkit.dev/api/mcp"
   },
   {
    "id": "io.github.noskillish/bankmcp",
@@ -7166,7 +8832,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add bankmcp agents=claude,codex -- npx -y bankmcp",
+   "envs": [],
+   "launch": "npm · bankmcp",
+   "remote": ""
   },
   {
    "id": "io.github.guaardvark/guaardvark",
@@ -7186,7 +8856,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · guaardvark",
+   "remote": ""
   },
   {
    "id": "io.github.burningion/video-editing-mcp",
@@ -7205,7 +8879,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "VJ_API_KEY"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.Continuum-AI-Corp/orcareplay",
@@ -7224,7 +8904,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "ai.tetrees.ex/mcp",
@@ -7243,7 +8927,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://ex.tetrees.ai/mcp"
   },
   {
    "id": "io.github.HarimxChoi/google-surf-mcp",
@@ -7265,7 +8953,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.oleksiijko/pmb-ai",
@@ -7289,7 +8981,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.explorium-ai/vibeprospecting",
@@ -7307,7 +9003,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://vibeprospecting.explorium.ai/mcp"
   },
   {
    "id": "io.github.Alfanous-team/alfanous",
@@ -7326,7 +9026,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.geolens-io/geolens",
@@ -7345,7 +9049,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "GEOLENS_INSTANCE"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.SupercmoHQ/supercmo",
@@ -7364,7 +9074,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.codespar/mcp-bcra",
@@ -7382,7 +9096,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.codespar/mcp-stark-bank",
@@ -7398,7 +9116,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "STARK_BANK_ACCESS_TOKEN"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.codespar/mcp-z-api",
@@ -7416,7 +9140,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "ZAPI_TOKEN"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.Elnaril/uniswap-universal-router-decoder",
@@ -7434,7 +9164,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · uniswap-universal-router-decoder",
+   "remote": ""
   },
   {
    "id": "com.speakeasy.ai/platform",
@@ -7452,7 +9186,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://ai.speakeasy.com/platform-mcp"
   },
   {
    "id": "io.github.CrowdStrike/falcon-mcp",
@@ -7471,7 +9209,14 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "FALCON_CLIENT_ID",
+    "FALCON_CLIENT_SECRET"
+   ],
+   "launch": "pypi · falcon-mcp",
+   "remote": ""
   },
   {
    "id": "io.github.s-stefanov/actual-mcp",
@@ -7489,7 +9234,15 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "ACTUAL_BUDGET_SYNC_ID",
+    "ACTUAL_PASSWORD",
+    "ACTUAL_SERVER_URL"
+   ],
+   "launch": "npm · actual-mcp",
+   "remote": ""
   },
   {
    "id": "io.github.SepineTam/stata-mcp",
@@ -7507,7 +9260,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.jfarcand/mirroir-mcp",
@@ -7525,7 +9282,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.sachitrafa/cognitive-ai-memory",
@@ -7543,7 +9304,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "DATABASE_URL"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.sachitrafa/yourmemory",
@@ -7563,7 +9330,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.HaD0Yun/gopeak",
@@ -7579,7 +9350,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add gopeak agents=claude,codex -- npx -y gopeak",
+   "envs": [],
+   "launch": "npm · gopeak",
+   "remote": ""
   },
   {
    "id": "io.github.kvoltmer/audionaut",
@@ -7597,7 +9372,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.benbalter/word-to-markdown",
@@ -7615,7 +9394,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.qualixar/superlocalmemory",
@@ -7633,7 +9416,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add superlocalmemory agents=claude,codex -- npx -y superlocalmemory",
+   "envs": [],
+   "launch": "pypi · superlocalmemory",
+   "remote": ""
   },
   {
    "id": "io.github.Atomic-Mail/mcp",
@@ -7651,7 +9438,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.atomicmail.ai/mcp"
   },
   {
    "id": "io.github.TranHoaiHung/figma-ui-mcp",
@@ -7669,7 +9460,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.aartiq/servicenow-mcp",
@@ -7687,7 +9482,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.aartiq/nowaikit",
@@ -7707,7 +9506,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.mldsveda/pyscrappy",
@@ -7723,7 +9526,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · pyscrappy",
+   "remote": ""
   },
   {
    "id": "io.github.nirholas/three.ws",
@@ -7739,7 +9546,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://three.ws/api/mcp"
   },
   {
    "id": "io.github.nirholas/threews-3d-studio",
@@ -7757,7 +9568,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://three.ws/api/mcp-3d"
   },
   {
    "id": "io.github.nirholas/threews-agent",
@@ -7773,7 +9588,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://three.ws/api/mcp-agent"
   },
   {
    "id": "io.github.brekkylab/backlot",
@@ -7791,7 +9610,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · backlot",
+   "remote": ""
   },
   {
    "id": "io.github.QVerisAI/mcp",
@@ -7807,7 +9630,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "QVERIS_API_KEY"
+   ],
+   "launch": "",
+   "remote": "https://mcp.qveris.ai/mcp"
   },
   {
    "id": "io.github.anousss007/blatui",
@@ -7825,7 +9654,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://blatui.remix-it.com/mcp"
   },
   {
    "id": "io.github.fkiene/llmtrim",
@@ -7843,7 +9676,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.dengyier/OpenWorkProof",
@@ -7859,7 +9696,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "com.submitmap/directory",
@@ -7877,7 +9718,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://submitmap.com/api/mcp"
   },
   {
    "id": "io.github.SamMorrowDrums/remarkable",
@@ -7895,7 +9740,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.imshaikot/browsentic",
@@ -7913,7 +9762,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.yuque/yuque-mcp",
@@ -7932,7 +9785,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.king-of-the-grackles/reddit-research-mcp",
@@ -7951,7 +9808,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · reddit-research-mcp",
+   "remote": ""
   },
   {
    "id": "io.github.sonpiaz/watch-cli",
@@ -7970,7 +9831,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.l33tdawg/sage",
@@ -7988,7 +9853,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.tolenonetwork/toleno-mcp",
@@ -8004,7 +9873,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "TOLENO_API_KEY"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.maxanatsko/mcp-engine",
@@ -8022,7 +9897,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.MobAI-App/mobai-mcp",
@@ -8040,7 +9919,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.ykarapazar/word-mcp-live",
@@ -8059,7 +9942,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.ArtyMcLabin/Gmail-MCP-Server",
@@ -8077,7 +9964,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.OpenImageDebugger/oid-mcp",
@@ -8095,7 +9986,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.GabrieleLozupone/kokon",
@@ -8111,7 +10006,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add kokon-mcp agents=claude,codex -- npx -y kokon-mcp",
+   "envs": [],
+   "launch": "npm · kokon-mcp",
+   "remote": ""
   },
   {
    "id": "io.github.marianfoo/mcp-sap-docs",
@@ -8129,7 +10028,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.pyth-network/mcp",
@@ -8145,7 +10048,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.pyth.network/mcp"
   },
   {
    "id": "io.github.estruyf/vscode-demo-time",
@@ -8163,7 +10070,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.scarletkc/vexor",
@@ -8181,7 +10092,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · vexor",
+   "remote": ""
   },
   {
    "id": "io.github.agenticmail/mcp",
@@ -8199,7 +10114,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.marianfoo/arc-1",
@@ -8215,7 +10134,15 @@
    "conflicts": [],
    "skipReason": "目录重复条目，正主是 io.github.arc-mcp/arc-1",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "SAP_PASSWORD",
+    "SAP_URL",
+    "SAP_USER"
+   ],
+   "launch": "npm · arc-1",
+   "remote": ""
   },
   {
    "id": "io.github.PramodDutta/qaskills",
@@ -8233,7 +10160,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.arc-mcp/arc-1",
@@ -8251,7 +10182,15 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "SAP_PASSWORD",
+    "SAP_URL",
+    "SAP_USER"
+   ],
+   "launch": "npm · arc-1",
+   "remote": ""
   },
   {
    "id": "io.github.surendranb/google-analytics-mcp",
@@ -8269,7 +10208,14 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "GA4_PROPERTY_ID",
+    "GOOGLE_APPLICATION_CREDENTIALS"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.pgEdge/postgres-mcp",
@@ -8287,7 +10233,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.cyanheads/git-mcp-server",
@@ -8305,7 +10255,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.formulahendry/code-runner",
@@ -8323,7 +10277,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.nhadaututtheky/neural-memory",
@@ -8341,7 +10299,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.VictoriaMetrics-Community/mcp-victoriametrics",
@@ -8359,7 +10321,15 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "VM_INSTANCE_BEARER_TOKEN",
+    "VM_INSTANCE_ENTRYPOINT",
+    "VM_INSTANCE_TYPE"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.VictoriaMetrics/mcp-victoriametrics",
@@ -8375,7 +10345,15 @@
    "conflicts": [],
    "skipReason": "目录重复条目，正主是 io.github.VictoriaMetrics-Community/mcp-victoriametrics",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "VM_INSTANCE_BEARER_TOKEN",
+    "VM_INSTANCE_ENTRYPOINT",
+    "VM_INSTANCE_TYPE"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.zwldarren/akshare-one-mcp",
@@ -8393,7 +10371,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.aplaceforallmystuff/mcp-arr",
@@ -8411,7 +10393,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.MarcellM01/tinysearch",
@@ -8429,7 +10415,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.TinySuiteHQ/tinysearch",
@@ -8445,7 +10435,11 @@
    "conflicts": [],
    "skipReason": "目录重复条目，正主是 io.github.MarcellM01/tinysearch",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.clearcotelabs/clearcote-mcp",
@@ -8461,7 +10455,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "magpie library mcp add clearcote-mcp agents=claude,codex -- npx -y clearcote-mcp",
+   "envs": [],
+   "launch": "pypi · clearcote-mcp",
+   "remote": ""
   },
   {
    "id": "com.uibeats/mcp",
@@ -8479,7 +10477,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.aloth/olcli",
@@ -8498,7 +10500,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "OVERLEAF_SESSION"
+   ],
+   "launch": "npm · @aloth/olcli",
+   "remote": ""
   },
   {
    "id": "io.github.KyaniteLabs/mcp-video",
@@ -8514,7 +10522,11 @@
    "conflicts": [],
    "skipReason": "只是迁移占位包，实际功能已转移到 Kinocut，无独立价值",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · mcp-video",
+   "remote": ""
   },
   {
    "id": "io.github.lobu-ai/lobu",
@@ -8532,7 +10544,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://lobu.ai/mcp"
   },
   {
    "id": "io.github.codeofaxel/kiln",
@@ -8548,7 +10564,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · kiln3d",
+   "remote": ""
   },
   {
    "id": "io.github.Jeomon/macos-mcp",
@@ -8564,7 +10584,11 @@
    "conflicts": [],
    "skipReason": "与 agent-device 重叠且成熟度低",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.SikamikanikoBG/homelab-monitor",
@@ -8582,7 +10606,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "HOMELAB_MONITOR_URL"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.piotr-agier/google-drive-mcp",
@@ -8600,7 +10630,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "GOOGLE_DRIVE_OAUTH_CREDENTIALS"
+   ],
+   "launch": "npm · @piotr-agier/google-drive-mcp",
+   "remote": ""
   },
   {
    "id": "io.github.morluto/flameox",
@@ -8616,7 +10652,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · flameox",
+   "remote": ""
   },
   {
    "id": "io.github.opendatalab/mineru-open-mcp",
@@ -8634,7 +10674,11 @@
    "conflicts": [],
    "skipReason": "需 API Key，与 anymd 部分重叠",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.achiya-automation/safari-mcp",
@@ -8652,7 +10696,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.omega-memory/core",
@@ -8670,7 +10718,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.omega-memory/omega-memory",
@@ -8690,7 +10742,11 @@
    ],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.JeanExtreme002/PyMemoryEditor",
@@ -8708,7 +10764,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · pymemoryeditor",
+   "remote": ""
   },
   {
    "id": "io.github.comet-ml/opik-mcp",
@@ -8726,7 +10786,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "pypi · opik-mcp",
+   "remote": "https://www.comet.com/opik/api/v1/mcp"
   },
   {
    "id": "com.xquik/mcp",
@@ -8745,7 +10809,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://xquik.com/mcp"
   },
   {
    "id": "io.github.yusong652/itasca-mcp",
@@ -8763,7 +10831,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.alphavantage/alpha_vantage_mcp",
@@ -8779,7 +10851,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://mcp.alphavantage.co/mcp"
   },
   {
    "id": "io.github.meysam81/parse-dmarc",
@@ -8797,7 +10873,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.node9-ai/node9",
@@ -8815,7 +10895,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.taisly/agent",
@@ -8834,7 +10918,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": "https://app.taisly.com/mcp"
   },
   {
    "id": "io.github.MPP32/mpp32-mcp-server",
@@ -8850,7 +10938,11 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.cafeTechne/antigravity-link",
@@ -8866,7 +10958,14 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "AG_BRIDGE_TOKEN",
+    "AG_BRIDGE_URL"
+   ],
+   "launch": "",
+   "remote": ""
   },
   {
    "id": "io.github.RLabs-Inc/gemini-mcp",
@@ -8884,7 +10983,13 @@
    "conflicts": [],
    "skipReason": "",
    "verified": null,
-   "install": ""
+   "install": "",
+   "cmd": "",
+   "envs": [
+    "GEMINI_API_KEY"
+   ],
+   "launch": "",
+   "remote": ""
   }
  ],
  "skillRepos": [

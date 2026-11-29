@@ -25,7 +25,8 @@ mcps = []
 for e in data["mcps"]:
     tr = trB.get(e["id"], {})
     mcps.append({k: e.get(k) for k in
-        ("id","title","stars","keyless","verdict","scenarios","zh","warning","skipReason","install")} | {
+        ("id","title","stars","keyless","verdict","scenarios","zh","warning","skipReason","install",
+         "cmd","envs","remote","launch")} | {
         "tools": (e.get("verified") or {}).get("tools"),
         "desc": e.get("description_en","")[:200],
         "enz": tr.get("zh",""), "enw": tr.get("warning",""), "ens": tr.get("skipReason",""),
@@ -57,7 +58,7 @@ HTML = """<!DOCTYPE html>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Oh My Magpie — magpie 插件/MCP/技能选择指南</title>
-<meta name="description" content="478 MCPs, 772 skills, 140 plugins for magpie, each evaluated in plain Chinese and English: what it does, who should install it, which are traps, copy-ready commands.">
+<meta name="description" content="478 MCPs, 772 skills, 140 plugins for magpie, each evaluated in plain Chinese and English: what it does, who should install it, which are traps; install commands where we verified them.">
 <link rel="canonical" href="https://johnwangggg.github.io/oh-my-magpie/">
 <meta name="theme-color" content="#0a0e14">
 <meta property="og:type" content="website">
@@ -206,6 +207,12 @@ font-size:.73em;display:flex;gap:8px;align-items:center;transition:.15s}
 .install:hover{border-color:var(--border2)}
 .install code{flex:1;overflow-x:auto;white-space:nowrap;color:#a5d6ff;scrollbar-width:none}
 .install code::-webkit-scrollbar{display:none}
+.cinfo{margin-top:auto;display:flex;flex-direction:column;gap:5px;font-size:.73em;color:var(--dim)}
+.cinfo span{display:flex;gap:6px;align-items:baseline;min-width:0}
+.cinfo code{background:#070a0f;border:1px solid var(--border);border-radius:5px;padding:1px 6px;
+color:#9fb4cc;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.unv{font-size:.9em;border:1px solid var(--border2);border-radius:4px;color:var(--dim2);
+padding:1px 5px;flex-shrink:0;white-space:nowrap}
 .copy{background:var(--panel2);border:1px solid var(--border2);border-radius:6px;color:var(--text);
 padding:4px 12px;cursor:pointer;font-size:1em;white-space:nowrap;transition:.15s;flex-shrink:0}
 .copy:hover{border-color:var(--accent);color:var(--accent2)}
@@ -317,7 +324,7 @@ const DATA = __PAYLOAD__;
 const STR = {
 zh:{
 tagline:"非官方社区项目 · 头部条目经实机验证",
-subtitle:'magpie 商店的 <b>478 个 MCP</b>、<b>772 个技能</b>、<b>140 个插件</b>，我们逐条评估完毕。<br>每个是干嘛的、谁该装、哪些是坑——中文人话，安装命令复制即用。',
+subtitle:'magpie 商店的 <b>478 个 MCP</b>、<b>772 个技能</b>、<b>140 个插件</b>，我们逐条评估完毕。<br>每个是干嘛的、谁该装、哪些是坑——中文人话。<br>实机验证过的附安装命令，其余的标明启动包与缺哪些环境变量。',
 stMcp:"MCP 条目",stCur:"已逐条评估",stRec:"精选推荐",stSkills:"技能",stPlugins:"插件",
 ctaOnboard:"🚀 三分钟看懂 magpie",ctaRec:"★ 只看精选推荐",
 tabOnboarding:"新手必读",tabMcp:"MCP 服务器",tabSkills:"技能仓库",tabPlugins:"插件",tabGuide:"设置与路由",tabConflicts:"冲突避坑",
@@ -327,6 +334,7 @@ legend:'徽章含义：<span class="lg g">推荐</span> 几乎人人都该装 ·
 conflictTitle:"冲突组：这些别同时开",
 footer:'数据生成于 __GEN2__ · 头部条目经实机验证（macOS · magpie 0.1.4987），长尾条目为经验判断 · 非官方社区项目，与 usemagpie.ai 无隶属关系<br>star 数为目录收录时 GitHub 数据 · 免Key 指无需 API Key/账号即可使用 · <a href="https://github.com/JohnWangggg/oh-my-magpie" target="_blank">GitHub 仓库</a>',
 backtop:"回到顶部",copy:"复制",copied:"✓ 已复制",empty:"没有匹配的条目",
+unverified:"未验证",launchPkg:"启动包：",needEnv:"需要环境变量：",remoteAddr:"远程地址：",
 countTpl:(n,rec,limit)=>`共 <b>${n}</b> 条${rec?`，其中推荐 <b>${rec}</b> 条`:""}${n>limit?`，已显示 <b>${limit}</b> 条`:""}`,
 more:"再显示 200 条",pickCopy:"复制全部安装命令",pickClear:"清空",pickAll:n=>`全选当前 ${n} 条`,pickCount:n=>`已选 ${n} 条`,pickOut:n=>`其中 ${n} 条不在当前筛选内`,pickCopied:"已复制 ✓",
 v:{recommended:"推荐",optional:"按需",caution:"有坑",skip:"不推荐",uncurated:"未评估",duplicate:"重复"},
@@ -337,7 +345,7 @@ toolsBadge:n=>`实测 ${n} 工具`,skillsBadge:n=>`${n} 技能`,installs:n=>`${n
 },
 en:{
 tagline:"Unofficial community project · top entries verified on real machines",
-subtitle:"Every one of magpie's <b>478 MCPs</b>, <b>772 skills</b> and <b>140 plugins</b>, evaluated.<br>What each one does, who should install it, which are traps — in plain English, with copy-ready install commands.",
+subtitle:"Every one of magpie's <b>478 MCPs</b>, <b>772 skills</b> and <b>140 plugins</b>, evaluated.<br>What each one does, who should install it, which are traps — in plain English.<br>Install commands where we verified them; otherwise the launch package and the env vars you'll need.",
 stMcp:"MCP entries",stCur:"evaluated",stRec:"top picks",stSkills:"skills",stPlugins:"plugins",
 ctaOnboard:"🚀 Understand magpie in 3 minutes",ctaRec:"★ Just the top picks",
 tabOnboarding:"Start here",tabMcp:"MCP servers",tabSkills:"Skill repos",tabPlugins:"Plugins",tabGuide:"Settings & routing",tabConflicts:"Conflicts",
@@ -347,6 +355,7 @@ legend:'Badges: <span class="lg g">top pick</span> worth it for almost everyone 
 conflictTitle:"Conflict groups: don't run these together",
 footer:'Data generated __GEN2__ · top entries verified on real machines (macOS · magpie 0.1.4987), long-tail entries are informed judgment · unofficial community project, not affiliated with usemagpie.ai<br>star counts are GitHub data as of catalog ingestion · keyless means no API key or account needed · <a href="https://github.com/JohnWangggg/oh-my-magpie" target="_blank">GitHub repo</a>',
 backtop:"Back to top",copy:"copy",copied:"✓ copied",empty:"Nothing matches",
+unverified:"unverified",launchPkg:"Launches from: ",needEnv:"Needs env: ",remoteAddr:"Remote: ",
 countTpl:(n,rec,limit)=>`<b>${n}</b> ${n===1?"entry":"entries"}${rec?`, <b>${rec}</b> ${rec===1?"top pick":"top picks"}`:""}${n>limit?`, showing <b>${limit}</b>`:""}`,
 more:"Show 200 more",pickCopy:"Copy all install commands",pickClear:"Clear",pickAll:n=>`Select all ${n} shown`,pickCount:n=>`${n} selected`,pickOut:n=>`(${n} outside the current filter)`,pickCopied:"copied ✓",
 v:{recommended:"top pick",optional:"situational",caution:"caveat",skip:"avoid",uncurated:"unevaluated",duplicate:"duplicate"},
@@ -445,12 +454,25 @@ function scenTags(e){
   return `<div class="stagrow">${keys.map(k=>`<span class="stag" title="${state.lang==="en"?"filter by this":"按此筛选"}" onclick="pickScen('${esc(k)}')">${esc(m[k]||k)}</span>`).join("")}</div>`;
 }
 window.pickScen=k=>{state.scen=k;render();window.scrollTo({top:0,behavior:"smooth"})};
+function cmdBlock(e){
+  const s=S(), c=e.install||e.cmd;
+  if(!c)return "";
+  return `<div class="install">${e.install?"":`<span class="unv">${s.unverified}</span>`}<code>${esc(c)}</code><button class="copy" onclick="copyCmd(this)">${s.copy}</button></div>`;
+}
+function infoLines(e){
+  if(e.cmd)return "";
+  const s=S(), out=[];
+  if(e.launch)out.push(`<span>${s.launchPkg}<code>${esc(e.launch)}</code></span>`);
+  if(e.envs&&e.envs.length)out.push(`<span>${s.needEnv}${e.envs.map(v=>`<code>${esc(v)}</code>`).join("")}</span>`);
+  if(e.remote)out.push(`<span>${s.remoteAddr}<code>${esc(e.remote)}</code></span>`);
+  return out.length?`<div class="cinfo">${out.join("")}</div>`:"";
+}
 function mcpCard(e){
   const s=S();
   const badges=[`<span class="badge v-${e.verdict}">${s.v[e.verdict]||e.verdict}</span>`,
     e.keyless?`<span class="badge keyless">${s.keyless}</span>`:`<span class="badge needkey">${s.needkey}</span>`];
   if(e.tools)badges.push(`<span class="badge tools">${s.toolsBadge(e.tools)}</span>`);
-  if(e.install)badges.push(`<label class="badge pick" title="${state.lang==="en"?"add to batch copy":"加入批量复制"}"><input type="checkbox" class="pickbox" data-pick="${esc(e.id)}" ${state.picked.has(e.id)?"checked":""} onchange="togglePick(this)"></label>`);
+  if(e.install||e.cmd)badges.push(`<label class="badge pick" title="${state.lang==="en"?"add to batch copy":"加入批量复制"}"><input type="checkbox" class="pickbox" data-pick="${esc(e.id)}" ${state.picked.has(e.id)?"checked":""} onchange="togglePick(this)"></label>`);
   return `<div class="card vl-${e.verdict}${state.picked.has(e.id)?" picked":""} fadein">
   <div class="ctop"><span class="ctitle">${esc(e.title)}</span><span class="stars">★ ${fmtStars(e.stars)}</span></div>
   <div class="badges">${badges.join("")}</div>
@@ -459,7 +481,7 @@ function mcpCard(e){
   ${e.zh&&e.desc&&state.lang==="zh"?`<div class="en">${esc(e.desc)}</div>`:""}
   ${wrn(e)?`<div class="warn">⚠ ${esc(wrn(e))}</div>`:""}
   ${skp(e)?`<div class="skipr">✕ ${esc(skp(e))}</div>`:""}
-  ${e.install?`<div class="install"><code>${esc(e.install)}</code><button class="copy" onclick="copyCmd(this)">${s.copy}</button></div>`:""}
+  ${e.install||e.cmd?cmdBlock(e):infoLines(e)}
   </div>`;
 }
 function skillCard(r){
@@ -484,7 +506,7 @@ window.copyCmd=btn=>{
 function updatePickBar(){
   const s=S(), bar=document.getElementById("pickbar"), n=state.picked.size;
   if(!n||state.tab!=="mcp"){bar.style.display="none";bar.innerHTML="";return}
-  const vis=tabItems().filter(x=>state.picked.has(x.id)&&pass(x)).length, all=tabItems().filter(x=>pass(x)&&x.install).length;
+  const vis=tabItems().filter(x=>state.picked.has(x.id)&&pass(x)).length, all=tabItems().filter(x=>pass(x)&&(x.install||x.cmd)).length;
   bar.style.display="flex";
   bar.innerHTML=`<span class="pkcount">${s.pickCount(n)}${vis<n?` <span class="pkdim">${s.pickOut(n-vis)}</span>`:""}</span>`
     +`<button class="fbtn pk" onclick="copyPicked(this)">${esc(s.pickCopy)}</button>`
@@ -494,9 +516,9 @@ function updatePickBar(){
 window.togglePick=el=>{const id=el.dataset.pick;el.checked?state.picked.add(id):state.picked.delete(id);
   el.closest(".card").classList.toggle("picked",el.checked);updatePickBar()};
 window.clearPicked=()=>{state.picked.clear();render(true)};
-window.selectVisible=()=>{tabItems().filter(x=>pass(x)&&x.install).forEach(x=>state.picked.add(x.id));render(true)};
+window.selectVisible=()=>{tabItems().filter(x=>pass(x)&&(x.install||x.cmd)).forEach(x=>state.picked.add(x.id));render(true)};
 window.copyPicked=btn=>{
-  const cmds=DATA.mcps.filter(e=>state.picked.has(e.id)&&e.install).map(e=>e.install);
+  const cmds=DATA.mcps.filter(e=>state.picked.has(e.id)&&(e.install||e.cmd)).map(e=>e.install||e.cmd);
   navigator.clipboard.writeText(cmds.join("\\n")).then(()=>{
     const old=btn.textContent;btn.textContent=S().pickCopied;btn.style.color="var(--green)";
     setTimeout(()=>{btn.textContent=old;btn.style.color=""},1500);

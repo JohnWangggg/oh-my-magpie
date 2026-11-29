@@ -16,9 +16,35 @@ def keyless_guess(m):
             return False
     return bool(m["packages"] or m["remotes"])
 
+def launch_info(m):
+    """Registry facts, never invented syntax: an npm one-liner we can derive exactly,
+    the package a user would install, required env var names, and the remote URL."""
+    pk = m["packages"] or []
+    envs = sorted({v for p in pk for v in (p.get("requiredEnv") or [])})
+    cmd = ""
+    for p in pk:
+        ident = p.get("identifier") or ""
+        args = [str(a) for a in (p.get("args") or [])]
+        # npx is mechanical (identifier + passthrough args); uvx args mix python
+        # versions and version specs into the same list, so we never derive those.
+        if p.get("runtimeHint") == "npx" and not p.get("requiredEnv") and not any("{" in a for a in args):
+            while args and args[0] == "-y":
+                args.pop(0)
+            short, _, last = ident.rpartition("/")
+            generic = {"mcp", "server", "cli", "mcp-server", "sdk", "node", "app"}
+            name = short.lstrip("@") if (short and last in generic) else (last or ident)
+            cmd = "magpie library mcp add %s agents=claude,codex -- npx -y %s%s" % (
+                name, ident, "".join(" " + a for a in args))
+            break
+    launch = next(("%s · %s" % (p.get("registry") or "?", p.get("identifier"))
+                   for p in pk if p.get("runtimeHint") in ("npx", "uvx")), "")
+    remote = (m.get("remotes") or [""])[0]
+    return cmd, envs, launch, remote
+
 entries = []
 for m in raw_mcps:
     c = cur["mcps"].get(m["id"], {})
+    cmd, envs, launch, remote = launch_info(m)
     e = {
         "id": m["id"], "title": m["title"], "kind": "mcp",
         "description_en": m["description"], "stars": m["stars"],
@@ -31,6 +57,7 @@ for m in raw_mcps:
         "skipReason": c.get("skipReason", ""),
         "verified": c.get("verified"),
         "install": (c.get("verified") or {}).get("install", ""),
+        "cmd": cmd, "envs": envs, "launch": launch, "remote": remote,
     }
     entries.append(e)
 
