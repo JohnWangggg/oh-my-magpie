@@ -57,7 +57,16 @@ HTML = """<!DOCTYPE html>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Oh My Magpie — magpie 插件/MCP/技能选择指南</title>
-<meta name="description" content="478 MCPs, 772 skills, 140 plugins for magpie, all evaluated. Plain explanations, real pitfalls, copy-ready install commands. Unofficial community project.">
+<meta name="description" content="478 MCPs, 772 skills, 140 plugins for magpie, each evaluated in plain Chinese and English: what it does, who should install it, which are traps, copy-ready commands.">
+<link rel="canonical" href="https://johnwangggg.github.io/oh-my-magpie/">
+<meta name="theme-color" content="#0a0e14">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Oh My Magpie">
+<meta property="og:title" content="Oh My Magpie — magpie 插件/MCP/技能选择指南">
+<meta property="og:description" content="478 MCPs, 772 skills, 140 plugins for magpie, each evaluated in plain Chinese and English.">
+<meta property="og:url" content="https://johnwangggg.github.io/oh-my-magpie/">
+<meta property="og:image" content="https://johnwangggg.github.io/oh-my-magpie/screenshots/hero.png">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 :root{
 --bg:#0a0e14;--panel:#11161f;--panel2:#171e29;--border:#232b38;--border2:#2e3948;
@@ -156,7 +165,7 @@ display:flex;flex-direction:column;gap:9px;transition:.18s;overflow:hidden}
 .card:hover{border-color:var(--border2);transform:translateY(-3px);box-shadow:var(--shadow)}
 .card.vl-recommended{background:linear-gradient(180deg,rgba(63,185,80,.05),transparent 40%),var(--panel)}
 .ctop{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
-.ctitle{font-weight:700;font-size:1.02em;word-break:break-all;letter-spacing:-.2px}
+.ctitle{font-weight:700;font-size:1.02em;overflow-wrap:anywhere;letter-spacing:-.2px}
 .stars{color:var(--dim);font-size:.78em;white-space:nowrap;font-variant-numeric:tabular-nums}
 .badges{display:flex;gap:6px;flex-wrap:wrap}
 .badge{font-size:.7em;padding:2px 9px;border-radius:999px;font-weight:600;letter-spacing:.2px}
@@ -291,7 +300,7 @@ subtitle:'magpie 商店的 <b>478 个 MCP</b>、<b>772 个技能</b>、<b>140 �
 stMcp:"MCP 条目",stCur:"已逐条评估",stRec:"精选推荐",stSkills:"技能",stPlugins:"插件",
 ctaOnboard:"🚀 三分钟看懂 magpie",ctaRec:"★ 只看精选推荐",
 tabOnboarding:"新手必读",tabMcp:"MCP 服务器",tabSkills:"技能仓库",tabPlugins:"插件",tabGuide:"设置与路由",tabConflicts:"冲突避坑",
-searchPh:"搜索名称 / 描述…",keyless:"免Key",needkey:"需Key",
+searchPh:"搜索名称 / 描述…（按 / 聚焦）",keyless:"免Key",needkey:"需Key",
 notice:'复制命令前确认 <code>magpie</code> 已加入 PATH（App 内 Settings › About › Command line），否则用 <code>/Applications/magpie.app/Contents/MacOS/magpie</code> 替代。<code>agents=</code> 按你实际用的 Agent 增减。',
 legend:'徽章含义：<span class="lg g">推荐</span> 几乎人人都该装 · <span class="lg b">按需</span> 特定人群有用 · <span class="lg a">有坑</span> 有用但要注意 · <span class="lg r">不推荐</span> 别装',
 conflictTitle:"冲突组：这些别同时开",
@@ -310,13 +319,13 @@ subtitle:"Every one of magpie's <b>478 MCPs</b>, <b>772 skills</b> and <b>140 pl
 stMcp:"MCP entries",stCur:"evaluated",stRec:"top picks",stSkills:"skills",stPlugins:"plugins",
 ctaOnboard:"🚀 Understand magpie in 3 minutes",ctaRec:"★ Just the top picks",
 tabOnboarding:"Start here",tabMcp:"MCP servers",tabSkills:"Skill repos",tabPlugins:"Plugins",tabGuide:"Settings & routing",tabConflicts:"Conflicts",
-searchPh:"Search name / description…",keyless:"Keyless",needkey:"Needs key",
+searchPh:"Search name / description… (/ to focus)",keyless:"Keyless",needkey:"Needs key",
 notice:'Before copying commands, make sure <code>magpie</code> is on your PATH (in the app: Settings › About › Command line); otherwise replace it with <code>/Applications/magpie.app/Contents/MacOS/magpie</code>. Adjust <code>agents=</code> to the agents you actually use.',
 legend:'Badges: <span class="lg g">top pick</span> worth it for almost everyone · <span class="lg b">situational</span> great for some · <span class="lg a">caveat</span> useful but read the warning · <span class="lg r">avoid</span> skip it',
 conflictTitle:"Conflict groups: don't run these together",
 footer:'Data generated __GEN2__ · top entries verified on real machines (macOS · magpie 0.1.4987), long-tail entries are informed judgment · unofficial community project, not affiliated with usemagpie.ai<br>star counts are GitHub data as of catalog ingestion · keyless means no API key or account needed · <a href="https://github.com/JohnWangggg/oh-my-magpie" target="_blank">GitHub repo</a>',
 backtop:"Back to top",copy:"copy",copied:"✓ copied",empty:"Nothing matches",
-countTpl:(n,rec,limit)=>`<b>${n}</b> entries${rec?`, <b>${rec}</b> top picks`:""}${n>limit?`, showing <b>${limit}</b>`:""}`,
+countTpl:(n,rec,limit)=>`<b>${n}</b> ${n===1?"entry":"entries"}${rec?`, <b>${rec}</b> ${rec===1?"top pick":"top picks"}`:""}${n>limit?`, showing <b>${limit}</b>`:""}`,
 more:"Show 200 more",
 v:{recommended:"top pick",optional:"situational",caution:"caveat",skip:"avoid",uncurated:"unevaluated",duplicate:"duplicate"},
 scen:[["all","✨ All"],["general","🧰 Essentials"],["ios","🍎 iOS/macOS"],["frontend","🎨 Frontend"],["research","📚 Research"],["multi-provider","🔀 Multi-provider"],["reverse","🔓 Reversing/Sec"],["devops","⚙️ DevOps"],["database","🗄️ Database"],["writing","✍️ Writing"],["productivity","📅 Productivity"],["video","🎬 Video"],["marketing","📣 Marketing"]],
@@ -328,6 +337,32 @@ let state={tab:"onboarding",scen:"all",q:"",verdicts:new Set(),keyless:null,limi
 const S=()=>STR[state.lang];
 const grid=document.getElementById("grid"),conflictSec=document.getElementById("conflictSec");
 const scenNav=document.getElementById("scenNav"),countline=document.getElementById("countline");
+// URL hash holds the view (tab/scenario/search/filters/lang) so any card list can be linked
+function syncHash(){
+  const p=new URLSearchParams(), q=document.getElementById("search").value.trim();
+  if(state.tab!=="onboarding")p.set("tab",state.tab);
+  if(state.scen!=="all")p.set("scen",state.scen);
+  if(q)p.set("q",q);
+  if(state.verdicts.size)p.set("v",[...state.verdicts].join(","));
+  if(state.keyless!==null)p.set("k",state.keyless?"1":"0");
+  if(state.lang!=="zh")p.set("lang",state.lang);
+  const h=p.toString()?"#"+p:"";
+  if(location.hash!==h)history.replaceState(null,"",h||location.pathname+location.search);
+}
+function applyHash(){
+  const p=new URLSearchParams(location.hash.replace(/^#/,""));
+  const lang=p.get("lang");
+  if(lang==="zh"||lang==="en"){state.lang=lang;localStorage.setItem("omm_lang",lang)}
+  const tabs=["onboarding","mcp","skills","plugins","guide","conflicts"],
+        scens=STR.zh.scen.map(x=>x[0]), vs=["recommended","optional","caution","skip"],
+        tab=p.get("tab")||"onboarding", scen=p.get("scen")||"all";
+  state.tab=tabs.includes(tab)?tab:"onboarding";
+  state.scen=scens.includes(scen)?scen:"all";
+  const q=p.get("q")||"";
+  document.getElementById("search").value=q;state.q=q.toLowerCase();
+  state.verdicts=new Set((p.get("v")||"").split(",").filter(v=>vs.includes(v)));
+  state.keyless=p.get("k")===null?null:p.get("k")==="1";
+}
 
 function applyStatic(){
   const s=S();
@@ -349,6 +384,7 @@ function applyStatic(){
   const vb=document.getElementById("verdictBtns");vb.innerHTML="";
   ["recommended","optional","caution","skip"].forEach(v=>{
     const b=document.createElement("button");b.className="fbtn v-"+v+(state.verdicts.has(v)?" active":"");
+    b.dataset.verdict=v;
     b.textContent=s.v[v];
     b.onclick=()=>{state.verdicts.has(v)?state.verdicts.delete(v):state.verdicts.add(v);b.classList.toggle("active");render()};
     vb.appendChild(b);
@@ -467,8 +503,6 @@ function guideHTML(sections){
 }
 window.goTab=(e,t)=>{
   if(e)e.preventDefault();
-  document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));
-  document.querySelector(`[data-tab="${t}"]`).classList.add("active");
   state.tab=t;render();
   document.querySelector(".stickybar").scrollIntoView({behavior:"smooth"});
 };
@@ -477,18 +511,16 @@ window.filterRec=e=>{
   state.tab="mcp";state.scen="all";state.keyless=null;state.q="";
   document.getElementById("search").value="";
   state.verdicts=new Set(["recommended"]);
-  document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));
-  document.querySelector('[data-tab="mcp"]').classList.add("active");
-  document.querySelectorAll(".scen").forEach(x=>x.classList.remove("active"));
-  document.querySelectorAll(".scen")[0].classList.add("active");
-  document.querySelectorAll("#verdictBtns .fbtn").forEach(b=>b.classList.remove("active"));
-  document.querySelectorAll("#verdictBtns .fbtn")[0].classList.add("active");
-  document.querySelectorAll("[data-keyless]").forEach(x=>x.classList.remove("active"));
   render();
   document.querySelector(".stickybar").scrollIntoView({behavior:"smooth"});
 };
 function render(keep){
+  syncHash();
   const s=S();
+  document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x.dataset.tab===state.tab));
+  document.querySelectorAll(".scen").forEach((x,i)=>x.classList.toggle("active",STR.zh.scen[i]&&STR.zh.scen[i][0]===state.scen));
+  document.querySelectorAll("#verdictBtns .fbtn").forEach(b=>b.classList.toggle("active",state.verdicts.has(b.dataset.verdict)));
+  document.querySelectorAll("[data-keyless]").forEach(b=>b.classList.toggle("active",state.keyless!==null&&(b.dataset.keyless==="true")===state.keyless));
   if(!keep)state.limit=200;
   const wideTabs=["conflicts","guide","plugins","onboarding"];
   conflictSec.style.display=wideTabs.includes(state.tab)?"":"none";
@@ -521,13 +553,31 @@ function render(keep){
   let items,fn;
   if(state.tab==="mcp"){items=DATA.mcps;fn=mcpCard}else{items=DATA.skillRepos;fn=skillCard}
   const order={recommended:0,caution:1,optional:2,skip:3,uncurated:4,duplicate:5};
-  const shown=items.filter(pass).sort((a,b)=>(order[a.verdict]-order[b.verdict])||((b.stars||b.installs)-(a.stars||a.installs)));
+  // a search hit in the title beats one buried in the description; ties keep verdict/stars order
+  const q=state.q;
+  const hit=it=>{
+    if(!q)return 0;
+    const t=(it.title||"").toLowerCase(), id=((it.id||"")+" "+(it.repo||"")).toLowerCase();
+    if(t===q)return 0;
+    if(t.startsWith(q))return 1;
+    if(id.includes("/"+q)||id.startsWith(q))return 2;
+    if(t.includes(q))return 3;
+    return 4;
+  };
+  const shown=items.filter(pass).sort((a,b)=>hit(a)-hit(b)||(order[a.verdict]-order[b.verdict])||((b.stars||b.installs)-(a.stars||a.installs)));
   const rec=shown.filter(x=>x.verdict==="recommended").length;
   const limit=Math.min(state.limit,shown.length);
   grid.innerHTML=shown.length?shown.slice(0,limit).map(fn).join("")+(shown.length>limit?`<div class="morewrap"><button class="fbtn" onclick="moreCards()">${s.more}</button></div>`:""):`<div class="empty">${s.empty}</div>`;
   countline.innerHTML=s.countTpl(shown.length,rec,limit);
 }
 window.moreCards=()=>{state.limit+=200;render(true)};
+document.addEventListener("keydown",e=>{
+  const tag=(e.target.tagName||"").toLowerCase(), typing=tag==="input"||tag==="textarea";
+  if(e.key==="/"&&!typing&&!e.metaKey&&!e.ctrlKey){e.preventDefault();document.getElementById("search").focus()}
+  else if(e.key==="Escape"&&tag==="input"){e.target.value="";state.q="";e.target.blur();render()}
+});
+window.addEventListener("hashchange",()=>{applyHash();applyStatic();render()});
+applyHash();
 applyStatic();
 render();
 </script>
