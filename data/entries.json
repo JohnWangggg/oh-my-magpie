@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-12-01",
  "stats": {
   "mcp_total": 478,
   "mcp_curated": 478,
@@ -16201,6 +16201,19 @@
  ],
  "plugins": [
   {
+   "package": "magpie-compress-core",
+   "short": "magpie-compress-core",
+   "name": "Compress Core",
+   "kind": "middleware",
+   "zh": "可组合的上下文压缩策略，带设置页和本机逐请求统计。Safe 预设包含去重、文本清理、表格压缩及依赖本地原文存储的 CCR 引用；有损策略需主动开启。",
+   "en": "Context compression with composable strategies, a settings page and local per-request statistics. Safe preset includes deduplication, text cleanup, tabular compaction and CCR references backed by a local original-text store; lossy strategies are opt-in.",
+   "community": true,
+   "providers": [],
+   "verdict": "optional",
+   "note": "可组合的上下文压缩，与 RTK/middleware-history-trim 重叠——别同时开多层压缩，选一套",
+   "install": "magpie plugin add magpie-compress-core"
+  },
+  {
    "package": "@magpie-community/opencode-v0-auth",
    "short": "opencode-v0-auth",
    "name": "Vercel v0",
@@ -16397,6 +16410,21 @@
    "verdict": "optional",
    "note": "供应商桥接：用了这个服务才需要装",
    "install": "magpie plugin add @magpie-community/opencode-gemini-web-auth"
+  },
+  {
+   "package": "@magpie-community/opencode-gemini-decision-auth",
+   "short": "opencode-gemini-decision-auth",
+   "name": "Gemini Decision",
+   "kind": "provider",
+   "zh": "把 Google Gemini Decision 1 接到独立 key/项目上跑 System One 决策：决策独享免费层配额（200 RPM / 每天 1 万次）与多 key 池化，不影响 google 预设的聊天流量。支持多模态 state（图片/音频/视频/PDF），按 OpenRouter schema 适配。",
+   "en": "Google Gemini Decision 1 as a System One decision model on a separate key or project: a dedicated free-tier quota (200 RPM / 10,000 RPD) and pooled keys for decisions without touching the google preset. Multimodal states (image, audio, video, PDF), OpenRouter-schema adaptation.",
+   "community": true,
+   "providers": [
+    "gemini-decision"
+   ],
+   "verdict": "optional",
+   "note": "给 System One 决策配独立 key/项目，决策请求独享免费额度不占主号",
+   "install": "magpie plugin add @magpie-community/opencode-gemini-decision-auth"
   },
   {
    "package": "@magpie-community/opencode-kimi-work-auth",
@@ -16603,8 +16631,8 @@
    "short": "opencode-minimax-design-auth",
    "name": "MiniMax Design",
    "kind": "provider",
-   "zh": "非官方 MiniMax Design 桌面端供应商（中国区与国际版）：只读复用本机登录态或粘贴 accessToken，接入实时对话、原生图像/视频模型与积分余额。",
-   "en": "Unofficial MiniMax Design desktop provider (China and Global): reuses your local sign-in or a pasted accessToken for live chat, native image/video models, and credit balance.",
+   "zh": "非官方 MiniMax Design 桌面端供应商（中国区与国际版）：只读复用本机登录态或粘贴 accessToken，接入实时对话、原生图像/视频/语音模型与积分余额。",
+   "en": "Unofficial MiniMax Design desktop provider (China and Global): reuses your local sign-in or a pasted accessToken for live chat, native image/video/speech/ASR models, and credit balance.",
    "community": true,
    "providers": [
     "minimax-design",
@@ -16681,8 +16709,8 @@
    "short": "opencode-opendesign-auth",
    "name": "Open Design",
    "kind": "provider",
-   "zh": "Open Design Cloud 的 Design Plan（open-design.ai）：账号设备登录、套餐可用的模型，以及 5 小时与 7 天额度、钱包余额。",
-   "en": "Open Design Cloud's Design Plan (open-design.ai): the account's device sign-in, the models the plan entitles it to, and the plan's 5-hour and 7-day allowance and wallet balance.",
+   "zh": "Open Design Cloud 的 Design Plan：账号设备登录、聊天模型、原生 Seedance / Wan / MAGI 视频生成，以及 5 小时与 7 天额度、钱包余额。",
+   "en": "Open Design Cloud's Design Plan: device sign-in, chat models, native Seedance / Wan / MAGI video generation, and the plan's 5-hour and 7-day allowance and wallet balance.",
    "community": true,
    "providers": [
     "opendesign"
@@ -17873,6 +17901,21 @@
    "install": "magpie plugin add @magpie-community/opencode-agy-cli-auth"
   },
   {
+   "package": "@magpie-community/opencode-agy-tui-auth",
+   "short": "opencode-agy-tui-auth",
+   "name": "Antigravity (agy TUI)",
+   "kind": "provider",
+   "zh": "非官方：用你的 Google 账号，通过 agy 自己的交互界面使用 Antigravity 的模型。每个请求都输入到真正的 agy TUI 里，回答随 agy 的模型生成实时流式返回。支持文本、图片和视频（Gemini），模型也能调用 Agent 自己的工具，由 Agent 执行。",
+   "en": "Unofficial: Antigravity's models through agy's own interactive mode, on your Google account. Each request is typed into the real agy TUI, and its answer streams in as agy's model writes it. Text, images and videos (Gemini), and the agent's own tools, called by the model and run by the agent.",
+   "community": true,
+   "providers": [
+    "agy-tui"
+   ],
+   "verdict": "optional",
+   "note": "Antigravity 官方化路径的 TUI 版：请求走 agy 自己的交互界面，比直连登录安全",
+   "install": "magpie plugin add @magpie-community/opencode-agy-tui-auth"
+  },
+  {
    "package": "opencode-teleagent-auth",
    "short": "opencode-teleagent-auth",
    "name": "TeleAgent 模型",
@@ -17931,6 +17974,21 @@
    "verdict": "optional",
    "note": "供应商桥接：用了这个服务才需要装",
    "install": "magpie plugin add magpie-muse-auth"
+  },
+  {
+   "package": "magpie-muse-web-connector",
+   "short": "magpie-muse-web-connector",
+   "name": "Muse Web (connector)",
+   "kind": "provider",
+   "zh": "muse.ai 网页版，非官方：引擎在浏览器里操作 muse.ai 的对话页面并持有网页账号；connector 不启动浏览器、不读 cookie、不 spawn 进程，只经本机回环把对话、额度和登录转发给引擎。带内置引擎的完整版是 npm/GitHub 上的 magpie-muse-web。",
+   "en": "Muse (muse.ai) web, unofficial: the engine drives muse.ai's chat page in a browser and owns the web account; this connector starts no browser, reads no cookie file and spawns no process, and forwards chat, usage and sign-in to that engine over loopback. The full edition with the bundled engine is magpie-muse-web on npm/GitHub.",
+   "community": true,
+   "providers": [
+    "muse-web"
+   ],
+   "verdict": "optional",
+   "note": "muse.ai 网页版桥接，非官方",
+   "install": "magpie plugin add magpie-muse-web-connector"
   },
   {
    "package": "@magpie-community/page-model-quota",
@@ -18104,6 +18162,32 @@
    "install": "magpie plugin add @magpie-community/middleware-required-array"
   },
   {
+   "package": "magpie-models-price",
+   "short": "magpie-models-price",
+   "name": "Prices 价格",
+   "kind": "page",
+   "zh": "在 magpie 窗口里管理模型价格与花费：用 models.dev 自动匹配全部在用模型、保存自定义价，并查看分时峰谷倍率与真实 API 支出。",
+   "en": "Model prices and spend inside magpie's window: match every active model against models.dev, keep your own prices, and see time-of-use peak/off-peak rates and the real API spend.",
+   "community": true,
+   "providers": [],
+   "verdict": "recommended",
+   "note": "models.dev 自动匹配在用模型的价格，分时峰谷花费——多供应商玩家的成本仪表盘",
+   "install": "magpie plugin add magpie-models-price"
+  },
+  {
+   "package": "@magpie-community/page-ua-switcher",
+   "short": "page-ua-switcher",
+   "name": "UA Switcher",
+   "kind": "page",
+   "zh": "在本地网页上一键切换 magpie 发往上游的 User-Agent（Codex CLI、pi、ZCode、opencode、Antigravity 或自定义档案），即时生效，并默认保留用户已配置的请求头。",
+   "en": "Switch the User-Agent magpie sends upstream — Codex CLI, pi, ZCode, opencode, Antigravity or a custom profile — from a local web page, effective immediately without touching existing user-configured headers unless overridden.",
+   "community": true,
+   "providers": [],
+   "verdict": "optional",
+   "note": "一键切上游 UA，中转站/反代场景防 bot 检测用",
+   "install": "magpie plugin add @magpie-community/page-ua-switcher"
+  },
+  {
    "package": "@magpie-community/opencode-bailucode-auth",
    "short": "opencode-bailucode-auth",
    "name": "BAILU（白鹿）",
@@ -18158,6 +18242,34 @@
    "verdict": "optional",
    "note": "窗口内翻译页，用自己的模型翻译",
    "install": "magpie plugin add magpie-translate"
+  },
+  {
+   "package": "@magpie-community/agent-finch",
+   "short": "agent-finch",
+   "name": "Finch",
+   "kind": "agent",
+   "zh": "把 Finch 加到 magpie 的 Agent 页：给它选一个 magpie 的模型，Finch 经由它支持的外部模型接入文件导入，文件变化即自动同步、无需重启。关掉即恢复原来的配置。",
+   "en": "Finch on Magpie's Agents page: pick one of Magpie's models for it and Finch imports that model through its supported external-model integration file, syncing on the file change with no restart. Switch it off to put the config back.",
+   "community": true,
+   "providers": [],
+   "verdict": "optional",
+   "note": "用 Finch 才装",
+   "install": "magpie plugin add @magpie-community/agent-finch"
+  },
+  {
+   "package": "@magpie-community/opencode-mobook-auth",
+   "short": "opencode-mobook-auth",
+   "name": "MoBook",
+   "kind": "provider",
+   "zh": "书灵墨宝订阅：手机验证码或整段 Cookie 登录，用账号 API Key 走原生 OpenAI 对话，实时模型与墨滴倍率，每日签到与活跃地图、按未过期额度与最近到期的墨滴用量进度条与图片生成。",
+   "en": "MoBook (书灵墨宝) for publishers: sign in with SMS or the whole site Cookie, native OpenAI chat through the account API key, live models with ink-drop multipliers, daily check-in, an expiry-cycle ink-drop usage bar with the nearest expiry, activity-map streak and image generation.",
+   "community": true,
+   "providers": [
+    "mobook"
+   ],
+   "verdict": "optional",
+   "note": "书灵墨宝订阅用户专用",
+   "install": "magpie plugin add @magpie-community/opencode-mobook-auth"
   }
  ]
 }

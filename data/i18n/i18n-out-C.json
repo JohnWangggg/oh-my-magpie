@@ -809,6 +809,30 @@
   },
   "magpie-translate": {
    "note": "An in-window translation page that translates using your own models"
+  },
+  "@magpie-community/magpie-compress-core": {
+   "note": "Composable context compression — overlaps with RTK/middleware-history-trim; pick one, don't stack them"
+  },
+  "@magpie-community/magpie-models-price": {
+   "note": "Auto-matches your in-use models with models.dev pricing, peak/off-peak cost breakdown — the cost dashboard for multi-provider users"
+  },
+  "@magpie-community/page-ua-switcher": {
+   "note": "One-click upstream UA switching, for relay/anti-bot scenarios"
+  },
+  "@magpie-community/opencode-agy-tui-auth": {
+   "note": "TUI variant of the safer Antigravity path: requests go through agy's own interactive UI"
+  },
+  "@magpie-community/opencode-gemini-decision-auth": {
+   "note": "Dedicated key/project for System One decisions — decision calls use their own free quota"
+  },
+  "@magpie-community/opencode-mobook-auth": {
+   "note": "For Mobook subscribers"
+  },
+  "@magpie-community/magpie-muse-web-connector": {
+   "note": "Unofficial muse.ai web bridge"
+  },
+  "@magpie-community/agent-finch": {
+   "note": "Install only if you use Finch"
   }
  }
 }
